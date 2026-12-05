@@ -1,4 +1,4 @@
-# Annotation Guideline v0.11 (Clueless Crew)
+# Annotation Guideline v0.12 (Clueless Crew)
 
 对象：清洗后、带段落编号 `[0001]` 的单篇文本（data/processed）。raw 文件不改。
 
@@ -54,3 +54,4 @@
 - v0.9（2026-10-05，筛选后）：有人被杀时，动手杀人者为主犯（M21 Oberstein、M28 Hayes、R05 Antonelli）。
 - v0.10（2026-10-05）：同伙中动手者不明时，以头目/主事者为主犯（R07、R21）。
 - v0.11（2026-10-06）：改为单人标注；多人交叉复核改为同一标注者的盲复标（pilot + ≥20% 主语料，结果写入 `manifest/review_wyte.csv`）。
+- v0.12（2026-12-05，第二批扩充后）：主语料扩充到同样三位作者的更多书（Chesterton *Wisdom* / *Secret of Father Brown*、*The Man Who Knew Too Much*；Christie *Partners in Crime*、*The Mysterious Mr. Quin*、*The Plymouth Express Affair* 及 8 部长篇；Doyle *The Sign of the Four*、*The Valley of Fear*）。跨两章的同一案件在标注前合并成一个文件（T04 + 第 VIII 章、T13 + 第 XXI 章）。冒用真实他人姓名者，冒用的名字不并入其真名，真人另列（S06、C22 Lemoine）。只有头衔的绰号（"the Marquis"、"the Colonel"）不收。故事中途为掩护他人或被误导而作的认罪/指控不算 reveal（C18 Redding 与 Anne 的认罪、C20 指认 Julius、C22 指认 Cade）。

@@ -5,7 +5,7 @@
 Can we predict the culprit of a detective story *before* the solution is revealed, and which kinds of evidence survive when part of the text is missing?
 
 ## Research design (from the proposal)
-- **Corpus:** English detective stories from Project Gutenberg (Sherlock Holmes first). 5 pilot stories + ~30 eligible main stories. Main evaluation uses stories with **one identifiable human principal culprit**; named accomplices are annotated too. Stories with no clear principal (`multiple_culprits`), non-criminal, and unresolved cases are documented separately.
+- **Corpus:** English detective stories from Project Gutenberg (Sherlock Holmes first). 5 pilot stories + 74 eligible main stories by three authors (Conan Doyle, Chesterton, Christie; list in [docs/story_list.md](docs/story_list.md)). Main evaluation uses stories with **one identifiable human principal culprit**; named accomplices are annotated too. Stories with no clear principal (`multiple_culprits`), non-criminal, and unresolved cases are documented separately.
 - **Annotation (human, one annotator):** culprit, earliest explicit reveal, character aliases; Claude-assisted drafts checked by code and by the annotator. Reliability: blind re-annotation of the pilot + ≥20% of main stories by the same annotator (no second human annotator; stated as a limitation).
 - **Features (code):** visibility (mention frequency, first appearance), interaction (paragraph co-occurrence network degree), crime language (crime-term frequency near each character). 7 feature-group combinations.
 - **Model:** regularized logistic regression over candidate characters; baselines = random ranking, mention frequency.
@@ -17,7 +17,7 @@ Can we predict the culprit of a detective story *before* the solution is reveale
 data/raw/            Gutenberg downloads (never edited)
 data/processed/      cleaned, paragraph-numbered texts: [0001] ...
 data/corpus_candidates.csv   candidate story list (pilot/main/reserve)
-manifest/annotations.csv     annotations of the 30 eligible main stories (source of truth)
+manifest/annotations.csv     annotations of the eligible main stories (source of truth)
 manifest/pilot.csv           pilot P1–P5 annotations (development only)
 manifest/excluded.csv        screened-out candidates with exclusion_reason
 manifest/alias_links.csv     pseudonym / maiden-name links (paragraph + quote)
@@ -38,7 +38,7 @@ Open the folder **at the repo root** in VS Code and select the `.venv` kernel fo
 ## Status
 | Phase | Weeks | Status |
 |---|---|---|
-| Step 1 – Data annotation (pilot → corpus) | 1–4 | **main annotation done** (30 eligible stories); blind re-annotation check and guideline v1.0 pending – see [docs/01_data_annotation.md](docs/01_data_annotation.md) |
+| Step 1 – Data annotation (pilot → corpus) | 1–4 | **main annotation done** (74 eligible stories; second batch added 2026-12-05); blind re-annotation check and guideline v1.0 pending – see [docs/01_data_annotation.md](docs/01_data_annotation.md) |
 | Features & prediction | 5–8 | not started |
 | Masking experiments | 9–10 | not started |
 | Analysis & report | 11–12 | not started |

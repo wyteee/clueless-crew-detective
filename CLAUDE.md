@@ -18,13 +18,13 @@ Course project (Data Mining) "Predicting Culprits in Detective Fiction Under Inc
 9. Do not claim or report numbers that were not produced by code in this repo.
 
 ## Conventions
-- Manifest = three CSVs with the same columns: `manifest/annotations.csv` (30 eligible main stories), `manifest/pilot.csv` (P1–P5), `manifest/excluded.csv` (screened out). `src.annotate` routes each row by story_id/exclusion_reason; never edit them by hand.
+- Manifest = three CSVs with the same columns: `manifest/annotations.csv` (74 eligible main stories), `manifest/pilot.csv` (P1–P5), `manifest/excluded.csv` (screened out). `src.annotate` routes each row by story_id/exclusion_reason; never edit them by hand.
 - Manifest columns: `story_id,title,annotator,culprit,reveal_para_idx,reveal_pct,reveal_quote,aliases,culprit_before_reveal,exclusion_reason,notes`.
 - `exclusion_reason` ∈ `multiple_culprits | non_criminal | unresolved | non_human | culprit_unnamed | other:<text>`.
 - One annotator (`wyte`) does all annotation. Reliability check = blind re-annotation by the same annotator of the pilot + ≥20% of main stories (seed in `src/config.py`), stored in `manifest/review_wyte.csv` with the manifest columns; see `docs/01_data_annotation.md` §5.
 - Notebooks are numbered `NN_name.ipynb`, run top to bottom, outputs cleared before commit.
 
-- `docs/story_list.md` lists only the 30 eligible main stories (no culprits); regenerate it from the manifest when eligibility changes.
+- `docs/story_list.md` lists only the eligible main stories (no culprits); regenerate it with `python -m src.story_list` whenever the manifest changes.
 
 ## Commands
 ```bash
