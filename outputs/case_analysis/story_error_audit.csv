@@ -1,0 +1,75 @@
+story_id,batch,author,principal_node,first_candidates,principal_rank,tie_slots,top3_expected,visibility_rank,visibility_tie_slots,visibility_top3_expected,mention_rank,mention_tie_slots,mention_top3_expected,first_has_accomplice,first_has_confirmed_investigator
+M01,initial_30,Arthur Conan Doyle,John Turner,John Turner,1,1,1.0,4,1,0.0,5,1,0.0,False,False
+M02,initial_30,Arthur Conan Doyle,Joseph Harrison,Annie Harrison,3,1,1.0,2,1,1.0,5,2,0.0,False,False
+M05,initial_30,Arthur Conan Doyle,Jonas Oldacre [as Mr. Cornelius],Lestrade,2,1,1.0,1,1,1.0,3,2,0.5,False,True
+M07,initial_30,Arthur Conan Doyle,Patrick Cairns,Dr. Watson,5,1,0.0,5,1,0.0,7,2,0.0,False,True
+M11,initial_30,Arthur Conan Doyle,Killer Evans [as Mr. John Garrideb],Nathan Garrideb,4,1,0.0,4,1,0.0,4,1,0.0,False,False
+M16,initial_30,G. K. Chesterton,Aristide Valentin,Lady Margaret Graham,10,1,0.0,10,1,0.0,1,1,1.0,False,False
+M17,initial_30,G. K. Chesterton,James Welkin,Isidore Smythe,3,1,1.0,4,1,0.0,4,1,0.0,False,False
+M18,initial_30,G. K. Chesterton,Wilfred Bohun,Father Brown,5,1,0.0,6,1,0.0,1,1,1.0,False,True
+M20,initial_30,Arthur Conan Doyle,Sir George Burnwell,Mary Holder,4,1,0.0,5,1,0.0,5,2,0.0,True,False
+M23,initial_30,Arthur Conan Doyle,Gilchrist,Gilchrist,1,1,1.0,1,1,1.0,5,1,0.0,False,False
+M26,initial_30,Arthur Conan Doyle,Anna,Willoughby Smith,5,1,0.0,1,1,1.0,7,1,0.0,False,False
+M28,initial_30,Arthur Conan Doyle,Reuben Hayes,Reuben Hayes,1,1,1.0,2,1,1.0,7,2,0.0,False,False
+R02,initial_30,G. K. Chesterton,James Erskine Harris,Atkinson,2,1,1.0,2,1,1.0,4,1,0.0,False,False
+R07,initial_30,Arthur Conan Doyle,James Calhoun,Colonel Openshaw,2,1,1.0,2,1,1.0,2,1,1.0,False,False
+R12,initial_30,Arthur Conan Doyle,Beddington,Beddington,1,1,1.0,4,1,0.0,6,1,0.0,False,False
+R21,initial_30,Arthur Conan Doyle,Henderson,John Scott Eccles,5,1,0.0,1,1,1.0,7,1,0.0,False,False
+R23,initial_30,Arthur Conan Doyle,Gennaro Lucca,Mrs. Warren,2,1,1.0,3,1,1.0,5,2,0.0,False,False
+R28,initial_30,Arthur Conan Doyle,Jacky,Dolores,3,1,1.0,3,1,1.0,5,2,0.0,False,False
+R29,initial_30,Arthur Conan Doyle,Mrs. Gibson,Neil Gibson,5,1,0.0,5,1,0.0,6,1,0.0,False,False
+R33,initial_30,Arthur Conan Doyle,Sir Robert Norberton,Stephens,7,1,0.0,7,1,0.0,2,1,1.0,False,False
+C01,initial_30,Agatha Christie,Gregory Rolf,Mary Marvell,5,1,0.0,3,1,1.0,5,1,0.0,False,False
+C02,initial_30,Agatha Christie,Mrs. Maltravers,Mrs. Maltravers,1,1,1.0,1,1,1.0,2,1,1.0,False,False
+C03,initial_30,Agatha Christie,Elsa Hardt,Elsa Hardt,1,1,1.0,1,1,1.0,4,2,0.0,False,False
+C04,initial_30,Agatha Christie,Zoe Havering,Harrington Pace,4,1,0.0,3,1,1.0,2,1,1.0,False,False
+C05,initial_30,Agatha Christie,Mr. Shaw,Mr. Vavasour,2,1,1.0,2,1,1.0,6,1,0.0,False,False
+C06,initial_30,Agatha Christie,Robert Ames,Sir Guy Willard,3,1,1.0,2,1,1.0,2,2,1.0,False,False
+C08,initial_30,Agatha Christie,Captain Daniels,Major Norman,4,1,0.0,3,1,1.0,4,2,0.0,False,False
+C09,initial_30,Agatha Christie,Davenheim [as Billy Kellett],Lowen,2,1,1.0,1,1,1.0,3,1,1.0,False,False
+C10,initial_30,Agatha Christie,Graves,Count Foscatini,2,1,1.0,2,1,1.0,4,1,0.0,False,False
+C12,initial_30,Agatha Christie,Alfred Inglethorp,Cynthia Murdoch,9,1,0.0,5,1,0.0,4,1,0.0,False,False
+W02,added_44,G. K. Chesterton,Samuel Harrogate,Ezza Montano,2,1,1.0,2,1,1.0,3,1,1.0,True,False
+W03,added_44,G. K. Chesterton,Paul Hirsch [as Jules Dubosc],Armand Armagnac,2,1,1.0,6,1,0.0,2,1,1.0,False,False
+W04,added_44,G. K. Chesterton,Parkinson,Isidore Bruno,4,1,0.0,6,1,0.0,6,1,0.0,False,False
+W06,added_44,G. K. Chesterton,Arthur Carstairs,Giles Carstairs,3,1,1.0,1,1,1.0,2,2,1.0,False,False
+W08,added_44,G. K. Chesterton,Admiral Pendragon,Walter Pendragon,2,1,1.0,1,1,1.0,4,1,0.0,False,False
+W09,added_44,G. K. Chesterton,Nigger Ned,Nigger Ned,1,1,1.0,2,1,1.0,5,1,0.0,False,False
+W10,added_44,G. K. Chesterton,Major Putnam,Audrey Watson,5,1,0.0,3,1,1.0,3,1,1.0,False,False
+W12,added_44,G. K. Chesterton,Heinrich Arnhold,Prince Otto,4,1,0.0,4,1,0.0,5,2,0.0,False,False
+S01,added_44,G. K. Chesterton,Sir Arthur Travers,Osric Orm,2,1,1.0,1,1,1.0,6,1,0.0,False,False
+S02,added_44,G. K. Chesterton,John Bankes,Mrs. Bankes,4,1,0.0,5,1,0.0,5,1,0.0,False,False
+S03,added_44,G. K. Chesterton,Jameson,Peregrine Smart,2,1,1.0,4,1,0.0,4,1,0.0,False,False
+S04,added_44,G. K. Chesterton,Mrs. Mandeville,Randall,3,1,1.0,2,1,1.0,7,1,0.0,False,False
+S06,added_44,G. K. Chesterton,James Musgrave,James Musgrave,1,1,1.0,2,1,1.0,3,1,1.0,False,False
+S07,added_44,G. K. Chesterton,Tommy Hunter,Tommy Hunter,1,1,1.0,2,1,1.0,2,2,1.0,False,False
+S08,added_44,G. K. Chesterton,Maurice Mair,Maurice Mair,1,1,1.0,3,1,1.0,2,1,1.0,False,False
+H01,added_44,G. K. Chesterton,Jefferson Jenkins,Halkett,4,1,0.0,1,1,1.0,3,1,1.0,False,False
+H02,added_44,G. K. Chesterton,Hooker Wilson,Sir Walter Carey,4,1,0.0,5,1,0.0,1,1,1.0,False,False
+H03,added_44,G. K. Chesterton,Colonel Morris,Harold March,2,1,1.0,4,1,0.0,5,2,0.0,False,True
+H04,added_44,G. K. Chesterton,Lord Hastings,Captain Boyle,7,1,0.0,5,1,0.0,5,1,0.0,False,False
+H05,added_44,G. K. Chesterton,Lord Merivale,Sir Isaac Hook,5,1,0.0,6,1,0.0,7,2,0.0,False,False
+H06,added_44,G. K. Chesterton,James Haddow,Brain,7,1,0.0,7,1,0.0,6,2,0.0,False,False
+T02,added_44,Agatha Christie,Elise,Mrs. Betts,2,1,1.0,1,1,1.0,8,1,0.0,False,False
+T04,added_44,Agatha Christie,Sir Arthur Merivale,Sir Arthur Merivale,1,1,1.0,1,1,1.0,4,1,0.0,False,False
+T09,added_44,Agatha Christie,Hank Ryder,Hank Ryder,1,1,1.0,1,1,1.0,3,1,1.0,False,False
+T10,added_44,Agatha Christie,Hollaby Junior,Mr. Hollaby,3,1,1.0,2,1,1.0,6,1,0.0,True,False
+T11,added_44,Agatha Christie,Miss Logan,Miss Logan,1,1,1.0,1,1,1.0,3,1,1.0,False,False
+T15,added_44,Agatha Christie,Cicely March,Cicely March,1,1,1.0,2,1,1.0,5,1,0.0,False,False
+Q01,added_44,Agatha Christie,Derek Capel,Marjorie Dilke,2,1,1.0,5,1,0.0,5,1,0.0,False,False
+Q02,added_44,Agatha Christie,Richard Scott,Harley Quin,3,1,1.0,5,1,0.0,3,2,0.5,False,True
+Q03,added_44,Agatha Christie,Eleanor Le Couteau,Richard Harwell,2,1,1.0,3,1,1.0,4,1,0.0,True,False
+Q04,added_44,Agatha Christie,Sir George Barnaby,Henry Thompson,3,1,1.0,5,1,0.0,4,1,0.0,False,False
+Q07,added_44,Agatha Christie,Beatrice Barron,Roley Vavasour,5,1,0.0,2,1,1.0,3,1,1.0,False,False
+Q08,added_44,Agatha Christie,Philip Eastney,Charlie Burns,3,1,1.0,1,1,1.0,2,1,1.0,False,False
+Q09,added_44,Agatha Christie,Hugo Charnley,Monica Ford [as Miss Aspasia Glen],8,1,0.0,8,1,0.0,9,1,0.0,True,False
+Q10,added_44,Agatha Christie,David Keeley,Mrs. Graham,6,1,0.0,7,1,0.0,4,2,0.0,False,False
+C13,added_44,Agatha Christie,Gracie Kidd [as Jane Mason],Japp,5,1,0.0,3,1,1.0,3,1,1.0,False,True
+C14,added_44,Agatha Christie,Marthe Daubreuil,Jack Renauld,3,1,1.0,1,1,1.0,9,1,0.0,False,False
+C15,added_44,Agatha Christie,Dr. Sheppard,Flora Ackroyd,10,1,0.0,11,1,0.0,9,1,0.0,False,False
+C17,added_44,Agatha Christie,Richard Knighton,Mr. Aarons,3,1,1.0,9,1,0.0,6,1,0.0,False,True
+C18,added_44,Agatha Christie,Anne Protheroe,Lettice Protheroe,5,1,0.0,19,1,0.0,4,1,0.0,False,False
+C19,added_44,Agatha Christie,Jimmy Thesiger,Mosgorovsky,20,1,0.0,22,1,0.0,2,1,1.0,False,True
+C20,added_44,Agatha Christie,Sir James Peel Edgerton,Conrad,2,1,1.0,2,1,1.0,4,1,0.0,False,False
+C21,added_44,Agatha Christie,Sir Eustace Pedler,Arthur Minks,8,1,0.0,13,1,0.0,3,1,1.0,True,False
+C22,added_44,Agatha Christie,Angèle Mory [as Mademoiselle Brun],M. Lemoine,18,1,0.0,19,1,0.0,21,4,0.0,False,True

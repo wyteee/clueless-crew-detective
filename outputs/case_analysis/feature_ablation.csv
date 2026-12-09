@@ -1,0 +1,50 @@
+story_id,combo,top_candidate,principal_rank,tie_slots
+W02,V,Father Brown,2,1
+W02,I,Muscari,3,1
+W02,C,Ethel Harrogate,2,1
+W02,V+I,Ezza Montano,2,1
+W02,V+C,Ethel Harrogate,2,1
+W02,I+C,Ezza Montano,2,1
+W02,V+I+C,Ezza Montano,2,1
+S08,V,James Mair,3,1
+S08,I,Maurice Mair,1,1
+S08,C,Father Brown,7,1
+S08,V+I,Maurice Mair,1,1
+S08,V+C,James Mair,2,1
+S08,I+C,Father Brown,3,1
+S08,V+I+C,Maurice Mair,1,1
+H01,V,Jefferson Jenkins,1,1
+H01,I,Horne Fisher,4,1
+H01,C,Sir Howard Horne,6,1
+H01,V+I,Major Burke,2,1
+H01,V+C,Jefferson Jenkins,1,1
+H01,I+C,Sir Howard Horne,7,1
+H01,V+I+C,Halkett,4,1
+T09,V,Hank Ryder,1,1
+T09,I,Tommy Beresford,4,1
+T09,C,Hank Ryder,1,1
+T09,V+I,Hank Ryder,1,1
+T09,V+C,Hank Ryder,1,1
+T09,I+C,Hank Ryder,1,1
+T09,V+I+C,Hank Ryder,1,1
+Q03,V,Stephen Grant,3,1
+Q03,I,Richard Harwell,2,1
+Q03,C,Harley Quin,2,1
+Q03,V+I,Richard Harwell,2,1
+Q03,V+C,Richard Harwell,2,1
+Q03,I+C,Eleanor Le Couteau,1,1
+Q03,V+I+C,Richard Harwell,2,1
+C19,V,Superintendent Battle,22,1
+C19,I,Eileen Brent,2,1
+C19,C,Rupert Bateman,23,1
+C19,V+I,Superintendent Battle,19,1
+C19,V+C,Mosgorovsky,22,1
+C19,I+C,Bill Eversleigh,17,1
+C19,V+I+C,Mosgorovsky,20,1
+C20,V,Conrad,2,1
+C20,I,Prudence Cowley,4,1
+C20,C,Conrad,8,1
+C20,V+I,Conrad,2,1
+C20,V+C,Conrad,3,1
+C20,I+C,Dr. Hall,7,1
+C20,V+I+C,Conrad,2,1

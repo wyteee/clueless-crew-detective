@@ -1,0 +1,75 @@
+story_id,author,book,n_paragraphs,reveal_paragraph,reveal_share,late_reveal,quote_matches,aliases_match,principal_has_form,reveal_pct_matches,batch
+M01,Arthur Conan Doyle,The Adventures of Sherlock Holmes,215,186,0.8651162790697674,True,True,True,True,True,initial_30
+M02,Arthur Conan Doyle,The Memoirs of Sherlock Holmes,377,358,0.9496021220159151,True,True,True,True,True,initial_30
+M05,Arthur Conan Doyle,The Return of Sherlock Holmes,213,180,0.8450704225352113,True,True,True,True,True,initial_30
+M07,Arthur Conan Doyle,The Return of Sherlock Holmes,195,176,0.9025641025641026,True,True,True,True,True,initial_30
+M11,Arthur Conan Doyle,The Case-Book of Sherlock Holmes,149,120,0.8053691275167785,True,True,True,True,True,initial_30
+M16,G. K. Chesterton,The Innocence of Father Brown,152,148,0.9736842105263158,True,True,True,True,True,initial_30
+M17,G. K. Chesterton,The Innocence of Father Brown,125,116,0.928,True,True,True,True,True,initial_30
+M18,G. K. Chesterton,The Innocence of Father Brown,137,134,0.9781021897810219,True,True,True,True,True,initial_30
+M20,Arthur Conan Doyle,The Adventures of Sherlock Holmes,222,203,0.9144144144144144,True,True,True,True,True,initial_30
+M23,Arthur Conan Doyle,The Return of Sherlock Holmes,212,190,0.8962264150943396,True,True,True,True,True,initial_30
+M26,Arthur Conan Doyle,The Return of Sherlock Holmes,182,151,0.8296703296703297,True,True,True,True,True,initial_30
+M28,Arthur Conan Doyle,The Return of Sherlock Holmes,349,313,0.8968481375358166,True,True,True,True,True,initial_30
+R02,G. K. Chesterton,The Innocence of Father Brown,155,149,0.9612903225806452,True,True,True,True,True,initial_30
+R07,Arthur Conan Doyle,The Adventures of Sherlock Holmes,178,163,0.9157303370786517,True,True,True,True,True,initial_30
+R12,Arthur Conan Doyle,The Memoirs of Sherlock Holmes,191,189,0.9895287958115183,True,True,True,True,True,initial_30
+R21,Arthur Conan Doyle,His Last Bow,252,206,0.8174603174603174,True,True,True,True,True,initial_30
+R23,Arthur Conan Doyle,His Last Bow,172,150,0.872093023255814,True,True,True,True,True,initial_30
+R28,Arthur Conan Doyle,The Case-Book of Sherlock Holmes,190,171,0.9,True,True,True,True,True,initial_30
+R29,Arthur Conan Doyle,The Case-Book of Sherlock Holmes,249,247,0.9919678714859438,True,True,True,True,True,initial_30
+R33,Arthur Conan Doyle,The Case-Book of Sherlock Holmes,199,169,0.8492462311557789,True,True,True,True,True,initial_30
+C01,Agatha Christie,Poirot Investigates,287,265,0.9233449477351916,True,True,True,True,True,initial_30
+C02,Agatha Christie,Poirot Investigates,181,171,0.9447513812154696,True,True,True,True,True,initial_30
+C03,Agatha Christie,Poirot Investigates,180,157,0.8722222222222222,True,True,True,True,True,initial_30
+C04,Agatha Christie,Poirot Investigates,135,117,0.8666666666666667,True,True,True,True,True,initial_30
+C05,Agatha Christie,Poirot Investigates,120,119,0.9916666666666667,True,True,True,True,True,initial_30
+C06,Agatha Christie,Poirot Investigates,180,168,0.9333333333333333,True,True,True,True,True,initial_30
+C08,Agatha Christie,Poirot Investigates,240,225,0.9375,True,True,True,True,True,initial_30
+C09,Agatha Christie,Poirot Investigates,162,139,0.8580246913580247,True,True,True,True,True,initial_30
+C10,Agatha Christie,Poirot Investigates,138,135,0.9782608695652174,True,True,True,True,True,initial_30
+C12,Agatha Christie,The Mysterious Affair at Styles,2563,2424,0.945766679672259,True,True,True,True,True,initial_30
+W02,G. K. Chesterton,The Wisdom of Father Brown,111,106,0.954954954954955,True,True,True,True,True,added_44
+W03,G. K. Chesterton,The Wisdom of Father Brown,95,95,1.0,True,True,True,True,True,added_44
+W04,G. K. Chesterton,The Wisdom of Father Brown,99,86,0.8686868686868687,True,True,True,True,True,added_44
+W06,G. K. Chesterton,The Wisdom of Father Brown,85,77,0.9058823529411765,True,True,True,True,True,added_44
+W08,G. K. Chesterton,The Wisdom of Father Brown,105,95,0.9047619047619048,True,True,True,True,True,added_44
+W09,G. K. Chesterton,The Wisdom of Father Brown,119,104,0.8739495798319328,True,True,True,True,True,added_44
+W10,G. K. Chesterton,The Wisdom of Father Brown,90,84,0.9333333333333333,True,True,True,True,True,added_44
+W12,G. K. Chesterton,The Wisdom of Father Brown,74,63,0.8513513513513513,True,True,True,True,True,added_44
+S01,G. K. Chesterton,The Secret of Father Brown,150,138,0.92,True,True,True,True,True,added_44
+S02,G. K. Chesterton,The Secret of Father Brown,161,142,0.8819875776397516,True,True,True,True,True,added_44
+S03,G. K. Chesterton,The Secret of Father Brown,130,116,0.8923076923076924,True,True,True,True,True,added_44
+S04,G. K. Chesterton,The Secret of Father Brown,133,114,0.8571428571428571,True,True,True,True,True,added_44
+S06,G. K. Chesterton,The Secret of Father Brown,128,107,0.8359375,True,True,True,True,True,added_44
+S07,G. K. Chesterton,The Secret of Father Brown,132,124,0.9393939393939394,True,True,True,True,True,added_44
+S08,G. K. Chesterton,The Secret of Father Brown,162,148,0.9135802469135802,True,True,True,True,True,added_44
+H01,G. K. Chesterton,The Man Who Knew Too Much,125,107,0.856,True,True,True,True,True,added_44
+H02,G. K. Chesterton,The Man Who Knew Too Much,134,116,0.8656716417910447,True,True,True,True,True,added_44
+H03,G. K. Chesterton,The Man Who Knew Too Much,108,90,0.8333333333333334,True,True,True,True,True,added_44
+H04,G. K. Chesterton,The Man Who Knew Too Much,126,106,0.8412698412698413,True,True,True,True,True,added_44
+H05,G. K. Chesterton,The Man Who Knew Too Much,139,136,0.9784172661870504,True,True,True,True,True,added_44
+H06,G. K. Chesterton,The Man Who Knew Too Much,133,129,0.9699248120300752,True,True,True,True,True,added_44
+T02,Agatha Christie,Partners in Crime,235,230,0.9787234042553191,True,True,True,True,True,added_44
+T04,Agatha Christie,Partners in Crime,212,179,0.8443396226415094,True,True,True,True,True,added_44
+T09,Agatha Christie,Partners in Crime,186,167,0.8978494623655914,True,True,True,True,True,added_44
+T10,Agatha Christie,Partners in Crime,128,116,0.90625,True,True,True,True,True,added_44
+T11,Agatha Christie,Partners in Crime,263,248,0.9429657794676806,True,True,True,True,True,added_44
+T15,Agatha Christie,Partners in Crime,210,196,0.9333333333333333,True,True,True,True,True,added_44
+Q01,Agatha Christie,The Mysterious Mr. Quin,198,173,0.8737373737373737,True,True,True,True,True,added_44
+Q02,Agatha Christie,The Mysterious Mr. Quin,247,240,0.97165991902834,True,True,True,True,True,added_44
+Q03,Agatha Christie,The Mysterious Mr. Quin,203,174,0.8571428571428571,True,True,True,True,True,added_44
+Q04,Agatha Christie,The Mysterious Mr. Quin,184,157,0.8532608695652174,True,True,True,True,True,added_44
+Q07,Agatha Christie,The Mysterious Mr. Quin,212,205,0.9669811320754716,True,True,True,True,True,added_44
+Q08,Agatha Christie,The Mysterious Mr. Quin,182,157,0.8626373626373627,True,True,True,True,True,added_44
+Q09,Agatha Christie,The Mysterious Mr. Quin,266,236,0.8872180451127819,True,True,True,True,True,added_44
+Q10,Agatha Christie,The Mysterious Mr. Quin,275,249,0.9054545454545454,True,True,True,True,True,added_44
+C13,Agatha Christie,The Plymouth Express Affair,207,198,0.9565217391304348,True,True,True,True,True,added_44
+C14,Agatha Christie,The Murder on the Links,2652,2551,0.9619155354449472,True,True,True,True,True,added_44
+C15,Agatha Christie,The Murder of Roger Ackroyd,3205,3156,0.9847113884555382,True,True,True,True,True,added_44
+C17,Agatha Christie,The Mystery of the Blue Train,3299,3202,0.9705971506517126,True,True,True,True,True,added_44
+C18,Agatha Christie,The Murder at the Vicarage,3346,3200,0.9563658099222953,True,True,True,True,True,added_44
+C19,Agatha Christie,The Seven Dials Mystery,3269,3177,0.9718568369531967,True,True,True,True,True,added_44
+C20,Agatha Christie,The Secret Adversary,3239,3060,0.9447360296387775,True,True,True,True,True,added_44
+C21,Agatha Christie,The Man in the Brown Suit,2630,2333,0.8870722433460076,True,True,True,True,True,added_44
+C22,Agatha Christie,The Secret of Chimneys,3540,3320,0.9378531073446328,True,True,True,True,True,added_44

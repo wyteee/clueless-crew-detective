@@ -1,0 +1,21 @@
+condition,pattern,seed,hidden_share,principal_rank,first_candidate,rr
+delete_scattered_20_s0,scattered,0,0.20071492403932079,1,Samuel Harrogate,1.0
+delete_scattered_20_s1,scattered,1,0.20035746201966043,1,Samuel Harrogate,1.0
+delete_scattered_20_s2,scattered,2,0.2035746201966041,2,Ezza Montano,0.5
+delete_scattered_20_s3,scattered,3,0.2019660411081322,3,Ezza Montano,0.3333333333333333
+delete_scattered_20_s4,scattered,4,0.19999999999999996,4,Ezza Montano,0.25
+delete_scattered_20_s5,scattered,5,0.20035746201966043,3,Ethel Harrogate,0.3333333333333333
+delete_scattered_20_s6,scattered,6,0.20589812332439683,1,Samuel Harrogate,1.0
+delete_scattered_20_s7,scattered,7,0.20160857908847185,3,Ezza Montano,0.3333333333333333
+delete_scattered_20_s8,scattered,8,0.20107238605898126,1,Samuel Harrogate,1.0
+delete_scattered_20_s9,scattered,9,0.205183199285076,3,Ezza Montano,0.3333333333333333
+delete_continuous_20_s0,continuous,0,0.19946380697050936,1,Samuel Harrogate,1.0
+delete_continuous_20_s1,continuous,1,0.1974977658623771,1,Samuel Harrogate,1.0
+delete_continuous_20_s2,continuous,2,0.1996425379803396,1,Samuel Harrogate,1.0
+delete_continuous_20_s3,continuous,3,0.20160857908847185,1,Samuel Harrogate,1.0
+delete_continuous_20_s4,continuous,4,0.19731903485254687,2,Ezza Montano,0.5
+delete_continuous_20_s5,continuous,5,0.199106344950849,1,Samuel Harrogate,1.0
+delete_continuous_20_s6,continuous,6,0.19892761394101877,1,Samuel Harrogate,1.0
+delete_continuous_20_s7,continuous,7,0.20107238605898126,2,Ezza Montano,0.5
+delete_continuous_20_s8,continuous,8,0.1969615728328865,1,Samuel Harrogate,1.0
+delete_continuous_20_s9,continuous,9,0.2001787310098302,1,Samuel Harrogate,1.0
