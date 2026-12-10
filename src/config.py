@@ -53,3 +53,9 @@ LC_SIZES = [10, 20, 40, 60]
 LC_SEEDS = list(range(10))
 # Exploratory E5: story-bootstrap refits for the descriptive author-specific coefficients
 COEF_BOOT = 200
+# Exploratory E6-E9 (src/reading.py): information-matched prefixes in pre-reveal words, and a dense
+# grid of pre-reveal word shares for the earliest-correct and trajectory analyses
+WORD_PREFIXES = [1000, 2000, 4000, 8000]
+DENSE_SHARES = [round(0.05 * k, 2) for k in range(1, 21)]
+# E8: a first place counts as the model's guess only if it lasts this many consecutive grid points
+E8_MIN_RUN = 2

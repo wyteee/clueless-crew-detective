@@ -120,7 +120,7 @@ def base_character(node):
 
 
 def eligible_story_ids():
-    """The 30 eligible main stories (pilot excluded)."""
+    """The eligible main stories (pilot excluded)."""
     return pd.read_csv(ROOT / "manifest" / "annotations.csv").story_id.tolist()
 
 

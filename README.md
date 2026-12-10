@@ -10,7 +10,7 @@ Can we predict the culprit of a detective story *before* the solution is reveale
 - **Features (code):** visibility (mention frequency, first appearance), interaction (paragraph co-occurrence network degree), crime language (crime-term frequency near each character). 7 feature-group combinations.
 - **Model (v2):** penalised conditional logit over the candidates of each story (main); L2 logistic regression as comparison; baselines = random ranking, mention frequency. C fixed at 1.0 with a sensitivity table.
 - **Experiments:** (1) reveal-free prefix at 20/40/60/80% (stories whose reveal is not after 80% of the paragraphs are excluded, `other:reveal_before_80pct`); (2) at 80%, remove ~10/20/30% of words as scattered sentences vs. one continuous passage, fixed seeds; roster held fixed; train unmasked, test masked.
-- **Evaluation (v2):** leave-one-story-out over the eligible stories (pilot excluded; the v2/v3 runs used the first 30), Top-1 and MRR scored against the principal culprit, paired comparisons and story-level bootstrap CIs, coverage and metrics conditional on a visible culprit reported (absent culprit = failure). Aliases use only pre-reveal evidence (pseudonyms linked at/after the reveal stay separate nodes). Every change from v1 is listed in [docs/03_revision_plan.md](docs/03_revision_plan.md).
+- **Evaluation (v2):** leave-one-story-out over the eligible stories (pilot excluded; all 74 stories since 2026-12-08; the earlier v2/v3 runs in `outputs/v2`, `outputs/v3` used the first 30), Top-1 and MRR scored against the principal culprit, paired comparisons and story-level bootstrap CIs, coverage and metrics conditional on a visible culprit reported (absent culprit = failure). Aliases use only pre-reveal evidence (pseudonyms linked at/after the reveal stay separate nodes). Every change from v1 is listed in [docs/03_revision_plan.md](docs/03_revision_plan.md).
 
 ## Repo layout
 ```
@@ -23,8 +23,11 @@ manifest/excluded.csv        screened-out candidates with exclusion_reason
 manifest/alias_links.csv     pseudonym / maiden-name links (paragraph + quote)
 docs/                guideline, step docs, story list
 notebooks/           numbered notebooks (01_prepare_corpus, ...)
-src/                 reusable code (features, masking, evaluate, experiments)
-outputs/v3/          current results (python -m src.experiments; v2 code + guideline v0.13 annotations)
+src/                 reusable code (features, masking, evaluate, experiments, exploratory, reading)
+outputs/v4/          74-story run of the v3 and v4 feature sets (CCD_FEATURE_SET=v4 python -m src.experiments)
+outputs/v4_diagnostics/  feature correlations and the leakage check (python -m src.feature_diagnostics)
+outputs/exploratory/ exploratory analyses E1-E9 (python -m src.exploratory, python -m src.reading)
+outputs/v3/          v3 results on the first 30 stories (v2 code + guideline v0.13 annotations)
 outputs/v3_full_alias/  sensitivity run with all alias links merged
 outputs/v2/, outputs/v2_full_alias/  v2 results before the annotation changes
 outputs/v1_initial/  first run (5-fold, logistic regression, full alias merges), kept for comparison
@@ -43,9 +46,9 @@ Open the folder **at the repo root** in VS Code and select the `.venv` kernel fo
 | Phase | Weeks | Status |
 |---|---|---|
 | Step 1 – Data annotation (pilot → corpus) | 1–4 | **main annotation done**: 74 eligible stories (30 + second batch of 44 added 2026-12-05); guideline v0.14 (handles for unnamed principals, investigators in rosters) – see [docs/01_data_annotation.md](docs/01_data_annotation.md) |
-| Features & prediction | 5–8 | **v2 run done** on the first 30 stories (revised after proposal feedback) – see [docs/02_features_and_experiments.md](docs/02_features_and_experiments.md), [docs/03_revision_plan.md](docs/03_revision_plan.md); rerun on 74 stories pending |
-| Masking experiments | 9–10 | **v2 run done** on the first 30 stories (`python -m src.experiments`, ~5 min); rerun on 74 stories pending |
-| Analysis & report | 11–12 | not started |
+| Features & prediction | 5–8 | **done on 74 stories**: v3 features (V+I+C conditional logit) are the main model; the v4 feature revision did not beat it and is kept as a documented comparison – see [docs/02_features_and_experiments.md](docs/02_features_and_experiments.md), [docs/03_revision_plan.md](docs/03_revision_plan.md), [docs/05_feature_revision.md](docs/05_feature_revision.md) |
+| Masking experiments | 9–10 | **done on 74 stories** (`python -m src.experiments`); exploratory follow-ups E1–E9 (learning curve, author-wise evaluation, information-matched prefixes, targeted deletion, earliest correct guess, suspicion trajectories) in [docs/06_exploratory.md](docs/06_exploratory.md) |
+| Analysis & report | 11–12 | in progress; changes are logged in [CHANGELOG.md](CHANGELOG.md) |
 
 ## Collaboration rules
 - Annotation and preprocessing are done by one person, committing directly to `main`.

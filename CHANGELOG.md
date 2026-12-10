@@ -2,6 +2,27 @@
 
 Changes to data, annotation guideline, pipeline and results, newest first. Details of each analysis version are in `docs/`; the full history is in `git log`.
 
+## 2026-12-09 (later) — Reading analyses E6–E9, docs refreshed (branch `feature-revision-v4`)
+
+Exploratory only; the main model and its results are unchanged.
+
+**Added**
+- `src/reading.py` (`python -m src.reading`; `--report-only` redoes the summaries). Writes `outputs/exploratory/e6_*` to `e9_*`; see docs/06_exploratory.md.
+  - E6: prefixes by pre-reveal word count, and results by culprit mentions visible;
+  - E7: targeted deletion (half the culprit's sentences, detective-proxy sentences, crime-term sentences) against matched random deletion;
+  - E8: the first held point (first alone at ≥ 2 consecutive grid points, `E8_MIN_RUN`) and the stable point at which the culprit is ranked first, on a 5%–100% grid of pre-reveal words. The grid is at chance level below about 20%, so single-point hits are not counted;
+  - E9: candidate probabilities on the same grid (entropy, culprit probability relative to uniform, model red herrings).
+  - The full-text point reproduces the main result (MRR 0.435, Top-1 14/74).
+- Config constants `WORD_PREFIXES`, `DENSE_SHARES`, `E8_MIN_RUN`.
+- Figures `e6_reading_axes.png`, `e7_deletion.png`, `e8_e9_reading.png` (`src/report_figures.py`).
+
+**Changed**
+- README.md and CLAUDE.md: the current phase now says 74 stories, v3 V+I+C as the main model, v4 as a comparison, and E1–E9 as exploratory.
+- `features.eligible_story_ids` docstring no longer says 30 stories.
+
+**Not done**
+- LLM memorisation test (original vs anonymised text vs title and roster only): it needs an external LLM API; waiting for a decision.
+
 ## 2026-12-09 — Feature revision v4 and exploratory analyses (branch `feature-revision-v4`)
 
 The main model is unchanged: v3 features, V+I+C, conditional logit. Without `CCD_FEATURE_SET`, every script reproduces v3 exactly. This was checked against `main`: identical features on the 74 stories and P1–P5, and identical LOSO results on P1–P5.

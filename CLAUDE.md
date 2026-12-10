@@ -4,7 +4,7 @@
 Course project (Data Mining) "Predicting Culprits in Detective Fiction Under Incomplete Information". See README.md for the design. Team members mostly write in Chinese; reply in the language the user uses. Code, comments and docs stay in English.
 
 ## Current phase
-Annotation done (74 eligible stories, guideline v0.14; no reliability re-annotation); features, prediction and masking experiments in v2, run so far on the first 30 stories (`docs/02_features_and_experiments.md`, changes from v1 in `docs/03_revision_plan.md`). Read `docs/01_data_annotation.md` and `docs/annotation_guideline.md` before touching data.
+Annotation done (74 eligible stories, guideline v0.14; no reliability re-annotation); features, prediction and masking experiments run on all 74 stories (`docs/02_features_and_experiments.md`, changes from v1 in `docs/03_revision_plan.md`). The main model is still the v3 feature set (V+I+C conditional logit, MRR 0.435); the v4 feature revision (`docs/05_feature_revision.md`, `CCD_FEATURE_SET=v4`) did not beat it. Exploratory analyses E1–E9 (`src/exploratory.py`, `src/reading.py`, `docs/06_exploratory.md`) are not pre-declared and must be reported as exploratory. Changes are logged in `CHANGELOG.md`. Read `docs/01_data_annotation.md` and `docs/annotation_guideline.md` before touching data.
 
 ## Hard rules
 1. `data/raw/` is immutable. Never edit or regenerate by hand.
