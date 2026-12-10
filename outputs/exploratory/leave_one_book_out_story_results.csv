@@ -1,0 +1,297 @@
+story_id,method,top1,rr,failure_type,culprit_visible,n_candidates,group
+R21,V,1.0,1.0,hit,True,10,His Last Bow
+R23,V,0.0,0.3333333333333333,ranking_error,True,8,His Last Bow
+R21,V+I+C,0.0,0.2,ranking_error,True,10,His Last Bow
+R23,V+I+C,0.0,0.5,ranking_error,True,8,His Last Bow
+R21,V+I+C+S,0.0,0.14285714285714285,ranking_error,True,10,His Last Bow
+R23,V+I+C+S,0.0,0.5,ranking_error,True,8,His Last Bow
+R21,A+S,0.0,0.14285714285714285,ranking_error,True,10,His Last Bow
+R23,A+S,0.0,0.5,ranking_error,True,8,His Last Bow
+T02,V,0.0,0.5,ranking_error,True,12,Partners in Crime
+T04,V,0.0,0.5,ranking_error,True,6,Partners in Crime
+T09,V,1.0,1.0,hit,True,9,Partners in Crime
+T10,V,0.0,0.3333333333333333,ranking_error,True,9,Partners in Crime
+T11,V,0.0,0.5,ranking_error,True,11,Partners in Crime
+T15,V,0.0,0.5,ranking_error,True,8,Partners in Crime
+T02,V+I+C,0.0,0.5,ranking_error,True,12,Partners in Crime
+T04,V+I+C,0.0,0.5,ranking_error,True,6,Partners in Crime
+T09,V+I+C,1.0,1.0,hit,True,9,Partners in Crime
+T10,V+I+C,0.0,0.2,ranking_error,True,9,Partners in Crime
+T11,V+I+C,1.0,1.0,hit,True,11,Partners in Crime
+T15,V+I+C,1.0,1.0,hit,True,8,Partners in Crime
+T02,V+I+C+S,0.0,0.1,ranking_error,True,12,Partners in Crime
+T04,V+I+C+S,0.0,0.3333333333333333,ranking_error,True,6,Partners in Crime
+T09,V+I+C+S,0.0,0.3333333333333333,ranking_error,True,9,Partners in Crime
+T10,V+I+C+S,1.0,1.0,hit,True,9,Partners in Crime
+T11,V+I+C+S,0.0,0.3333333333333333,ranking_error,True,11,Partners in Crime
+T15,V+I+C+S,1.0,1.0,hit,True,8,Partners in Crime
+T02,A+S,0.0,0.1,ranking_error,True,12,Partners in Crime
+T04,A+S,0.0,0.3333333333333333,ranking_error,True,6,Partners in Crime
+T09,A+S,0.0,0.3333333333333333,ranking_error,True,9,Partners in Crime
+T10,A+S,1.0,1.0,hit,True,9,Partners in Crime
+T11,A+S,0.0,0.3333333333333333,ranking_error,True,11,Partners in Crime
+T15,A+S,1.0,1.0,hit,True,8,Partners in Crime
+C01,V,0.0,0.3333333333333333,ranking_error,True,7,Poirot Investigates
+C02,V,1.0,1.0,hit,True,6,Poirot Investigates
+C03,V,1.0,1.0,hit,True,7,Poirot Investigates
+C04,V,0.0,0.3333333333333333,ranking_error,True,7,Poirot Investigates
+C05,V,0.0,0.5,ranking_error,True,8,Poirot Investigates
+C06,V,0.0,0.5,ranking_error,True,12,Poirot Investigates
+C08,V,0.0,0.3333333333333333,ranking_error,True,9,Poirot Investigates
+C09,V,1.0,1.0,hit,True,8,Poirot Investigates
+C10,V,0.0,0.5,ranking_error,True,8,Poirot Investigates
+C01,V+I+C,0.0,0.2,ranking_error,True,7,Poirot Investigates
+C02,V+I+C,1.0,1.0,hit,True,6,Poirot Investigates
+C03,V+I+C,1.0,1.0,hit,True,7,Poirot Investigates
+C04,V+I+C,0.0,0.25,ranking_error,True,7,Poirot Investigates
+C05,V+I+C,0.0,0.5,ranking_error,True,8,Poirot Investigates
+C06,V+I+C,0.0,0.3333333333333333,ranking_error,True,12,Poirot Investigates
+C08,V+I+C,0.0,0.25,ranking_error,True,9,Poirot Investigates
+C09,V+I+C,0.0,0.5,ranking_error,True,8,Poirot Investigates
+C10,V+I+C,0.0,0.5,ranking_error,True,8,Poirot Investigates
+C01,V+I+C+S,0.0,0.25,ranking_error,True,7,Poirot Investigates
+C02,V+I+C+S,1.0,1.0,hit,True,6,Poirot Investigates
+C03,V+I+C+S,1.0,1.0,hit,True,7,Poirot Investigates
+C04,V+I+C+S,0.0,0.5,ranking_error,True,7,Poirot Investigates
+C05,V+I+C+S,1.0,1.0,hit,True,8,Poirot Investigates
+C06,V+I+C+S,0.0,0.1,ranking_error,True,12,Poirot Investigates
+C08,V+I+C+S,1.0,1.0,hit,True,9,Poirot Investigates
+C09,V+I+C+S,1.0,1.0,hit,True,8,Poirot Investigates
+C10,V+I+C+S,0.0,0.5,ranking_error,True,8,Poirot Investigates
+C01,A+S,0.0,0.25,ranking_error,True,7,Poirot Investigates
+C02,A+S,1.0,1.0,hit,True,6,Poirot Investigates
+C03,A+S,1.0,1.0,hit,True,7,Poirot Investigates
+C04,A+S,1.0,1.0,hit,True,7,Poirot Investigates
+C05,A+S,1.0,1.0,hit,True,8,Poirot Investigates
+C06,A+S,0.0,0.125,ranking_error,True,12,Poirot Investigates
+C08,A+S,1.0,1.0,hit,True,9,Poirot Investigates
+C09,A+S,0.0,0.5,ranking_error,True,8,Poirot Investigates
+C10,A+S,0.0,0.5,ranking_error,True,8,Poirot Investigates
+M01,V,0.0,0.25,ranking_error,True,9,The Adventures of Sherlock Holmes
+M20,V,0.0,0.2,ranking_error,True,8,The Adventures of Sherlock Holmes
+R07,V,0.0,0.5,ranking_error,True,6,The Adventures of Sherlock Holmes
+M01,V+I+C,1.0,1.0,hit,True,9,The Adventures of Sherlock Holmes
+M20,V+I+C,0.0,0.25,ranking_error,True,8,The Adventures of Sherlock Holmes
+R07,V+I+C,0.0,0.5,ranking_error,True,6,The Adventures of Sherlock Holmes
+M01,V+I+C+S,0.0,0.3333333333333333,ranking_error,True,9,The Adventures of Sherlock Holmes
+M20,V+I+C+S,0.0,0.25,ranking_error,True,8,The Adventures of Sherlock Holmes
+R07,V+I+C+S,1.0,1.0,hit,True,6,The Adventures of Sherlock Holmes
+M01,A+S,0.0,0.3333333333333333,ranking_error,True,9,The Adventures of Sherlock Holmes
+M20,A+S,0.0,0.25,ranking_error,True,8,The Adventures of Sherlock Holmes
+R07,A+S,1.0,1.0,hit,True,6,The Adventures of Sherlock Holmes
+M11,V,0.0,0.25,ranking_error,True,5,The Case-Book of Sherlock Holmes
+R28,V,0.0,0.3333333333333333,ranking_error,True,6,The Case-Book of Sherlock Holmes
+R29,V,0.0,0.2,ranking_error,True,8,The Case-Book of Sherlock Holmes
+R33,V,0.0,0.14285714285714285,ranking_error,True,9,The Case-Book of Sherlock Holmes
+M11,V+I+C,0.0,0.25,ranking_error,True,5,The Case-Book of Sherlock Holmes
+R28,V+I+C,0.0,0.3333333333333333,ranking_error,True,6,The Case-Book of Sherlock Holmes
+R29,V+I+C,0.0,0.2,ranking_error,True,8,The Case-Book of Sherlock Holmes
+R33,V+I+C,0.0,0.14285714285714285,ranking_error,True,9,The Case-Book of Sherlock Holmes
+M11,V+I+C+S,1.0,1.0,hit,True,5,The Case-Book of Sherlock Holmes
+R28,V+I+C+S,0.0,0.16666666666666666,ranking_error,True,6,The Case-Book of Sherlock Holmes
+R29,V+I+C+S,1.0,1.0,hit,True,8,The Case-Book of Sherlock Holmes
+R33,V+I+C+S,0.0,0.5,ranking_error,True,9,The Case-Book of Sherlock Holmes
+M11,A+S,1.0,1.0,hit,True,5,The Case-Book of Sherlock Holmes
+R28,A+S,0.0,0.16666666666666666,ranking_error,True,6,The Case-Book of Sherlock Holmes
+R29,A+S,1.0,1.0,hit,True,8,The Case-Book of Sherlock Holmes
+R33,A+S,0.0,0.3333333333333333,ranking_error,True,9,The Case-Book of Sherlock Holmes
+M16,V,0.0,0.1,ranking_error,True,10,The Innocence of Father Brown
+M17,V,0.0,0.25,ranking_error,True,6,The Innocence of Father Brown
+M18,V,0.0,0.16666666666666666,ranking_error,True,6,The Innocence of Father Brown
+R02,V,0.0,0.5,ranking_error,True,6,The Innocence of Father Brown
+M16,V+I+C,0.0,0.1,ranking_error,True,10,The Innocence of Father Brown
+M17,V+I+C,0.0,0.3333333333333333,ranking_error,True,6,The Innocence of Father Brown
+M18,V+I+C,0.0,0.2,ranking_error,True,6,The Innocence of Father Brown
+R02,V+I+C,0.0,0.5,ranking_error,True,6,The Innocence of Father Brown
+M16,V+I+C+S,0.0,0.125,ranking_error,True,10,The Innocence of Father Brown
+M17,V+I+C+S,0.0,0.5,ranking_error,True,6,The Innocence of Father Brown
+M18,V+I+C+S,0.0,0.25,ranking_error,True,6,The Innocence of Father Brown
+R02,V+I+C+S,0.0,0.16666666666666666,ranking_error,True,6,The Innocence of Father Brown
+M16,A+S,0.0,0.1111111111111111,ranking_error,True,10,The Innocence of Father Brown
+M17,A+S,0.0,0.5,ranking_error,True,6,The Innocence of Father Brown
+M18,A+S,0.0,0.25,ranking_error,True,6,The Innocence of Father Brown
+R02,A+S,0.0,0.16666666666666666,ranking_error,True,6,The Innocence of Father Brown
+H01,V,1.0,1.0,hit,True,7,The Man Who Knew Too Much
+H02,V,0.0,0.3333333333333333,ranking_error,True,6,The Man Who Knew Too Much
+H03,V,0.0,0.25,ranking_error,True,6,The Man Who Knew Too Much
+H04,V,0.0,0.2,ranking_error,True,7,The Man Who Knew Too Much
+H05,V,0.0,0.16666666666666666,ranking_error,True,8,The Man Who Knew Too Much
+H06,V,0.0,0.14285714285714285,ranking_error,True,7,The Man Who Knew Too Much
+H01,V+I+C,0.0,0.3333333333333333,ranking_error,True,7,The Man Who Knew Too Much
+H02,V+I+C,0.0,0.25,ranking_error,True,6,The Man Who Knew Too Much
+H03,V+I+C,0.0,0.3333333333333333,ranking_error,True,6,The Man Who Knew Too Much
+H04,V+I+C,0.0,0.16666666666666666,ranking_error,True,7,The Man Who Knew Too Much
+H05,V+I+C,0.0,0.16666666666666666,ranking_error,True,8,The Man Who Knew Too Much
+H06,V+I+C,0.0,0.14285714285714285,ranking_error,True,7,The Man Who Knew Too Much
+H01,V+I+C+S,0.0,0.5,ranking_error,True,7,The Man Who Knew Too Much
+H02,V+I+C+S,0.0,0.3333333333333333,ranking_error,True,6,The Man Who Knew Too Much
+H03,V+I+C+S,1.0,1.0,hit,True,6,The Man Who Knew Too Much
+H04,V+I+C+S,0.0,0.25,ranking_error,True,7,The Man Who Knew Too Much
+H05,V+I+C+S,0.0,0.14285714285714285,ranking_error,True,8,The Man Who Knew Too Much
+H06,V+I+C+S,0.0,0.14285714285714285,ranking_error,True,7,The Man Who Knew Too Much
+H01,A+S,0.0,0.5,ranking_error,True,7,The Man Who Knew Too Much
+H02,A+S,0.0,0.3333333333333333,ranking_error,True,6,The Man Who Knew Too Much
+H03,A+S,1.0,1.0,hit,True,6,The Man Who Knew Too Much
+H04,A+S,0.0,0.25,ranking_error,True,7,The Man Who Knew Too Much
+H05,A+S,0.0,0.14285714285714285,ranking_error,True,8,The Man Who Knew Too Much
+H06,A+S,0.0,0.14285714285714285,ranking_error,True,7,The Man Who Knew Too Much
+C21,V,0.0,0.07692307692307693,ranking_error,True,14,The Man in the Brown Suit
+C21,V+I+C,0.0,0.125,ranking_error,True,14,The Man in the Brown Suit
+C21,V+I+C+S,0.0,0.2,ranking_error,True,14,The Man in the Brown Suit
+C21,A+S,0.0,0.2,ranking_error,True,14,The Man in the Brown Suit
+M02,V,0.0,0.5,ranking_error,True,10,The Memoirs of Sherlock Holmes
+R12,V,0.0,0.25,ranking_error,True,6,The Memoirs of Sherlock Holmes
+M02,V+I+C,0.0,0.3333333333333333,ranking_error,True,10,The Memoirs of Sherlock Holmes
+R12,V+I+C,1.0,1.0,hit,True,6,The Memoirs of Sherlock Holmes
+M02,V+I+C+S,0.0,0.5,ranking_error,True,10,The Memoirs of Sherlock Holmes
+R12,V+I+C+S,1.0,1.0,hit,True,6,The Memoirs of Sherlock Holmes
+M02,A+S,0.0,0.5,ranking_error,True,10,The Memoirs of Sherlock Holmes
+R12,A+S,0.0,0.5,ranking_error,True,6,The Memoirs of Sherlock Holmes
+C18,V,0.0,0.05263157894736842,ranking_error,True,24,The Murder at the Vicarage
+C18,V+I+C,0.0,0.2,ranking_error,True,24,The Murder at the Vicarage
+C18,V+I+C+S,0.0,0.3333333333333333,ranking_error,True,24,The Murder at the Vicarage
+C18,A+S,0.0,0.3333333333333333,ranking_error,True,24,The Murder at the Vicarage
+C15,V,0.0,0.09090909090909091,ranking_error,True,25,The Murder of Roger Ackroyd
+C15,V+I+C,0.0,0.1,ranking_error,True,25,The Murder of Roger Ackroyd
+C15,V+I+C+S,0.0,0.05263157894736842,ranking_error,True,25,The Murder of Roger Ackroyd
+C15,A+S,0.0,0.05555555555555555,ranking_error,True,25,The Murder of Roger Ackroyd
+C14,V,1.0,1.0,hit,True,21,The Murder on the Links
+C14,V+I+C,0.0,0.3333333333333333,ranking_error,True,21,The Murder on the Links
+C14,V+I+C+S,0.0,0.058823529411764705,ranking_error,True,21,The Murder on the Links
+C14,A+S,0.0,0.06666666666666667,ranking_error,True,21,The Murder on the Links
+C12,V,0.0,0.2,ranking_error,True,17,The Mysterious Affair at Styles
+C12,V+I+C,0.0,0.1111111111111111,ranking_error,True,17,The Mysterious Affair at Styles
+C12,V+I+C+S,0.0,0.25,ranking_error,True,17,The Mysterious Affair at Styles
+C12,A+S,0.0,0.3333333333333333,ranking_error,True,17,The Mysterious Affair at Styles
+Q01,V,0.0,0.2,ranking_error,True,11,The Mysterious Mr. Quin
+Q02,V,0.0,0.2,ranking_error,True,12,The Mysterious Mr. Quin
+Q03,V,0.0,0.3333333333333333,ranking_error,True,9,The Mysterious Mr. Quin
+Q04,V,0.0,0.2,ranking_error,True,9,The Mysterious Mr. Quin
+Q07,V,0.0,0.5,ranking_error,True,10,The Mysterious Mr. Quin
+Q08,V,1.0,1.0,hit,True,7,The Mysterious Mr. Quin
+Q09,V,0.0,0.125,ranking_error,True,9,The Mysterious Mr. Quin
+Q10,V,0.0,0.14285714285714285,ranking_error,True,10,The Mysterious Mr. Quin
+Q01,V+I+C,0.0,0.5,ranking_error,True,11,The Mysterious Mr. Quin
+Q02,V+I+C,0.0,0.3333333333333333,ranking_error,True,12,The Mysterious Mr. Quin
+Q03,V+I+C,0.0,0.5,ranking_error,True,9,The Mysterious Mr. Quin
+Q04,V+I+C,0.0,0.3333333333333333,ranking_error,True,9,The Mysterious Mr. Quin
+Q07,V+I+C,0.0,0.2,ranking_error,True,10,The Mysterious Mr. Quin
+Q08,V+I+C,0.0,0.3333333333333333,ranking_error,True,7,The Mysterious Mr. Quin
+Q09,V+I+C,0.0,0.14285714285714285,ranking_error,True,9,The Mysterious Mr. Quin
+Q10,V+I+C,0.0,0.3333333333333333,ranking_error,True,10,The Mysterious Mr. Quin
+Q01,V+I+C+S,0.0,0.25,ranking_error,True,11,The Mysterious Mr. Quin
+Q02,V+I+C+S,0.0,0.25,ranking_error,True,12,The Mysterious Mr. Quin
+Q03,V+I+C+S,0.0,0.5,ranking_error,True,9,The Mysterious Mr. Quin
+Q04,V+I+C+S,0.0,0.3333333333333333,ranking_error,True,9,The Mysterious Mr. Quin
+Q07,V+I+C+S,1.0,1.0,hit,True,10,The Mysterious Mr. Quin
+Q08,V+I+C+S,0.0,0.25,ranking_error,True,7,The Mysterious Mr. Quin
+Q09,V+I+C+S,0.0,0.5,ranking_error,True,9,The Mysterious Mr. Quin
+Q10,V+I+C+S,1.0,1.0,hit,True,10,The Mysterious Mr. Quin
+Q01,A+S,0.0,0.25,ranking_error,True,11,The Mysterious Mr. Quin
+Q02,A+S,0.0,0.25,ranking_error,True,12,The Mysterious Mr. Quin
+Q03,A+S,1.0,1.0,hit,True,9,The Mysterious Mr. Quin
+Q04,A+S,0.0,0.3333333333333333,ranking_error,True,9,The Mysterious Mr. Quin
+Q07,A+S,1.0,1.0,hit,True,10,The Mysterious Mr. Quin
+Q08,A+S,0.0,0.2,ranking_error,True,7,The Mysterious Mr. Quin
+Q09,A+S,0.0,0.3333333333333333,ranking_error,True,9,The Mysterious Mr. Quin
+Q10,A+S,1.0,1.0,hit,True,10,The Mysterious Mr. Quin
+C17,V,0.0,0.1111111111111111,ranking_error,True,22,The Mystery of the Blue Train
+C17,V+I+C,0.0,0.3333333333333333,ranking_error,True,22,The Mystery of the Blue Train
+C17,V+I+C+S,0.0,0.14285714285714285,ranking_error,True,22,The Mystery of the Blue Train
+C17,A+S,0.0,0.14285714285714285,ranking_error,True,22,The Mystery of the Blue Train
+C13,V,0.0,0.3333333333333333,ranking_error,True,11,The Plymouth Express Affair
+C13,V+I+C,0.0,0.2,ranking_error,True,11,The Plymouth Express Affair
+C13,V+I+C+S,0.0,0.5,ranking_error,True,11,The Plymouth Express Affair
+C13,A+S,1.0,1.0,hit,True,11,The Plymouth Express Affair
+M05,V,1.0,1.0,hit,True,7,The Return of Sherlock Holmes
+M07,V,0.0,0.16666666666666666,ranking_error,True,8,The Return of Sherlock Holmes
+M23,V,1.0,1.0,hit,True,7,The Return of Sherlock Holmes
+M26,V,1.0,1.0,hit,True,9,The Return of Sherlock Holmes
+M28,V,0.0,0.2,ranking_error,True,8,The Return of Sherlock Holmes
+M05,V+I+C,0.0,0.3333333333333333,ranking_error,True,7,The Return of Sherlock Holmes
+M07,V+I+C,0.0,0.2,ranking_error,True,8,The Return of Sherlock Holmes
+M23,V+I+C,1.0,1.0,hit,True,7,The Return of Sherlock Holmes
+M26,V+I+C,0.0,0.2,ranking_error,True,9,The Return of Sherlock Holmes
+M28,V+I+C,0.0,0.25,ranking_error,True,8,The Return of Sherlock Holmes
+M05,V+I+C+S,1.0,1.0,hit,True,7,The Return of Sherlock Holmes
+M07,V+I+C+S,0.0,0.14285714285714285,ranking_error,True,8,The Return of Sherlock Holmes
+M23,V+I+C+S,0.0,0.16666666666666666,ranking_error,True,7,The Return of Sherlock Holmes
+M26,V+I+C+S,0.0,0.16666666666666666,ranking_error,True,9,The Return of Sherlock Holmes
+M28,V+I+C+S,0.0,0.125,ranking_error,True,8,The Return of Sherlock Holmes
+M05,A+S,1.0,1.0,hit,True,7,The Return of Sherlock Holmes
+M07,A+S,0.0,0.14285714285714285,ranking_error,True,8,The Return of Sherlock Holmes
+M23,A+S,0.0,0.16666666666666666,ranking_error,True,7,The Return of Sherlock Holmes
+M26,A+S,0.0,0.16666666666666666,ranking_error,True,9,The Return of Sherlock Holmes
+M28,A+S,0.0,0.125,ranking_error,True,8,The Return of Sherlock Holmes
+C20,V,0.0,0.5,ranking_error,True,16,The Secret Adversary
+C20,V+I+C,0.0,0.5,ranking_error,True,16,The Secret Adversary
+C20,V+I+C+S,0.0,0.3333333333333333,ranking_error,True,16,The Secret Adversary
+C20,A+S,0.0,0.3333333333333333,ranking_error,True,16,The Secret Adversary
+C22,V,0.0,0.05263157894736842,ranking_error,True,28,The Secret of Chimneys
+C22,V+I+C,0.0,0.05555555555555555,ranking_error,True,28,The Secret of Chimneys
+C22,V+I+C+S,0.0,0.1,ranking_error,True,28,The Secret of Chimneys
+C22,A+S,0.0,0.1111111111111111,ranking_error,True,28,The Secret of Chimneys
+S01,V,1.0,1.0,hit,True,9,The Secret of Father Brown
+S02,V,0.0,0.16666666666666666,ranking_error,True,9,The Secret of Father Brown
+S03,V,0.0,0.25,ranking_error,True,9,The Secret of Father Brown
+S04,V,0.0,0.5,ranking_error,True,10,The Secret of Father Brown
+S06,V,0.0,0.5,ranking_error,True,6,The Secret of Father Brown
+S07,V,0.0,0.5,ranking_error,True,6,The Secret of Father Brown
+S08,V,0.0,0.3333333333333333,ranking_error,True,9,The Secret of Father Brown
+S01,V+I+C,0.0,0.5,ranking_error,True,9,The Secret of Father Brown
+S02,V+I+C,0.0,0.2,ranking_error,True,9,The Secret of Father Brown
+S03,V+I+C,0.0,0.5,ranking_error,True,9,The Secret of Father Brown
+S04,V+I+C,0.0,0.3333333333333333,ranking_error,True,10,The Secret of Father Brown
+S06,V+I+C,0.0,0.5,ranking_error,True,6,The Secret of Father Brown
+S07,V+I+C,1.0,1.0,hit,True,6,The Secret of Father Brown
+S08,V+I+C,1.0,1.0,hit,True,9,The Secret of Father Brown
+S01,V+I+C+S,0.0,0.25,ranking_error,True,9,The Secret of Father Brown
+S02,V+I+C+S,0.0,0.3333333333333333,ranking_error,True,9,The Secret of Father Brown
+S03,V+I+C+S,0.0,0.25,ranking_error,True,9,The Secret of Father Brown
+S04,V+I+C+S,0.0,0.5,ranking_error,True,10,The Secret of Father Brown
+S06,V+I+C+S,0.0,0.2,ranking_error,True,6,The Secret of Father Brown
+S07,V+I+C+S,1.0,1.0,hit,True,6,The Secret of Father Brown
+S08,V+I+C+S,0.0,0.3333333333333333,ranking_error,True,9,The Secret of Father Brown
+S01,A+S,0.0,0.3333333333333333,ranking_error,True,9,The Secret of Father Brown
+S02,A+S,0.0,0.3333333333333333,ranking_error,True,9,The Secret of Father Brown
+S03,A+S,0.0,0.2,ranking_error,True,9,The Secret of Father Brown
+S04,A+S,0.0,0.5,ranking_error,True,10,The Secret of Father Brown
+S06,A+S,0.0,0.16666666666666666,ranking_error,True,6,The Secret of Father Brown
+S07,A+S,1.0,1.0,hit,True,6,The Secret of Father Brown
+S08,A+S,0.0,0.3333333333333333,ranking_error,True,9,The Secret of Father Brown
+C19,V,0.0,0.045454545454545456,ranking_error,True,24,The Seven Dials Mystery
+C19,V+I+C,0.0,0.05,ranking_error,True,24,The Seven Dials Mystery
+C19,V+I+C+S,0.0,0.09090909090909091,ranking_error,True,24,The Seven Dials Mystery
+C19,A+S,0.0,0.07692307692307693,ranking_error,True,24,The Seven Dials Mystery
+W02,V,0.0,0.5,ranking_error,True,6,The Wisdom of Father Brown
+W03,V,0.0,0.2,ranking_error,True,8,The Wisdom of Father Brown
+W04,V,0.0,0.16666666666666666,ranking_error,True,6,The Wisdom of Father Brown
+W06,V,1.0,1.0,hit,True,6,The Wisdom of Father Brown
+W08,V,1.0,1.0,hit,True,5,The Wisdom of Father Brown
+W09,V,0.0,0.5,ranking_error,True,5,The Wisdom of Father Brown
+W10,V,0.0,0.25,ranking_error,True,5,The Wisdom of Father Brown
+W12,V,0.0,0.25,ranking_error,True,6,The Wisdom of Father Brown
+W02,V+I+C,0.0,0.5,ranking_error,True,6,The Wisdom of Father Brown
+W03,V+I+C,0.0,0.5,ranking_error,True,8,The Wisdom of Father Brown
+W04,V+I+C,0.0,0.3333333333333333,ranking_error,True,6,The Wisdom of Father Brown
+W06,V+I+C,0.0,0.3333333333333333,ranking_error,True,6,The Wisdom of Father Brown
+W08,V+I+C,0.0,0.5,ranking_error,True,5,The Wisdom of Father Brown
+W09,V+I+C,1.0,1.0,hit,True,5,The Wisdom of Father Brown
+W10,V+I+C,0.0,0.2,ranking_error,True,5,The Wisdom of Father Brown
+W12,V+I+C,0.0,0.3333333333333333,ranking_error,True,6,The Wisdom of Father Brown
+W02,V+I+C+S,0.0,0.2,ranking_error,True,6,The Wisdom of Father Brown
+W03,V+I+C+S,1.0,1.0,hit,True,8,The Wisdom of Father Brown
+W04,V+I+C+S,0.0,0.25,ranking_error,True,6,The Wisdom of Father Brown
+W06,V+I+C+S,0.0,0.25,ranking_error,True,6,The Wisdom of Father Brown
+W08,V+I+C+S,0.0,0.2,ranking_error,True,5,The Wisdom of Father Brown
+W09,V+I+C+S,0.0,0.25,ranking_error,True,5,The Wisdom of Father Brown
+W10,V+I+C+S,0.0,0.2,ranking_error,True,5,The Wisdom of Father Brown
+W12,V+I+C+S,0.0,0.16666666666666666,ranking_error,True,6,The Wisdom of Father Brown
+W02,A+S,0.0,0.2,ranking_error,True,6,The Wisdom of Father Brown
+W03,A+S,1.0,1.0,hit,True,8,The Wisdom of Father Brown
+W04,A+S,0.0,0.2,ranking_error,True,6,The Wisdom of Father Brown
+W06,A+S,0.0,0.25,ranking_error,True,6,The Wisdom of Father Brown
+W08,A+S,0.0,0.2,ranking_error,True,5,The Wisdom of Father Brown
+W09,A+S,0.0,0.25,ranking_error,True,5,The Wisdom of Father Brown
+W10,A+S,0.0,0.3333333333333333,ranking_error,True,5,The Wisdom of Father Brown
+W12,A+S,0.0,0.16666666666666666,ranking_error,True,6,The Wisdom of Father Brown

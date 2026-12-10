@@ -1,0 +1,297 @@
+story_id,method,top1,rr,failure_type,culprit_visible,n_candidates,group
+C01,V,0.0,0.25,ranking_error,True,7,Agatha Christie
+C02,V,0.0,0.5,ranking_error,True,6,Agatha Christie
+C03,V,1.0,1.0,hit,True,7,Agatha Christie
+C04,V,0.0,0.5,ranking_error,True,7,Agatha Christie
+C05,V,1.0,1.0,hit,True,8,Agatha Christie
+C06,V,0.0,0.5,ranking_error,True,12,Agatha Christie
+C08,V,0.0,0.25,ranking_error,True,9,Agatha Christie
+C09,V,1.0,1.0,hit,True,8,Agatha Christie
+C10,V,0.0,0.5,ranking_error,True,8,Agatha Christie
+C12,V,0.0,0.08333333333333333,ranking_error,True,17,Agatha Christie
+T02,V,1.0,1.0,hit,True,12,Agatha Christie
+T04,V,1.0,1.0,hit,True,6,Agatha Christie
+T09,V,1.0,1.0,hit,True,9,Agatha Christie
+T10,V,0.0,0.5,ranking_error,True,9,Agatha Christie
+T11,V,0.0,0.5,ranking_error,True,11,Agatha Christie
+T15,V,0.0,0.5,ranking_error,True,8,Agatha Christie
+Q01,V,0.0,0.14285714285714285,ranking_error,True,11,Agatha Christie
+Q02,V,0.0,0.125,ranking_error,True,12,Agatha Christie
+Q03,V,0.0,0.25,ranking_error,True,9,Agatha Christie
+Q04,V,0.0,0.2,ranking_error,True,9,Agatha Christie
+Q07,V,0.0,0.14285714285714285,ranking_error,True,10,Agatha Christie
+Q08,V,1.0,1.0,hit,True,7,Agatha Christie
+Q09,V,0.0,0.16666666666666666,ranking_error,True,9,Agatha Christie
+Q10,V,0.0,0.16666666666666666,ranking_error,True,10,Agatha Christie
+C13,V,0.0,0.3333333333333333,ranking_error,True,11,Agatha Christie
+C14,V,1.0,1.0,hit,True,21,Agatha Christie
+C15,V,0.0,0.07142857142857142,ranking_error,True,25,Agatha Christie
+C17,V,0.0,0.07142857142857142,ranking_error,True,22,Agatha Christie
+C18,V,0.0,0.047619047619047616,ranking_error,True,24,Agatha Christie
+C19,V,0.0,0.043478260869565216,ranking_error,True,24,Agatha Christie
+C20,V,0.0,0.25,ranking_error,True,16,Agatha Christie
+C21,V,0.0,0.07142857142857142,ranking_error,True,14,Agatha Christie
+C22,V,0.0,0.08333333333333333,ranking_error,True,28,Agatha Christie
+C01,V+I+C,0.0,0.2,ranking_error,True,7,Agatha Christie
+C02,V+I+C,1.0,1.0,hit,True,6,Agatha Christie
+C03,V+I+C,1.0,1.0,hit,True,7,Agatha Christie
+C04,V+I+C,0.0,0.25,ranking_error,True,7,Agatha Christie
+C05,V+I+C,0.0,0.5,ranking_error,True,8,Agatha Christie
+C06,V+I+C,0.0,0.3333333333333333,ranking_error,True,12,Agatha Christie
+C08,V+I+C,0.0,0.25,ranking_error,True,9,Agatha Christie
+C09,V+I+C,1.0,1.0,hit,True,8,Agatha Christie
+C10,V+I+C,1.0,1.0,hit,True,8,Agatha Christie
+C12,V+I+C,0.0,0.07142857142857142,ranking_error,True,17,Agatha Christie
+T02,V+I+C,0.0,0.5,ranking_error,True,12,Agatha Christie
+T04,V+I+C,1.0,1.0,hit,True,6,Agatha Christie
+T09,V+I+C,1.0,1.0,hit,True,9,Agatha Christie
+T10,V+I+C,0.0,0.2,ranking_error,True,9,Agatha Christie
+T11,V+I+C,1.0,1.0,hit,True,11,Agatha Christie
+T15,V+I+C,1.0,1.0,hit,True,8,Agatha Christie
+Q01,V+I+C,0.0,0.16666666666666666,ranking_error,True,11,Agatha Christie
+Q02,V+I+C,0.0,0.16666666666666666,ranking_error,True,12,Agatha Christie
+Q03,V+I+C,0.0,0.5,ranking_error,True,9,Agatha Christie
+Q04,V+I+C,0.0,0.3333333333333333,ranking_error,True,9,Agatha Christie
+Q07,V+I+C,0.0,0.16666666666666666,ranking_error,True,10,Agatha Christie
+Q08,V+I+C,0.0,0.25,ranking_error,True,7,Agatha Christie
+Q09,V+I+C,0.0,0.25,ranking_error,True,9,Agatha Christie
+Q10,V+I+C,0.0,0.2,ranking_error,True,10,Agatha Christie
+C13,V+I+C,0.0,0.25,ranking_error,True,11,Agatha Christie
+C14,V+I+C,1.0,1.0,hit,True,21,Agatha Christie
+C15,V+I+C,0.0,0.07142857142857142,ranking_error,True,25,Agatha Christie
+C17,V+I+C,0.0,0.125,ranking_error,True,22,Agatha Christie
+C18,V+I+C,0.0,0.09090909090909091,ranking_error,True,24,Agatha Christie
+C19,V+I+C,0.0,0.043478260869565216,ranking_error,True,24,Agatha Christie
+C20,V+I+C,0.0,0.25,ranking_error,True,16,Agatha Christie
+C21,V+I+C,0.0,0.08333333333333333,ranking_error,True,14,Agatha Christie
+C22,V+I+C,0.0,0.125,ranking_error,True,28,Agatha Christie
+C01,V+I+C+S,0.0,0.2,ranking_error,True,7,Agatha Christie
+C02,V+I+C+S,1.0,1.0,hit,True,6,Agatha Christie
+C03,V+I+C+S,1.0,1.0,hit,True,7,Agatha Christie
+C04,V+I+C+S,1.0,1.0,hit,True,7,Agatha Christie
+C05,V+I+C+S,1.0,1.0,hit,True,8,Agatha Christie
+C06,V+I+C+S,0.0,0.09090909090909091,ranking_error,True,12,Agatha Christie
+C08,V+I+C+S,0.0,0.5,ranking_error,True,9,Agatha Christie
+C09,V+I+C+S,0.0,0.25,ranking_error,True,8,Agatha Christie
+C10,V+I+C+S,1.0,1.0,hit,True,8,Agatha Christie
+C12,V+I+C+S,0.0,0.14285714285714285,ranking_error,True,17,Agatha Christie
+T02,V+I+C+S,0.0,0.08333333333333333,ranking_error,True,12,Agatha Christie
+T04,V+I+C+S,0.0,0.25,ranking_error,True,6,Agatha Christie
+T09,V+I+C+S,0.0,0.3333333333333333,ranking_error,True,9,Agatha Christie
+T10,V+I+C+S,1.0,1.0,hit,True,9,Agatha Christie
+T11,V+I+C+S,0.0,0.25,ranking_error,True,11,Agatha Christie
+T15,V+I+C+S,1.0,1.0,hit,True,8,Agatha Christie
+Q01,V+I+C+S,0.0,0.3333333333333333,ranking_error,True,11,Agatha Christie
+Q02,V+I+C+S,0.0,0.25,ranking_error,True,12,Agatha Christie
+Q03,V+I+C+S,1.0,1.0,hit,True,9,Agatha Christie
+Q04,V+I+C+S,0.0,0.25,ranking_error,True,9,Agatha Christie
+Q07,V+I+C+S,0.0,0.25,ranking_error,True,10,Agatha Christie
+Q08,V+I+C+S,0.0,0.25,ranking_error,True,7,Agatha Christie
+Q09,V+I+C+S,0.0,0.16666666666666666,ranking_error,True,9,Agatha Christie
+Q10,V+I+C+S,0.0,0.5,ranking_error,True,10,Agatha Christie
+C13,V+I+C+S,1.0,1.0,hit,True,11,Agatha Christie
+C14,V+I+C+S,0.0,0.05263157894736842,ranking_error,True,21,Agatha Christie
+C15,V+I+C+S,0.0,0.047619047619047616,ranking_error,True,25,Agatha Christie
+C17,V+I+C+S,0.0,0.3333333333333333,ranking_error,True,22,Agatha Christie
+C18,V+I+C+S,0.0,0.16666666666666666,ranking_error,True,24,Agatha Christie
+C19,V+I+C+S,0.0,0.07142857142857142,ranking_error,True,24,Agatha Christie
+C20,V+I+C+S,0.0,0.3333333333333333,ranking_error,True,16,Agatha Christie
+C21,V+I+C+S,0.0,0.16666666666666666,ranking_error,True,14,Agatha Christie
+C22,V+I+C+S,0.0,0.05555555555555555,ranking_error,True,28,Agatha Christie
+C01,A+S,0.0,0.2,ranking_error,True,7,Agatha Christie
+C02,A+S,1.0,1.0,hit,True,6,Agatha Christie
+C03,A+S,1.0,1.0,hit,True,7,Agatha Christie
+C04,A+S,0.0,0.5,ranking_error,True,7,Agatha Christie
+C05,A+S,1.0,1.0,hit,True,8,Agatha Christie
+C06,A+S,0.0,0.1,ranking_error,True,12,Agatha Christie
+C08,A+S,0.0,0.5,ranking_error,True,9,Agatha Christie
+C09,A+S,0.0,0.25,ranking_error,True,8,Agatha Christie
+C10,A+S,1.0,1.0,hit,True,8,Agatha Christie
+C12,A+S,0.0,0.14285714285714285,ranking_error,True,17,Agatha Christie
+T02,A+S,0.0,0.08333333333333333,ranking_error,True,12,Agatha Christie
+T04,A+S,0.0,0.3333333333333333,ranking_error,True,6,Agatha Christie
+T09,A+S,0.0,0.25,ranking_error,True,9,Agatha Christie
+T10,A+S,1.0,1.0,hit,True,9,Agatha Christie
+T11,A+S,0.0,0.25,ranking_error,True,11,Agatha Christie
+T15,A+S,1.0,1.0,hit,True,8,Agatha Christie
+Q01,A+S,0.0,0.3333333333333333,ranking_error,True,11,Agatha Christie
+Q02,A+S,0.0,0.16666666666666666,ranking_error,True,12,Agatha Christie
+Q03,A+S,1.0,1.0,hit,True,9,Agatha Christie
+Q04,A+S,0.0,0.3333333333333333,ranking_error,True,9,Agatha Christie
+Q07,A+S,0.0,0.25,ranking_error,True,10,Agatha Christie
+Q08,A+S,0.0,0.25,ranking_error,True,7,Agatha Christie
+Q09,A+S,0.0,0.125,ranking_error,True,9,Agatha Christie
+Q10,A+S,1.0,1.0,hit,True,10,Agatha Christie
+C13,A+S,1.0,1.0,hit,True,11,Agatha Christie
+C14,A+S,0.0,0.05263157894736842,ranking_error,True,21,Agatha Christie
+C15,A+S,0.0,0.047619047619047616,ranking_error,True,25,Agatha Christie
+C17,A+S,0.0,0.25,ranking_error,True,22,Agatha Christie
+C18,A+S,0.0,0.125,ranking_error,True,24,Agatha Christie
+C19,A+S,0.0,0.0625,ranking_error,True,24,Agatha Christie
+C20,A+S,0.0,0.3333333333333333,ranking_error,True,16,Agatha Christie
+C21,A+S,0.0,0.16666666666666666,ranking_error,True,14,Agatha Christie
+C22,A+S,0.0,0.05555555555555555,ranking_error,True,28,Agatha Christie
+M01,V,0.0,0.5,ranking_error,True,9,Arthur Conan Doyle
+M02,V,0.0,0.5,ranking_error,True,10,Arthur Conan Doyle
+M05,V,1.0,1.0,hit,True,7,Arthur Conan Doyle
+M07,V,0.0,0.16666666666666666,ranking_error,True,8,Arthur Conan Doyle
+M11,V,0.0,0.2,ranking_error,True,5,Arthur Conan Doyle
+M20,V,0.0,0.2,ranking_error,True,8,Arthur Conan Doyle
+M23,V,1.0,1.0,hit,True,7,Arthur Conan Doyle
+M26,V,1.0,1.0,hit,True,9,Arthur Conan Doyle
+M28,V,0.0,0.2,ranking_error,True,8,Arthur Conan Doyle
+R07,V,0.0,0.5,ranking_error,True,6,Arthur Conan Doyle
+R12,V,0.0,0.2,ranking_error,True,6,Arthur Conan Doyle
+R21,V,1.0,1.0,hit,True,10,Arthur Conan Doyle
+R23,V,0.0,0.3333333333333333,ranking_error,True,8,Arthur Conan Doyle
+R28,V,0.0,0.25,ranking_error,True,6,Arthur Conan Doyle
+R29,V,0.0,0.16666666666666666,ranking_error,True,8,Arthur Conan Doyle
+R33,V,0.0,0.16666666666666666,ranking_error,True,9,Arthur Conan Doyle
+M01,V+I+C,0.0,0.5,ranking_error,True,9,Arthur Conan Doyle
+M02,V+I+C,0.0,0.25,ranking_error,True,10,Arthur Conan Doyle
+M05,V+I+C,0.0,0.5,ranking_error,True,7,Arthur Conan Doyle
+M07,V+I+C,0.0,0.16666666666666666,ranking_error,True,8,Arthur Conan Doyle
+M11,V+I+C,0.0,0.25,ranking_error,True,5,Arthur Conan Doyle
+M20,V+I+C,0.0,0.25,ranking_error,True,8,Arthur Conan Doyle
+M23,V+I+C,0.0,0.3333333333333333,ranking_error,True,7,Arthur Conan Doyle
+M26,V+I+C,0.0,0.2,ranking_error,True,9,Arthur Conan Doyle
+M28,V+I+C,0.0,0.25,ranking_error,True,8,Arthur Conan Doyle
+R07,V+I+C,0.0,0.5,ranking_error,True,6,Arthur Conan Doyle
+R12,V+I+C,0.0,0.5,ranking_error,True,6,Arthur Conan Doyle
+R21,V+I+C,0.0,0.16666666666666666,ranking_error,True,10,Arthur Conan Doyle
+R23,V+I+C,0.0,0.5,ranking_error,True,8,Arthur Conan Doyle
+R28,V+I+C,1.0,1.0,hit,True,6,Arthur Conan Doyle
+R29,V+I+C,0.0,0.16666666666666666,ranking_error,True,8,Arthur Conan Doyle
+R33,V+I+C,0.0,0.2,ranking_error,True,9,Arthur Conan Doyle
+M01,V+I+C+S,0.0,0.25,ranking_error,True,9,Arthur Conan Doyle
+M02,V+I+C+S,0.0,0.5,ranking_error,True,10,Arthur Conan Doyle
+M05,V+I+C+S,1.0,1.0,hit,True,7,Arthur Conan Doyle
+M07,V+I+C+S,0.0,0.14285714285714285,ranking_error,True,8,Arthur Conan Doyle
+M11,V+I+C+S,1.0,1.0,hit,True,5,Arthur Conan Doyle
+M20,V+I+C+S,0.0,0.25,ranking_error,True,8,Arthur Conan Doyle
+M23,V+I+C+S,0.0,0.2,ranking_error,True,7,Arthur Conan Doyle
+M26,V+I+C+S,0.0,0.125,ranking_error,True,9,Arthur Conan Doyle
+M28,V+I+C+S,0.0,0.125,ranking_error,True,8,Arthur Conan Doyle
+R07,V+I+C+S,1.0,1.0,hit,True,6,Arthur Conan Doyle
+R12,V+I+C+S,1.0,1.0,hit,True,6,Arthur Conan Doyle
+R21,V+I+C+S,0.0,0.125,ranking_error,True,10,Arthur Conan Doyle
+R23,V+I+C+S,1.0,1.0,hit,True,8,Arthur Conan Doyle
+R28,V+I+C+S,0.0,0.2,ranking_error,True,6,Arthur Conan Doyle
+R29,V+I+C+S,1.0,1.0,hit,True,8,Arthur Conan Doyle
+R33,V+I+C+S,0.0,0.3333333333333333,ranking_error,True,9,Arthur Conan Doyle
+M01,A+S,0.0,0.3333333333333333,ranking_error,True,9,Arthur Conan Doyle
+M02,A+S,0.0,0.5,ranking_error,True,10,Arthur Conan Doyle
+M05,A+S,1.0,1.0,hit,True,7,Arthur Conan Doyle
+M07,A+S,0.0,0.14285714285714285,ranking_error,True,8,Arthur Conan Doyle
+M11,A+S,1.0,1.0,hit,True,5,Arthur Conan Doyle
+M20,A+S,0.0,0.2,ranking_error,True,8,Arthur Conan Doyle
+M23,A+S,0.0,0.25,ranking_error,True,7,Arthur Conan Doyle
+M26,A+S,0.0,0.16666666666666666,ranking_error,True,9,Arthur Conan Doyle
+M28,A+S,0.0,0.125,ranking_error,True,8,Arthur Conan Doyle
+R07,A+S,1.0,1.0,hit,True,6,Arthur Conan Doyle
+R12,A+S,0.0,0.5,ranking_error,True,6,Arthur Conan Doyle
+R21,A+S,0.0,0.14285714285714285,ranking_error,True,10,Arthur Conan Doyle
+R23,A+S,1.0,1.0,hit,True,8,Arthur Conan Doyle
+R28,A+S,0.0,0.16666666666666666,ranking_error,True,6,Arthur Conan Doyle
+R29,A+S,1.0,1.0,hit,True,8,Arthur Conan Doyle
+R33,A+S,0.0,0.25,ranking_error,True,9,Arthur Conan Doyle
+M16,V,0.0,0.1,ranking_error,True,10,G. K. Chesterton
+M17,V,0.0,0.25,ranking_error,True,6,G. K. Chesterton
+M18,V,0.0,0.2,ranking_error,True,6,G. K. Chesterton
+R02,V,0.0,0.5,ranking_error,True,6,G. K. Chesterton
+W02,V,0.0,0.5,ranking_error,True,6,G. K. Chesterton
+W03,V,0.0,0.2,ranking_error,True,8,G. K. Chesterton
+W04,V,0.0,0.16666666666666666,ranking_error,True,6,G. K. Chesterton
+W06,V,1.0,1.0,hit,True,6,G. K. Chesterton
+W08,V,0.0,0.5,ranking_error,True,5,G. K. Chesterton
+W09,V,0.0,0.5,ranking_error,True,5,G. K. Chesterton
+W10,V,0.0,0.25,ranking_error,True,5,G. K. Chesterton
+W12,V,0.0,0.25,ranking_error,True,6,G. K. Chesterton
+S01,V,1.0,1.0,hit,True,9,G. K. Chesterton
+S02,V,0.0,0.3333333333333333,ranking_error,True,9,G. K. Chesterton
+S03,V,0.0,0.25,ranking_error,True,9,G. K. Chesterton
+S04,V,0.0,0.5,ranking_error,True,10,G. K. Chesterton
+S06,V,0.0,0.5,ranking_error,True,6,G. K. Chesterton
+S07,V,0.0,0.5,ranking_error,True,6,G. K. Chesterton
+S08,V,0.0,0.3333333333333333,ranking_error,True,9,G. K. Chesterton
+H01,V,0.0,0.5,ranking_error,True,7,G. K. Chesterton
+H02,V,0.0,0.3333333333333333,ranking_error,True,6,G. K. Chesterton
+H03,V,0.0,0.25,ranking_error,True,6,G. K. Chesterton
+H04,V,0.0,0.2,ranking_error,True,7,G. K. Chesterton
+H05,V,0.0,0.2,ranking_error,True,8,G. K. Chesterton
+H06,V,0.0,0.14285714285714285,ranking_error,True,7,G. K. Chesterton
+M16,V+I+C,0.0,0.1,ranking_error,True,10,G. K. Chesterton
+M17,V+I+C,0.0,0.3333333333333333,ranking_error,True,6,G. K. Chesterton
+M18,V+I+C,0.0,0.3333333333333333,ranking_error,True,6,G. K. Chesterton
+R02,V+I+C,0.0,0.5,ranking_error,True,6,G. K. Chesterton
+W02,V+I+C,1.0,1.0,hit,True,6,G. K. Chesterton
+W03,V+I+C,1.0,1.0,hit,True,8,G. K. Chesterton
+W04,V+I+C,0.0,0.5,ranking_error,True,6,G. K. Chesterton
+W06,V+I+C,0.0,0.3333333333333333,ranking_error,True,6,G. K. Chesterton
+W08,V+I+C,0.0,0.5,ranking_error,True,5,G. K. Chesterton
+W09,V+I+C,0.0,0.5,ranking_error,True,5,G. K. Chesterton
+W10,V+I+C,0.0,0.2,ranking_error,True,5,G. K. Chesterton
+W12,V+I+C,0.0,0.3333333333333333,ranking_error,True,6,G. K. Chesterton
+S01,V+I+C,0.0,0.5,ranking_error,True,9,G. K. Chesterton
+S02,V+I+C,0.0,0.2,ranking_error,True,9,G. K. Chesterton
+S03,V+I+C,0.0,0.5,ranking_error,True,9,G. K. Chesterton
+S04,V+I+C,0.0,0.3333333333333333,ranking_error,True,10,G. K. Chesterton
+S06,V+I+C,0.0,0.5,ranking_error,True,6,G. K. Chesterton
+S07,V+I+C,1.0,1.0,hit,True,6,G. K. Chesterton
+S08,V+I+C,1.0,1.0,hit,True,9,G. K. Chesterton
+H01,V+I+C,0.0,0.25,ranking_error,True,7,G. K. Chesterton
+H02,V+I+C,0.0,0.25,ranking_error,True,6,G. K. Chesterton
+H03,V+I+C,0.0,0.3333333333333333,ranking_error,True,6,G. K. Chesterton
+H04,V+I+C,0.0,0.16666666666666666,ranking_error,True,7,G. K. Chesterton
+H05,V+I+C,0.0,0.25,ranking_error,True,8,G. K. Chesterton
+H06,V+I+C,0.0,0.14285714285714285,ranking_error,True,7,G. K. Chesterton
+M16,V+I+C+S,0.0,0.125,ranking_error,True,10,G. K. Chesterton
+M17,V+I+C+S,0.0,0.5,ranking_error,True,6,G. K. Chesterton
+M18,V+I+C+S,0.0,0.3333333333333333,ranking_error,True,6,G. K. Chesterton
+R02,V+I+C+S,0.0,0.2,ranking_error,True,6,G. K. Chesterton
+W02,V+I+C+S,0.0,0.16666666666666666,ranking_error,True,6,G. K. Chesterton
+W03,V+I+C+S,1.0,1.0,hit,True,8,G. K. Chesterton
+W04,V+I+C+S,0.0,0.5,ranking_error,True,6,G. K. Chesterton
+W06,V+I+C+S,0.0,0.25,ranking_error,True,6,G. K. Chesterton
+W08,V+I+C+S,0.0,0.25,ranking_error,True,5,G. K. Chesterton
+W09,V+I+C+S,0.0,0.25,ranking_error,True,5,G. K. Chesterton
+W10,V+I+C+S,0.0,0.2,ranking_error,True,5,G. K. Chesterton
+W12,V+I+C+S,0.0,0.25,ranking_error,True,6,G. K. Chesterton
+S01,V+I+C+S,0.0,0.2,ranking_error,True,9,G. K. Chesterton
+S02,V+I+C+S,0.0,0.25,ranking_error,True,9,G. K. Chesterton
+S03,V+I+C+S,0.0,0.2,ranking_error,True,9,G. K. Chesterton
+S04,V+I+C+S,1.0,1.0,hit,True,10,G. K. Chesterton
+S06,V+I+C+S,0.0,0.25,ranking_error,True,6,G. K. Chesterton
+S07,V+I+C+S,1.0,1.0,hit,True,6,G. K. Chesterton
+S08,V+I+C+S,0.0,0.3333333333333333,ranking_error,True,9,G. K. Chesterton
+H01,V+I+C+S,1.0,1.0,hit,True,7,G. K. Chesterton
+H02,V+I+C+S,0.0,0.3333333333333333,ranking_error,True,6,G. K. Chesterton
+H03,V+I+C+S,1.0,1.0,hit,True,6,G. K. Chesterton
+H04,V+I+C+S,0.0,0.25,ranking_error,True,7,G. K. Chesterton
+H05,V+I+C+S,0.0,0.125,ranking_error,True,8,G. K. Chesterton
+H06,V+I+C+S,0.0,0.14285714285714285,ranking_error,True,7,G. K. Chesterton
+M16,A+S,0.0,0.1111111111111111,ranking_error,True,10,G. K. Chesterton
+M17,A+S,0.0,0.5,ranking_error,True,6,G. K. Chesterton
+M18,A+S,0.0,0.2,ranking_error,True,6,G. K. Chesterton
+R02,A+S,0.0,0.2,ranking_error,True,6,G. K. Chesterton
+W02,A+S,0.0,0.16666666666666666,ranking_error,True,6,G. K. Chesterton
+W03,A+S,0.0,0.5,ranking_error,True,8,G. K. Chesterton
+W04,A+S,0.0,0.25,ranking_error,True,6,G. K. Chesterton
+W06,A+S,0.0,0.25,ranking_error,True,6,G. K. Chesterton
+W08,A+S,0.0,0.25,ranking_error,True,5,G. K. Chesterton
+W09,A+S,0.0,0.25,ranking_error,True,5,G. K. Chesterton
+W10,A+S,0.0,0.25,ranking_error,True,5,G. K. Chesterton
+W12,A+S,0.0,0.16666666666666666,ranking_error,True,6,G. K. Chesterton
+S01,A+S,0.0,0.2,ranking_error,True,9,G. K. Chesterton
+S02,A+S,0.0,0.25,ranking_error,True,9,G. K. Chesterton
+S03,A+S,0.0,0.2,ranking_error,True,9,G. K. Chesterton
+S04,A+S,1.0,1.0,hit,True,10,G. K. Chesterton
+S06,A+S,0.0,0.16666666666666666,ranking_error,True,6,G. K. Chesterton
+S07,A+S,0.0,0.5,ranking_error,True,6,G. K. Chesterton
+S08,A+S,0.0,0.3333333333333333,ranking_error,True,9,G. K. Chesterton
+H01,A+S,1.0,1.0,hit,True,7,G. K. Chesterton
+H02,A+S,0.0,0.3333333333333333,ranking_error,True,6,G. K. Chesterton
+H03,A+S,1.0,1.0,hit,True,6,G. K. Chesterton
+H04,A+S,0.0,0.3333333333333333,ranking_error,True,7,G. K. Chesterton
+H05,A+S,0.0,0.14285714285714285,ranking_error,True,8,G. K. Chesterton
+H06,A+S,0.0,0.14285714285714285,ranking_error,True,7,G. K. Chesterton

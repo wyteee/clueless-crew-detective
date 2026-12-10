@@ -1,0 +1,11 @@
+model,method,hit,random,ranking_error
+baseline,mention_freq,3,0,71
+baseline,random,0,74,0
+clogit,A,12,0,62
+clogit,A+S,17,0,57
+clogit,A+T,13,0,61
+clogit,V+I+C,14,0,60
+logreg,A,14,0,60
+logreg,A+S,18,0,56
+logreg,A+T,15,0,59
+logreg,V+I+C,14,0,60

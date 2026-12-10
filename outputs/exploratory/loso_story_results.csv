@@ -1,0 +1,445 @@
+story_id,method,top1,rr,failure_type,culprit_visible,n_candidates,condition,model,author,book
+C01,V,0.0,0.3333333333333333,ranking_error,True,7,full,clogit,Agatha Christie,Poirot Investigates
+C01,V+I+C,0.0,0.2,ranking_error,True,7,full,clogit,Agatha Christie,Poirot Investigates
+C01,V+I+C+S,0.0,0.25,ranking_error,True,7,full,clogit,Agatha Christie,Poirot Investigates
+C01,A+S,0.0,0.25,ranking_error,True,7,full,clogit,Agatha Christie,Poirot Investigates
+C01,mention_freq,0.0,0.2,ranking_error,True,7,full,baseline,Agatha Christie,Poirot Investigates
+C01,random,0.14285714285714285,0.3704081632653061,random,True,7,full,baseline,Agatha Christie,Poirot Investigates
+C02,V,1.0,1.0,hit,True,6,full,clogit,Agatha Christie,Poirot Investigates
+C02,V+I+C,1.0,1.0,hit,True,6,full,clogit,Agatha Christie,Poirot Investigates
+C02,V+I+C+S,1.0,1.0,hit,True,6,full,clogit,Agatha Christie,Poirot Investigates
+C02,A+S,1.0,1.0,hit,True,6,full,clogit,Agatha Christie,Poirot Investigates
+C02,mention_freq,0.0,0.5,ranking_error,True,6,full,baseline,Agatha Christie,Poirot Investigates
+C02,random,0.16666666666666666,0.4083333333333334,random,True,6,full,baseline,Agatha Christie,Poirot Investigates
+C03,V,1.0,1.0,hit,True,7,full,clogit,Agatha Christie,Poirot Investigates
+C03,V+I+C,1.0,1.0,hit,True,7,full,clogit,Agatha Christie,Poirot Investigates
+C03,V+I+C+S,1.0,1.0,hit,True,7,full,clogit,Agatha Christie,Poirot Investigates
+C03,A+S,1.0,1.0,hit,True,7,full,clogit,Agatha Christie,Poirot Investigates
+C03,mention_freq,0.0,0.225,ranking_error,True,7,full,baseline,Agatha Christie,Poirot Investigates
+C03,random,0.14285714285714285,0.3704081632653061,random,True,7,full,baseline,Agatha Christie,Poirot Investigates
+C04,V,0.0,0.3333333333333333,ranking_error,True,7,full,clogit,Agatha Christie,Poirot Investigates
+C04,V+I+C,0.0,0.25,ranking_error,True,7,full,clogit,Agatha Christie,Poirot Investigates
+C04,V+I+C+S,1.0,1.0,hit,True,7,full,clogit,Agatha Christie,Poirot Investigates
+C04,A+S,1.0,1.0,hit,True,7,full,clogit,Agatha Christie,Poirot Investigates
+C04,mention_freq,0.0,0.5,ranking_error,True,7,full,baseline,Agatha Christie,Poirot Investigates
+C04,random,0.2857142857142857,0.530952380952381,random,True,7,full,baseline,Agatha Christie,Poirot Investigates
+C05,V,0.0,0.5,ranking_error,True,8,full,clogit,Agatha Christie,Poirot Investigates
+C05,V+I+C,0.0,0.5,ranking_error,True,8,full,clogit,Agatha Christie,Poirot Investigates
+C05,V+I+C+S,1.0,1.0,hit,True,8,full,clogit,Agatha Christie,Poirot Investigates
+C05,A+S,1.0,1.0,hit,True,8,full,clogit,Agatha Christie,Poirot Investigates
+C05,mention_freq,0.0,0.16666666666666666,ranking_error,True,8,full,baseline,Agatha Christie,Poirot Investigates
+C05,random,0.25,0.49081632653061225,random,True,8,full,baseline,Agatha Christie,Poirot Investigates
+C06,V,0.0,0.5,ranking_error,True,12,full,clogit,Agatha Christie,Poirot Investigates
+C06,V+I+C,0.0,0.3333333333333333,ranking_error,True,12,full,clogit,Agatha Christie,Poirot Investigates
+C06,V+I+C+S,0.0,0.1111111111111111,ranking_error,True,12,full,clogit,Agatha Christie,Poirot Investigates
+C06,A+S,0.0,0.14285714285714285,ranking_error,True,12,full,clogit,Agatha Christie,Poirot Investigates
+C06,mention_freq,0.0,0.41666666666666663,ranking_error,True,12,full,baseline,Agatha Christie,Poirot Investigates
+C06,random,0.08333333333333333,0.25860088985088986,random,True,12,full,baseline,Agatha Christie,Poirot Investigates
+C08,V,0.0,0.3333333333333333,ranking_error,True,9,full,clogit,Agatha Christie,Poirot Investigates
+C08,V+I+C,0.0,0.25,ranking_error,True,9,full,clogit,Agatha Christie,Poirot Investigates
+C08,V+I+C+S,1.0,1.0,hit,True,9,full,clogit,Agatha Christie,Poirot Investigates
+C08,A+S,1.0,1.0,hit,True,9,full,clogit,Agatha Christie,Poirot Investigates
+C08,mention_freq,0.0,0.225,ranking_error,True,9,full,baseline,Agatha Christie,Poirot Investigates
+C08,random,0.1111111111111111,0.3143298059964726,random,True,9,full,baseline,Agatha Christie,Poirot Investigates
+C09,V,1.0,1.0,hit,True,8,full,clogit,Agatha Christie,Poirot Investigates
+C09,V+I+C,0.0,0.5,ranking_error,True,8,full,clogit,Agatha Christie,Poirot Investigates
+C09,V+I+C+S,0.0,0.5,ranking_error,True,8,full,clogit,Agatha Christie,Poirot Investigates
+C09,A+S,0.0,0.5,ranking_error,True,8,full,clogit,Agatha Christie,Poirot Investigates
+C09,mention_freq,0.0,0.3333333333333333,ranking_error,True,8,full,baseline,Agatha Christie,Poirot Investigates
+C09,random,0.25,0.49081632653061225,random,True,8,full,baseline,Agatha Christie,Poirot Investigates
+C10,V,0.0,0.5,ranking_error,True,8,full,clogit,Agatha Christie,Poirot Investigates
+C10,V+I+C,0.0,0.5,ranking_error,True,8,full,clogit,Agatha Christie,Poirot Investigates
+C10,V+I+C+S,0.0,0.5,ranking_error,True,8,full,clogit,Agatha Christie,Poirot Investigates
+C10,A+S,0.0,0.5,ranking_error,True,8,full,clogit,Agatha Christie,Poirot Investigates
+C10,mention_freq,0.0,0.25,ranking_error,True,8,full,baseline,Agatha Christie,Poirot Investigates
+C10,random,0.125,0.3397321428571428,random,True,8,full,baseline,Agatha Christie,Poirot Investigates
+C12,V,0.0,0.2,ranking_error,True,17,full,clogit,Agatha Christie,The Mysterious Affair at Styles
+C12,V+I+C,0.0,0.1111111111111111,ranking_error,True,17,full,clogit,Agatha Christie,The Mysterious Affair at Styles
+C12,V+I+C+S,0.0,0.25,ranking_error,True,17,full,clogit,Agatha Christie,The Mysterious Affair at Styles
+C12,A+S,0.0,0.3333333333333333,ranking_error,True,17,full,clogit,Agatha Christie,The Mysterious Affair at Styles
+C12,mention_freq,0.0,0.25,ranking_error,True,17,full,baseline,Agatha Christie,The Mysterious Affair at Styles
+C12,random,0.058823529411764705,0.2023266189788681,random,True,17,full,baseline,Agatha Christie,The Mysterious Affair at Styles
+C13,V,0.0,0.3333333333333333,ranking_error,True,11,full,clogit,Agatha Christie,The Plymouth Express Affair
+C13,V+I+C,0.0,0.2,ranking_error,True,11,full,clogit,Agatha Christie,The Plymouth Express Affair
+C13,V+I+C+S,0.0,0.5,ranking_error,True,11,full,clogit,Agatha Christie,The Plymouth Express Affair
+C13,A+S,1.0,1.0,hit,True,11,full,clogit,Agatha Christie,The Plymouth Express Affair
+C13,mention_freq,0.0,0.3333333333333333,ranking_error,True,11,full,baseline,Agatha Christie,The Plymouth Express Affair
+C13,random,0.18181818181818182,0.403975468975469,random,True,11,full,baseline,Agatha Christie,The Plymouth Express Affair
+C14,V,1.0,1.0,hit,True,21,full,clogit,Agatha Christie,The Murder on the Links
+C14,V+I+C,0.0,0.3333333333333333,ranking_error,True,21,full,clogit,Agatha Christie,The Murder on the Links
+C14,V+I+C+S,0.0,0.058823529411764705,ranking_error,True,21,full,clogit,Agatha Christie,The Murder on the Links
+C14,A+S,0.0,0.06666666666666667,ranking_error,True,21,full,clogit,Agatha Christie,The Murder on the Links
+C14,mention_freq,0.0,0.1111111111111111,ranking_error,True,21,full,baseline,Agatha Christie,The Murder on the Links
+C14,random,0.047619047619047616,0.17358850975060613,random,True,21,full,baseline,Agatha Christie,The Murder on the Links
+C15,V,0.0,0.09090909090909091,ranking_error,True,25,full,clogit,Agatha Christie,The Murder of Roger Ackroyd
+C15,V+I+C,0.0,0.1,ranking_error,True,25,full,clogit,Agatha Christie,The Murder of Roger Ackroyd
+C15,V+I+C+S,0.0,0.05263157894736842,ranking_error,True,25,full,clogit,Agatha Christie,The Murder of Roger Ackroyd
+C15,A+S,0.0,0.05555555555555555,ranking_error,True,25,full,clogit,Agatha Christie,The Murder of Roger Ackroyd
+C15,mention_freq,0.0,0.1111111111111111,ranking_error,True,25,full,baseline,Agatha Christie,The Murder of Roger Ackroyd
+C15,random,0.04,0.1526383271101403,random,True,25,full,baseline,Agatha Christie,The Murder of Roger Ackroyd
+C17,V,0.0,0.1111111111111111,ranking_error,True,22,full,clogit,Agatha Christie,The Mystery of the Blue Train
+C17,V+I+C,0.0,0.3333333333333333,ranking_error,True,22,full,clogit,Agatha Christie,The Mystery of the Blue Train
+C17,V+I+C+S,0.0,0.14285714285714285,ranking_error,True,22,full,clogit,Agatha Christie,The Mystery of the Blue Train
+C17,A+S,0.0,0.14285714285714285,ranking_error,True,22,full,clogit,Agatha Christie,The Mystery of the Blue Train
+C17,mention_freq,0.0,0.16666666666666666,ranking_error,True,22,full,baseline,Agatha Christie,The Mystery of the Blue Train
+C17,random,0.045454545454545456,0.16776423864623977,random,True,22,full,baseline,Agatha Christie,The Mystery of the Blue Train
+C18,V,0.0,0.05263157894736842,ranking_error,True,24,full,clogit,Agatha Christie,The Murder at the Vicarage
+C18,V+I+C,0.0,0.2,ranking_error,True,24,full,clogit,Agatha Christie,The Murder at the Vicarage
+C18,V+I+C+S,0.0,0.3333333333333333,ranking_error,True,24,full,clogit,Agatha Christie,The Murder at the Vicarage
+C18,A+S,0.0,0.3333333333333333,ranking_error,True,24,full,clogit,Agatha Christie,The Murder at the Vicarage
+C18,mention_freq,0.0,0.25,ranking_error,True,24,full,baseline,Agatha Christie,The Murder at the Vicarage
+C18,random,0.041666666666666664,0.1573315907397294,random,True,24,full,baseline,Agatha Christie,The Murder at the Vicarage
+C19,V,0.0,0.045454545454545456,ranking_error,True,24,full,clogit,Agatha Christie,The Seven Dials Mystery
+C19,V+I+C,0.0,0.05,ranking_error,True,24,full,clogit,Agatha Christie,The Seven Dials Mystery
+C19,V+I+C+S,0.0,0.09090909090909091,ranking_error,True,24,full,clogit,Agatha Christie,The Seven Dials Mystery
+C19,A+S,0.0,0.07692307692307693,ranking_error,True,24,full,clogit,Agatha Christie,The Seven Dials Mystery
+C19,mention_freq,0.0,0.5,ranking_error,True,24,full,baseline,Agatha Christie,The Seven Dials Mystery
+C19,random,0.041666666666666664,0.1573315907397294,random,True,24,full,baseline,Agatha Christie,The Seven Dials Mystery
+C20,V,0.0,0.5,ranking_error,True,16,full,clogit,Agatha Christie,The Secret Adversary
+C20,V+I+C,0.0,0.5,ranking_error,True,16,full,clogit,Agatha Christie,The Secret Adversary
+C20,V+I+C+S,0.0,0.3333333333333333,ranking_error,True,16,full,clogit,Agatha Christie,The Secret Adversary
+C20,A+S,0.0,0.3333333333333333,ranking_error,True,16,full,clogit,Agatha Christie,The Secret Adversary
+C20,mention_freq,0.0,0.25,ranking_error,True,16,full,baseline,Agatha Christie,The Secret Adversary
+C20,random,0.125,0.31743053243053243,random,True,16,full,baseline,Agatha Christie,The Secret Adversary
+C21,V,0.0,0.07692307692307693,ranking_error,True,14,full,clogit,Agatha Christie,The Man in the Brown Suit
+C21,V+I+C,0.0,0.125,ranking_error,True,14,full,clogit,Agatha Christie,The Man in the Brown Suit
+C21,V+I+C+S,0.0,0.2,ranking_error,True,14,full,clogit,Agatha Christie,The Man in the Brown Suit
+C21,A+S,0.0,0.2,ranking_error,True,14,full,clogit,Agatha Christie,The Man in the Brown Suit
+C21,mention_freq,0.0,0.3333333333333333,ranking_error,True,14,full,baseline,Agatha Christie,The Man in the Brown Suit
+C21,random,0.07142857142857142,0.23225445189730906,random,True,14,full,baseline,Agatha Christie,The Man in the Brown Suit
+C22,V,0.0,0.05263157894736842,ranking_error,True,28,full,clogit,Agatha Christie,The Secret of Chimneys
+C22,V+I+C,0.0,0.05555555555555555,ranking_error,True,28,full,clogit,Agatha Christie,The Secret of Chimneys
+C22,V+I+C+S,0.0,0.1,ranking_error,True,28,full,clogit,Agatha Christie,The Secret of Chimneys
+C22,A+S,0.0,0.1111111111111111,ranking_error,True,28,full,clogit,Agatha Christie,The Secret of Chimneys
+C22,mention_freq,0.0,0.04455463015245623,ranking_error,True,28,full,baseline,Agatha Christie,The Secret of Chimneys
+C22,random,0.07142857142857142,0.2168274843678791,random,True,28,full,baseline,Agatha Christie,The Secret of Chimneys
+H01,V,1.0,1.0,hit,True,7,full,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H01,V+I+C,0.0,0.25,ranking_error,True,7,full,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H01,V+I+C+S,0.0,0.3333333333333333,ranking_error,True,7,full,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H01,A+S,0.0,0.3333333333333333,ranking_error,True,7,full,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H01,mention_freq,0.0,0.3333333333333333,ranking_error,True,7,full,baseline,G. K. Chesterton,The Man Who Knew Too Much
+H01,random,0.14285714285714285,0.3704081632653061,random,True,7,full,baseline,G. K. Chesterton,The Man Who Knew Too Much
+H02,V,0.0,0.2,ranking_error,True,6,full,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H02,V+I+C,0.0,0.25,ranking_error,True,6,full,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H02,V+I+C+S,0.0,0.3333333333333333,ranking_error,True,6,full,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H02,A+S,0.0,0.3333333333333333,ranking_error,True,6,full,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H02,mention_freq,1.0,1.0,hit,True,6,full,baseline,G. K. Chesterton,The Man Who Knew Too Much
+H02,random,0.16666666666666666,0.4083333333333334,random,True,6,full,baseline,G. K. Chesterton,The Man Who Knew Too Much
+H03,V,0.0,0.25,ranking_error,True,6,full,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H03,V+I+C,0.0,0.5,ranking_error,True,6,full,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H03,V+I+C+S,1.0,1.0,hit,True,6,full,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H03,A+S,1.0,1.0,hit,True,6,full,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H03,mention_freq,0.0,0.18333333333333335,ranking_error,True,6,full,baseline,G. K. Chesterton,The Man Who Knew Too Much
+H03,random,0.16666666666666666,0.4083333333333334,random,True,6,full,baseline,G. K. Chesterton,The Man Who Knew Too Much
+H04,V,0.0,0.2,ranking_error,True,7,full,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H04,V+I+C,0.0,0.14285714285714285,ranking_error,True,7,full,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H04,V+I+C+S,0.0,0.16666666666666666,ranking_error,True,7,full,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H04,A+S,0.0,0.16666666666666666,ranking_error,True,7,full,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H04,mention_freq,0.0,0.2,ranking_error,True,7,full,baseline,G. K. Chesterton,The Man Who Knew Too Much
+H04,random,0.14285714285714285,0.3704081632653061,random,True,7,full,baseline,G. K. Chesterton,The Man Who Knew Too Much
+H05,V,0.0,0.16666666666666666,ranking_error,True,8,full,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H05,V+I+C,0.0,0.2,ranking_error,True,8,full,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H05,V+I+C+S,0.0,0.14285714285714285,ranking_error,True,8,full,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H05,A+S,0.0,0.14285714285714285,ranking_error,True,8,full,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H05,mention_freq,0.0,0.13392857142857142,ranking_error,True,8,full,baseline,G. K. Chesterton,The Man Who Knew Too Much
+H05,random,0.125,0.3397321428571428,random,True,8,full,baseline,G. K. Chesterton,The Man Who Knew Too Much
+H06,V,0.0,0.14285714285714285,ranking_error,True,7,full,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H06,V+I+C,0.0,0.14285714285714285,ranking_error,True,7,full,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H06,V+I+C+S,0.0,0.14285714285714285,ranking_error,True,7,full,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H06,A+S,0.0,0.14285714285714285,ranking_error,True,7,full,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H06,mention_freq,0.0,0.15476190476190477,ranking_error,True,7,full,baseline,G. K. Chesterton,The Man Who Knew Too Much
+H06,random,0.14285714285714285,0.3704081632653061,random,True,7,full,baseline,G. K. Chesterton,The Man Who Knew Too Much
+M01,V,0.0,0.25,ranking_error,True,9,full,clogit,Arthur Conan Doyle,The Adventures of Sherlock Holmes
+M01,V+I+C,1.0,1.0,hit,True,9,full,clogit,Arthur Conan Doyle,The Adventures of Sherlock Holmes
+M01,V+I+C+S,0.0,0.2,ranking_error,True,9,full,clogit,Arthur Conan Doyle,The Adventures of Sherlock Holmes
+M01,A+S,0.0,0.25,ranking_error,True,9,full,clogit,Arthur Conan Doyle,The Adventures of Sherlock Holmes
+M01,mention_freq,0.0,0.2,ranking_error,True,9,full,baseline,Arthur Conan Doyle,The Adventures of Sherlock Holmes
+M01,random,0.1111111111111111,0.3143298059964726,random,True,9,full,baseline,Arthur Conan Doyle,The Adventures of Sherlock Holmes
+M02,V,0.0,0.5,ranking_error,True,10,full,clogit,Arthur Conan Doyle,The Memoirs of Sherlock Holmes
+M02,V+I+C,0.0,0.3333333333333333,ranking_error,True,10,full,clogit,Arthur Conan Doyle,The Memoirs of Sherlock Holmes
+M02,V+I+C+S,0.0,0.3333333333333333,ranking_error,True,10,full,clogit,Arthur Conan Doyle,The Memoirs of Sherlock Holmes
+M02,A+S,0.0,0.5,ranking_error,True,10,full,clogit,Arthur Conan Doyle,The Memoirs of Sherlock Holmes
+M02,mention_freq,0.0,0.18333333333333335,ranking_error,True,10,full,baseline,Arthur Conan Doyle,The Memoirs of Sherlock Holmes
+M02,random,0.1,0.29289682539682543,random,True,10,full,baseline,Arthur Conan Doyle,The Memoirs of Sherlock Holmes
+M05,V,1.0,1.0,hit,True,7,full,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M05,V+I+C,0.0,0.5,ranking_error,True,7,full,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M05,V+I+C+S,1.0,1.0,hit,True,7,full,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M05,A+S,1.0,1.0,hit,True,7,full,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M05,mention_freq,0.0,0.29166666666666663,ranking_error,True,7,full,baseline,Arthur Conan Doyle,The Return of Sherlock Holmes
+M05,random,0.2857142857142857,0.530952380952381,random,True,7,full,baseline,Arthur Conan Doyle,The Return of Sherlock Holmes
+M07,V,0.0,0.2,ranking_error,True,8,full,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M07,V+I+C,0.0,0.2,ranking_error,True,8,full,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M07,V+I+C+S,0.0,0.14285714285714285,ranking_error,True,8,full,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M07,A+S,0.0,0.14285714285714285,ranking_error,True,8,full,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M07,mention_freq,0.0,0.13392857142857142,ranking_error,True,8,full,baseline,Arthur Conan Doyle,The Return of Sherlock Holmes
+M07,random,0.125,0.3397321428571428,random,True,8,full,baseline,Arthur Conan Doyle,The Return of Sherlock Holmes
+M11,V,0.0,0.25,ranking_error,True,5,full,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+M11,V+I+C,0.0,0.25,ranking_error,True,5,full,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+M11,V+I+C+S,1.0,1.0,hit,True,5,full,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+M11,A+S,1.0,1.0,hit,True,5,full,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+M11,mention_freq,0.0,0.25,ranking_error,True,5,full,baseline,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+M11,random,0.2,0.45666666666666667,random,True,5,full,baseline,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+M16,V,0.0,0.1,ranking_error,True,10,full,clogit,G. K. Chesterton,The Innocence of Father Brown
+M16,V+I+C,0.0,0.1,ranking_error,True,10,full,clogit,G. K. Chesterton,The Innocence of Father Brown
+M16,V+I+C+S,0.0,0.125,ranking_error,True,10,full,clogit,G. K. Chesterton,The Innocence of Father Brown
+M16,A+S,0.0,0.1111111111111111,ranking_error,True,10,full,clogit,G. K. Chesterton,The Innocence of Father Brown
+M16,mention_freq,1.0,1.0,hit,True,10,full,baseline,G. K. Chesterton,The Innocence of Father Brown
+M16,random,0.1,0.29289682539682543,random,True,10,full,baseline,G. K. Chesterton,The Innocence of Father Brown
+M17,V,0.0,0.25,ranking_error,True,6,full,clogit,G. K. Chesterton,The Innocence of Father Brown
+M17,V+I+C,0.0,0.3333333333333333,ranking_error,True,6,full,clogit,G. K. Chesterton,The Innocence of Father Brown
+M17,V+I+C+S,0.0,0.5,ranking_error,True,6,full,clogit,G. K. Chesterton,The Innocence of Father Brown
+M17,A+S,0.0,0.5,ranking_error,True,6,full,clogit,G. K. Chesterton,The Innocence of Father Brown
+M17,mention_freq,0.0,0.25,ranking_error,True,6,full,baseline,G. K. Chesterton,The Innocence of Father Brown
+M17,random,0.16666666666666666,0.4083333333333334,random,True,6,full,baseline,G. K. Chesterton,The Innocence of Father Brown
+M18,V,0.0,0.16666666666666666,ranking_error,True,6,full,clogit,G. K. Chesterton,The Innocence of Father Brown
+M18,V+I+C,0.0,0.2,ranking_error,True,6,full,clogit,G. K. Chesterton,The Innocence of Father Brown
+M18,V+I+C+S,0.0,0.3333333333333333,ranking_error,True,6,full,clogit,G. K. Chesterton,The Innocence of Father Brown
+M18,A+S,0.0,0.25,ranking_error,True,6,full,clogit,G. K. Chesterton,The Innocence of Father Brown
+M18,mention_freq,1.0,1.0,hit,True,6,full,baseline,G. K. Chesterton,The Innocence of Father Brown
+M18,random,0.16666666666666666,0.4083333333333334,random,True,6,full,baseline,G. K. Chesterton,The Innocence of Father Brown
+M20,V,0.0,0.2,ranking_error,True,8,full,clogit,Arthur Conan Doyle,The Adventures of Sherlock Holmes
+M20,V+I+C,0.0,0.25,ranking_error,True,8,full,clogit,Arthur Conan Doyle,The Adventures of Sherlock Holmes
+M20,V+I+C+S,0.0,0.2,ranking_error,True,8,full,clogit,Arthur Conan Doyle,The Adventures of Sherlock Holmes
+M20,A+S,0.0,0.16666666666666666,ranking_error,True,8,full,clogit,Arthur Conan Doyle,The Adventures of Sherlock Holmes
+M20,mention_freq,0.0,0.18333333333333335,ranking_error,True,8,full,baseline,Arthur Conan Doyle,The Adventures of Sherlock Holmes
+M20,random,0.125,0.3397321428571428,random,True,8,full,baseline,Arthur Conan Doyle,The Adventures of Sherlock Holmes
+M23,V,1.0,1.0,hit,True,7,full,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M23,V+I+C,1.0,1.0,hit,True,7,full,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M23,V+I+C+S,0.0,0.2,ranking_error,True,7,full,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M23,A+S,0.0,0.2,ranking_error,True,7,full,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M23,mention_freq,0.0,0.2,ranking_error,True,7,full,baseline,Arthur Conan Doyle,The Return of Sherlock Holmes
+M23,random,0.14285714285714285,0.3704081632653061,random,True,7,full,baseline,Arthur Conan Doyle,The Return of Sherlock Holmes
+M26,V,1.0,1.0,hit,True,9,full,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M26,V+I+C,0.0,0.2,ranking_error,True,9,full,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M26,V+I+C+S,0.0,0.25,ranking_error,True,9,full,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M26,A+S,0.0,0.3333333333333333,ranking_error,True,9,full,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M26,mention_freq,0.0,0.14285714285714285,ranking_error,True,9,full,baseline,Arthur Conan Doyle,The Return of Sherlock Holmes
+M26,random,0.1111111111111111,0.3143298059964726,random,True,9,full,baseline,Arthur Conan Doyle,The Return of Sherlock Holmes
+M28,V,0.0,0.5,ranking_error,True,8,full,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M28,V+I+C,1.0,1.0,hit,True,8,full,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M28,V+I+C+S,0.0,0.125,ranking_error,True,8,full,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M28,A+S,0.0,0.125,ranking_error,True,8,full,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M28,mention_freq,0.0,0.13392857142857142,ranking_error,True,8,full,baseline,Arthur Conan Doyle,The Return of Sherlock Holmes
+M28,random,0.125,0.3397321428571428,random,True,8,full,baseline,Arthur Conan Doyle,The Return of Sherlock Holmes
+Q01,V,0.0,0.2,ranking_error,True,11,full,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q01,V+I+C,0.0,0.5,ranking_error,True,11,full,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q01,V+I+C+S,0.0,0.5,ranking_error,True,11,full,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q01,A+S,0.0,0.25,ranking_error,True,11,full,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q01,mention_freq,0.0,0.2,ranking_error,True,11,full,baseline,Agatha Christie,The Mysterious Mr. Quin
+Q01,random,0.09090909090909091,0.27453430407975865,random,True,11,full,baseline,Agatha Christie,The Mysterious Mr. Quin
+Q02,V,0.0,0.2,ranking_error,True,12,full,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q02,V+I+C,0.0,0.3333333333333333,ranking_error,True,12,full,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q02,V+I+C+S,0.0,0.16666666666666666,ranking_error,True,12,full,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q02,A+S,0.0,0.16666666666666666,ranking_error,True,12,full,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q02,mention_freq,0.0,0.29166666666666663,ranking_error,True,12,full,baseline,Agatha Christie,The Mysterious Mr. Quin
+Q02,random,0.08333333333333333,0.25860088985088986,random,True,12,full,baseline,Agatha Christie,The Mysterious Mr. Quin
+Q03,V,0.0,0.3333333333333333,ranking_error,True,9,full,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q03,V+I+C,0.0,0.5,ranking_error,True,9,full,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q03,V+I+C+S,0.0,0.5,ranking_error,True,9,full,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q03,A+S,0.0,0.5,ranking_error,True,9,full,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q03,mention_freq,0.0,0.25,ranking_error,True,9,full,baseline,Agatha Christie,The Mysterious Mr. Quin
+Q03,random,0.1111111111111111,0.3143298059964726,random,True,9,full,baseline,Agatha Christie,The Mysterious Mr. Quin
+Q04,V,0.0,0.2,ranking_error,True,9,full,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q04,V+I+C,0.0,0.3333333333333333,ranking_error,True,9,full,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q04,V+I+C+S,0.0,0.3333333333333333,ranking_error,True,9,full,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q04,A+S,0.0,0.3333333333333333,ranking_error,True,9,full,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q04,mention_freq,0.0,0.25,ranking_error,True,9,full,baseline,Agatha Christie,The Mysterious Mr. Quin
+Q04,random,0.1111111111111111,0.3143298059964726,random,True,9,full,baseline,Agatha Christie,The Mysterious Mr. Quin
+Q07,V,0.0,0.5,ranking_error,True,10,full,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q07,V+I+C,0.0,0.2,ranking_error,True,10,full,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q07,V+I+C+S,1.0,1.0,hit,True,10,full,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q07,A+S,1.0,1.0,hit,True,10,full,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q07,mention_freq,0.0,0.3333333333333333,ranking_error,True,10,full,baseline,Agatha Christie,The Mysterious Mr. Quin
+Q07,random,0.1,0.29289682539682543,random,True,10,full,baseline,Agatha Christie,The Mysterious Mr. Quin
+Q08,V,1.0,1.0,hit,True,7,full,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q08,V+I+C,0.0,0.3333333333333333,ranking_error,True,7,full,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q08,V+I+C+S,0.0,0.25,ranking_error,True,7,full,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q08,A+S,0.0,0.25,ranking_error,True,7,full,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q08,mention_freq,0.0,0.5,ranking_error,True,7,full,baseline,Agatha Christie,The Mysterious Mr. Quin
+Q08,random,0.14285714285714285,0.3704081632653061,random,True,7,full,baseline,Agatha Christie,The Mysterious Mr. Quin
+Q09,V,0.0,0.125,ranking_error,True,9,full,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q09,V+I+C,0.0,0.125,ranking_error,True,9,full,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q09,V+I+C+S,0.0,0.5,ranking_error,True,9,full,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q09,A+S,0.0,0.25,ranking_error,True,9,full,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q09,mention_freq,0.0,0.1111111111111111,ranking_error,True,9,full,baseline,Agatha Christie,The Mysterious Mr. Quin
+Q09,random,0.1111111111111111,0.3143298059964726,random,True,9,full,baseline,Agatha Christie,The Mysterious Mr. Quin
+Q10,V,0.0,0.14285714285714285,ranking_error,True,10,full,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q10,V+I+C,0.0,0.16666666666666666,ranking_error,True,10,full,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q10,V+I+C+S,1.0,1.0,hit,True,10,full,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q10,A+S,1.0,1.0,hit,True,10,full,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q10,mention_freq,0.0,0.225,ranking_error,True,10,full,baseline,Agatha Christie,The Mysterious Mr. Quin
+Q10,random,0.1,0.29289682539682543,random,True,10,full,baseline,Agatha Christie,The Mysterious Mr. Quin
+R02,V,0.0,0.5,ranking_error,True,6,full,clogit,G. K. Chesterton,The Innocence of Father Brown
+R02,V+I+C,0.0,0.5,ranking_error,True,6,full,clogit,G. K. Chesterton,The Innocence of Father Brown
+R02,V+I+C+S,0.0,0.16666666666666666,ranking_error,True,6,full,clogit,G. K. Chesterton,The Innocence of Father Brown
+R02,A+S,0.0,0.16666666666666666,ranking_error,True,6,full,clogit,G. K. Chesterton,The Innocence of Father Brown
+R02,mention_freq,0.0,0.25,ranking_error,True,6,full,baseline,G. K. Chesterton,The Innocence of Father Brown
+R02,random,0.16666666666666666,0.4083333333333334,random,True,6,full,baseline,G. K. Chesterton,The Innocence of Father Brown
+R07,V,0.0,0.5,ranking_error,True,6,full,clogit,Arthur Conan Doyle,The Adventures of Sherlock Holmes
+R07,V+I+C,0.0,0.5,ranking_error,True,6,full,clogit,Arthur Conan Doyle,The Adventures of Sherlock Holmes
+R07,V+I+C+S,1.0,1.0,hit,True,6,full,clogit,Arthur Conan Doyle,The Adventures of Sherlock Holmes
+R07,A+S,1.0,1.0,hit,True,6,full,clogit,Arthur Conan Doyle,The Adventures of Sherlock Holmes
+R07,mention_freq,0.0,0.5,ranking_error,True,6,full,baseline,Arthur Conan Doyle,The Adventures of Sherlock Holmes
+R07,random,0.16666666666666666,0.4083333333333334,random,True,6,full,baseline,Arthur Conan Doyle,The Adventures of Sherlock Holmes
+R12,V,0.0,0.25,ranking_error,True,6,full,clogit,Arthur Conan Doyle,The Memoirs of Sherlock Holmes
+R12,V+I+C,1.0,1.0,hit,True,6,full,clogit,Arthur Conan Doyle,The Memoirs of Sherlock Holmes
+R12,V+I+C+S,1.0,1.0,hit,True,6,full,clogit,Arthur Conan Doyle,The Memoirs of Sherlock Holmes
+R12,A+S,0.0,0.5,ranking_error,True,6,full,clogit,Arthur Conan Doyle,The Memoirs of Sherlock Holmes
+R12,mention_freq,0.0,0.16666666666666666,ranking_error,True,6,full,baseline,Arthur Conan Doyle,The Memoirs of Sherlock Holmes
+R12,random,0.16666666666666666,0.4083333333333334,random,True,6,full,baseline,Arthur Conan Doyle,The Memoirs of Sherlock Holmes
+R21,V,1.0,1.0,hit,True,10,full,clogit,Arthur Conan Doyle,His Last Bow
+R21,V+I+C,0.0,0.2,ranking_error,True,10,full,clogit,Arthur Conan Doyle,His Last Bow
+R21,V+I+C+S,0.0,0.14285714285714285,ranking_error,True,10,full,clogit,Arthur Conan Doyle,His Last Bow
+R21,A+S,0.0,0.16666666666666666,ranking_error,True,10,full,clogit,Arthur Conan Doyle,His Last Bow
+R21,mention_freq,0.0,0.14285714285714285,ranking_error,True,10,full,baseline,Arthur Conan Doyle,His Last Bow
+R21,random,0.1,0.29289682539682543,random,True,10,full,baseline,Arthur Conan Doyle,His Last Bow
+R23,V,0.0,0.3333333333333333,ranking_error,True,8,full,clogit,Arthur Conan Doyle,His Last Bow
+R23,V+I+C,0.0,0.5,ranking_error,True,8,full,clogit,Arthur Conan Doyle,His Last Bow
+R23,V+I+C+S,0.0,0.5,ranking_error,True,8,full,clogit,Arthur Conan Doyle,His Last Bow
+R23,A+S,1.0,1.0,hit,True,8,full,clogit,Arthur Conan Doyle,His Last Bow
+R23,mention_freq,0.0,0.18333333333333335,ranking_error,True,8,full,baseline,Arthur Conan Doyle,His Last Bow
+R23,random,0.125,0.3397321428571428,random,True,8,full,baseline,Arthur Conan Doyle,His Last Bow
+R28,V,0.0,0.3333333333333333,ranking_error,True,6,full,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+R28,V+I+C,0.0,0.3333333333333333,ranking_error,True,6,full,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+R28,V+I+C+S,0.0,0.16666666666666666,ranking_error,True,6,full,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+R28,A+S,0.0,0.16666666666666666,ranking_error,True,6,full,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+R28,mention_freq,0.0,0.18333333333333335,ranking_error,True,6,full,baseline,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+R28,random,0.16666666666666666,0.4083333333333334,random,True,6,full,baseline,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+R29,V,0.0,0.2,ranking_error,True,8,full,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+R29,V+I+C,0.0,0.2,ranking_error,True,8,full,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+R29,V+I+C+S,1.0,1.0,hit,True,8,full,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+R29,A+S,1.0,1.0,hit,True,8,full,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+R29,mention_freq,0.0,0.16666666666666666,ranking_error,True,8,full,baseline,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+R29,random,0.125,0.3397321428571428,random,True,8,full,baseline,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+R33,V,0.0,0.14285714285714285,ranking_error,True,9,full,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+R33,V+I+C,0.0,0.14285714285714285,ranking_error,True,9,full,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+R33,V+I+C+S,0.0,0.5,ranking_error,True,9,full,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+R33,A+S,0.0,0.3333333333333333,ranking_error,True,9,full,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+R33,mention_freq,0.0,0.5,ranking_error,True,9,full,baseline,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+R33,random,0.1111111111111111,0.3143298059964726,random,True,9,full,baseline,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+S01,V,1.0,1.0,hit,True,9,full,clogit,G. K. Chesterton,The Secret of Father Brown
+S01,V+I+C,0.0,0.5,ranking_error,True,9,full,clogit,G. K. Chesterton,The Secret of Father Brown
+S01,V+I+C+S,0.0,0.2,ranking_error,True,9,full,clogit,G. K. Chesterton,The Secret of Father Brown
+S01,A+S,0.0,0.2,ranking_error,True,9,full,clogit,G. K. Chesterton,The Secret of Father Brown
+S01,mention_freq,0.0,0.16666666666666666,ranking_error,True,9,full,baseline,G. K. Chesterton,The Secret of Father Brown
+S01,random,0.1111111111111111,0.3143298059964726,random,True,9,full,baseline,G. K. Chesterton,The Secret of Father Brown
+S02,V,0.0,0.2,ranking_error,True,9,full,clogit,G. K. Chesterton,The Secret of Father Brown
+S02,V+I+C,0.0,0.25,ranking_error,True,9,full,clogit,G. K. Chesterton,The Secret of Father Brown
+S02,V+I+C+S,0.0,0.3333333333333333,ranking_error,True,9,full,clogit,G. K. Chesterton,The Secret of Father Brown
+S02,A+S,0.0,0.3333333333333333,ranking_error,True,9,full,clogit,G. K. Chesterton,The Secret of Father Brown
+S02,mention_freq,0.0,0.2,ranking_error,True,9,full,baseline,G. K. Chesterton,The Secret of Father Brown
+S02,random,0.1111111111111111,0.3143298059964726,random,True,9,full,baseline,G. K. Chesterton,The Secret of Father Brown
+S03,V,0.0,0.25,ranking_error,True,9,full,clogit,G. K. Chesterton,The Secret of Father Brown
+S03,V+I+C,0.0,0.5,ranking_error,True,9,full,clogit,G. K. Chesterton,The Secret of Father Brown
+S03,V+I+C+S,0.0,0.3333333333333333,ranking_error,True,9,full,clogit,G. K. Chesterton,The Secret of Father Brown
+S03,A+S,0.0,0.25,ranking_error,True,9,full,clogit,G. K. Chesterton,The Secret of Father Brown
+S03,mention_freq,0.0,0.25,ranking_error,True,9,full,baseline,G. K. Chesterton,The Secret of Father Brown
+S03,random,0.1111111111111111,0.3143298059964726,random,True,9,full,baseline,G. K. Chesterton,The Secret of Father Brown
+S04,V,0.0,0.5,ranking_error,True,10,full,clogit,G. K. Chesterton,The Secret of Father Brown
+S04,V+I+C,0.0,0.3333333333333333,ranking_error,True,10,full,clogit,G. K. Chesterton,The Secret of Father Brown
+S04,V+I+C+S,0.0,0.5,ranking_error,True,10,full,clogit,G. K. Chesterton,The Secret of Father Brown
+S04,A+S,0.0,0.5,ranking_error,True,10,full,clogit,G. K. Chesterton,The Secret of Father Brown
+S04,mention_freq,0.0,0.14285714285714285,ranking_error,True,10,full,baseline,G. K. Chesterton,The Secret of Father Brown
+S04,random,0.1,0.29289682539682543,random,True,10,full,baseline,G. K. Chesterton,The Secret of Father Brown
+S06,V,0.0,0.5,ranking_error,True,6,full,clogit,G. K. Chesterton,The Secret of Father Brown
+S06,V+I+C,1.0,1.0,hit,True,6,full,clogit,G. K. Chesterton,The Secret of Father Brown
+S06,V+I+C+S,0.0,0.16666666666666666,ranking_error,True,6,full,clogit,G. K. Chesterton,The Secret of Father Brown
+S06,A+S,0.0,0.16666666666666666,ranking_error,True,6,full,clogit,G. K. Chesterton,The Secret of Father Brown
+S06,mention_freq,0.0,0.3333333333333333,ranking_error,True,6,full,baseline,G. K. Chesterton,The Secret of Father Brown
+S06,random,0.16666666666666666,0.4083333333333334,random,True,6,full,baseline,G. K. Chesterton,The Secret of Father Brown
+S07,V,0.0,0.5,ranking_error,True,6,full,clogit,G. K. Chesterton,The Secret of Father Brown
+S07,V+I+C,1.0,1.0,hit,True,6,full,clogit,G. K. Chesterton,The Secret of Father Brown
+S07,V+I+C+S,1.0,1.0,hit,True,6,full,clogit,G. K. Chesterton,The Secret of Father Brown
+S07,A+S,1.0,1.0,hit,True,6,full,clogit,G. K. Chesterton,The Secret of Father Brown
+S07,mention_freq,0.0,0.41666666666666663,ranking_error,True,6,full,baseline,G. K. Chesterton,The Secret of Father Brown
+S07,random,0.16666666666666666,0.4083333333333334,random,True,6,full,baseline,G. K. Chesterton,The Secret of Father Brown
+S08,V,0.0,0.3333333333333333,ranking_error,True,9,full,clogit,G. K. Chesterton,The Secret of Father Brown
+S08,V+I+C,1.0,1.0,hit,True,9,full,clogit,G. K. Chesterton,The Secret of Father Brown
+S08,V+I+C+S,0.0,0.3333333333333333,ranking_error,True,9,full,clogit,G. K. Chesterton,The Secret of Father Brown
+S08,A+S,0.0,0.3333333333333333,ranking_error,True,9,full,clogit,G. K. Chesterton,The Secret of Father Brown
+S08,mention_freq,0.0,0.5,ranking_error,True,9,full,baseline,G. K. Chesterton,The Secret of Father Brown
+S08,random,0.1111111111111111,0.3143298059964726,random,True,9,full,baseline,G. K. Chesterton,The Secret of Father Brown
+T02,V,1.0,1.0,hit,True,12,full,clogit,Agatha Christie,Partners in Crime
+T02,V+I+C,0.0,0.5,ranking_error,True,12,full,clogit,Agatha Christie,Partners in Crime
+T02,V+I+C+S,0.0,0.1,ranking_error,True,12,full,clogit,Agatha Christie,Partners in Crime
+T02,A+S,0.0,0.1,ranking_error,True,12,full,clogit,Agatha Christie,Partners in Crime
+T02,mention_freq,0.0,0.125,ranking_error,True,12,full,baseline,Agatha Christie,Partners in Crime
+T02,random,0.08333333333333333,0.25860088985088986,random,True,12,full,baseline,Agatha Christie,Partners in Crime
+T04,V,1.0,1.0,hit,True,6,full,clogit,Agatha Christie,Partners in Crime
+T04,V+I+C,1.0,1.0,hit,True,6,full,clogit,Agatha Christie,Partners in Crime
+T04,V+I+C+S,0.0,0.3333333333333333,ranking_error,True,6,full,clogit,Agatha Christie,Partners in Crime
+T04,A+S,0.0,0.3333333333333333,ranking_error,True,6,full,clogit,Agatha Christie,Partners in Crime
+T04,mention_freq,0.0,0.25,ranking_error,True,6,full,baseline,Agatha Christie,Partners in Crime
+T04,random,0.16666666666666666,0.4083333333333334,random,True,6,full,baseline,Agatha Christie,Partners in Crime
+T09,V,1.0,1.0,hit,True,9,full,clogit,Agatha Christie,Partners in Crime
+T09,V+I+C,1.0,1.0,hit,True,9,full,clogit,Agatha Christie,Partners in Crime
+T09,V+I+C+S,0.0,0.3333333333333333,ranking_error,True,9,full,clogit,Agatha Christie,Partners in Crime
+T09,A+S,0.0,0.3333333333333333,ranking_error,True,9,full,clogit,Agatha Christie,Partners in Crime
+T09,mention_freq,0.0,0.3333333333333333,ranking_error,True,9,full,baseline,Agatha Christie,Partners in Crime
+T09,random,0.1111111111111111,0.3143298059964726,random,True,9,full,baseline,Agatha Christie,Partners in Crime
+T10,V,0.0,0.5,ranking_error,True,9,full,clogit,Agatha Christie,Partners in Crime
+T10,V+I+C,0.0,0.3333333333333333,ranking_error,True,9,full,clogit,Agatha Christie,Partners in Crime
+T10,V+I+C+S,1.0,1.0,hit,True,9,full,clogit,Agatha Christie,Partners in Crime
+T10,A+S,1.0,1.0,hit,True,9,full,clogit,Agatha Christie,Partners in Crime
+T10,mention_freq,0.0,0.16666666666666666,ranking_error,True,9,full,baseline,Agatha Christie,Partners in Crime
+T10,random,0.1111111111111111,0.3143298059964726,random,True,9,full,baseline,Agatha Christie,Partners in Crime
+T11,V,1.0,1.0,hit,True,11,full,clogit,Agatha Christie,Partners in Crime
+T11,V+I+C,1.0,1.0,hit,True,11,full,clogit,Agatha Christie,Partners in Crime
+T11,V+I+C+S,0.0,0.3333333333333333,ranking_error,True,11,full,clogit,Agatha Christie,Partners in Crime
+T11,A+S,0.0,0.3333333333333333,ranking_error,True,11,full,clogit,Agatha Christie,Partners in Crime
+T11,mention_freq,0.0,0.3333333333333333,ranking_error,True,11,full,baseline,Agatha Christie,Partners in Crime
+T11,random,0.09090909090909091,0.27453430407975865,random,True,11,full,baseline,Agatha Christie,Partners in Crime
+T15,V,0.0,0.5,ranking_error,True,8,full,clogit,Agatha Christie,Partners in Crime
+T15,V+I+C,1.0,1.0,hit,True,8,full,clogit,Agatha Christie,Partners in Crime
+T15,V+I+C+S,1.0,1.0,hit,True,8,full,clogit,Agatha Christie,Partners in Crime
+T15,A+S,1.0,1.0,hit,True,8,full,clogit,Agatha Christie,Partners in Crime
+T15,mention_freq,0.0,0.2,ranking_error,True,8,full,baseline,Agatha Christie,Partners in Crime
+T15,random,0.25,0.49081632653061225,random,True,8,full,baseline,Agatha Christie,Partners in Crime
+W02,V,0.0,0.5,ranking_error,True,6,full,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W02,V+I+C,0.0,0.5,ranking_error,True,6,full,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W02,V+I+C+S,0.0,0.2,ranking_error,True,6,full,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W02,A+S,0.0,0.2,ranking_error,True,6,full,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W02,mention_freq,0.0,0.3333333333333333,ranking_error,True,6,full,baseline,G. K. Chesterton,The Wisdom of Father Brown
+W02,random,0.16666666666666666,0.4083333333333334,random,True,6,full,baseline,G. K. Chesterton,The Wisdom of Father Brown
+W03,V,0.0,0.16666666666666666,ranking_error,True,8,full,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W03,V+I+C,0.0,0.5,ranking_error,True,8,full,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W03,V+I+C+S,0.0,0.5,ranking_error,True,8,full,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W03,A+S,0.0,0.5,ranking_error,True,8,full,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W03,mention_freq,0.0,0.5,ranking_error,True,8,full,baseline,G. K. Chesterton,The Wisdom of Father Brown
+W03,random,0.25,0.49081632653061225,random,True,8,full,baseline,G. K. Chesterton,The Wisdom of Father Brown
+W04,V,0.0,0.16666666666666666,ranking_error,True,6,full,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W04,V+I+C,0.0,0.25,ranking_error,True,6,full,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W04,V+I+C+S,0.0,0.5,ranking_error,True,6,full,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W04,A+S,0.0,0.2,ranking_error,True,6,full,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W04,mention_freq,0.0,0.16666666666666666,ranking_error,True,6,full,baseline,G. K. Chesterton,The Wisdom of Father Brown
+W04,random,0.16666666666666666,0.4083333333333334,random,True,6,full,baseline,G. K. Chesterton,The Wisdom of Father Brown
+W06,V,1.0,1.0,hit,True,6,full,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W06,V+I+C,0.0,0.3333333333333333,ranking_error,True,6,full,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W06,V+I+C+S,0.0,0.25,ranking_error,True,6,full,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W06,A+S,0.0,0.25,ranking_error,True,6,full,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W06,mention_freq,0.0,0.41666666666666663,ranking_error,True,6,full,baseline,G. K. Chesterton,The Wisdom of Father Brown
+W06,random,0.16666666666666666,0.4083333333333334,random,True,6,full,baseline,G. K. Chesterton,The Wisdom of Father Brown
+W08,V,1.0,1.0,hit,True,5,full,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W08,V+I+C,0.0,0.5,ranking_error,True,5,full,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W08,V+I+C+S,0.0,0.2,ranking_error,True,5,full,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W08,A+S,0.0,0.2,ranking_error,True,5,full,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W08,mention_freq,0.0,0.25,ranking_error,True,5,full,baseline,G. K. Chesterton,The Wisdom of Father Brown
+W08,random,0.2,0.45666666666666667,random,True,5,full,baseline,G. K. Chesterton,The Wisdom of Father Brown
+W09,V,0.0,0.5,ranking_error,True,5,full,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W09,V+I+C,1.0,1.0,hit,True,5,full,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W09,V+I+C+S,0.0,0.25,ranking_error,True,5,full,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W09,A+S,0.0,0.25,ranking_error,True,5,full,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W09,mention_freq,0.0,0.2,ranking_error,True,5,full,baseline,G. K. Chesterton,The Wisdom of Father Brown
+W09,random,0.2,0.45666666666666667,random,True,5,full,baseline,G. K. Chesterton,The Wisdom of Father Brown
+W10,V,0.0,0.3333333333333333,ranking_error,True,5,full,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W10,V+I+C,0.0,0.2,ranking_error,True,5,full,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W10,V+I+C+S,0.0,0.2,ranking_error,True,5,full,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W10,A+S,0.0,0.3333333333333333,ranking_error,True,5,full,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W10,mention_freq,0.0,0.3333333333333333,ranking_error,True,5,full,baseline,G. K. Chesterton,The Wisdom of Father Brown
+W10,random,0.2,0.45666666666666667,random,True,5,full,baseline,G. K. Chesterton,The Wisdom of Father Brown
+W12,V,0.0,0.25,ranking_error,True,6,full,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W12,V+I+C,0.0,0.25,ranking_error,True,6,full,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W12,V+I+C+S,0.0,0.16666666666666666,ranking_error,True,6,full,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W12,A+S,0.0,0.16666666666666666,ranking_error,True,6,full,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W12,mention_freq,0.0,0.18333333333333335,ranking_error,True,6,full,baseline,G. K. Chesterton,The Wisdom of Father Brown
+W12,random,0.16666666666666666,0.4083333333333334,random,True,6,full,baseline,G. K. Chesterton,The Wisdom of Father Brown

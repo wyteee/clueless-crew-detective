@@ -33,16 +33,28 @@ from scipy.special import logsumexp
 from sklearn.linear_model import LogisticRegression
 
 from src import config
-from src.features import GROUPS
+from src.features import FEATURE_COLS, GROUPS, SIM_COL, V4_SETS
+from src.similarity import fit_prototype, similarity
 
 GROUP_LETTER = {"visibility": "V", "interaction": "I", "crime": "C"}
-COMBOS = {"+".join(GROUP_LETTER[g] for g in combo): [c for g in combo for c in GROUPS[g]]
-          for k in (1, 2, 3) for combo in combinations(GROUPS, k)}          # 7 combinations
+COMBOS_V3 = {"+".join(GROUP_LETTER[g] for g in combo): [c for g in combo for c in GROUPS[g]]
+             for k in (1, 2, 3) for combo in combinations(GROUPS, k)}       # 7 combinations
+# v4: only the pre-declared comparisons (docs/05_feature_revision.md), with v3 V+I+C as the reference
+COMBOS_V4 = {"V+I+C": COMBOS_V3["V+I+C"],
+             "A": V4_SETS["A"],
+             "A+T": V4_SETS["A"] + V4_SETS["T"],
+             "A+S": V4_SETS["A"] + [SIM_COL]}
+COMBOS = {"v3": COMBOS_V3, "v4": COMBOS_V4}[config.FEATURE_SET]
 BASELINES = ["random", "mention_freq"]
-ALL_COLS = [c for cols in GROUPS.values() for c in cols]
+# columns of the descriptive all-story coefficient table (S needs a fold, so it is not included)
+ALL_COLS = {"v3": COMBOS_V3["V+I+C"], "v4": COMBOS_V4["A+T"]}[config.FEATURE_SET]
 
 
-def within_story_z(df, cols=ALL_COLS):
+def uses_similarity(combos):
+    return any(SIM_COL in cols for cols in combos.values())
+
+
+def within_story_z(df, cols=FEATURE_COLS):
     """Standardise feature columns within each (condition, story); constant columns become 0."""
     keys = [k for k in ("condition", "story_id") if k in df.columns]
     g = df.groupby(keys)[cols]
@@ -61,19 +73,21 @@ class ConditionalLogit:
     def __init__(self, C=1.0):
         self.C = C
 
-    def fit(self, X, y, groups):
+    def fit(self, X, y, groups, group_weight=None):
+        """`group_weight`: optional {group: weight} multiplying that story's term (default 1 each)."""
         X, y, groups = np.asarray(X, float), np.asarray(y, bool), np.asarray(groups)
-        blocks = [(X[groups == g], y[groups == g]) for g in pd.unique(groups)]
-        blocks = [(Xg, yg) for Xg, yg in blocks if yg.any() and len(yg) > 1]
+        blocks = [(X[groups == g], y[groups == g], 1.0 if group_weight is None else float(group_weight[g]))
+                  for g in pd.unique(groups)]
+        blocks = [(Xg, yg, w) for Xg, yg, w in blocks if yg.any() and len(yg) > 1]
 
         def objective(beta):
             f, grad = 0.5 * beta @ beta, beta.copy()
-            for Xg, yg in blocks:
+            for Xg, yg, w in blocks:
                 s = Xg @ beta
                 p = np.exp(s - logsumexp(s))                 # softmax over the story
                 q = np.exp(s[yg] - logsumexp(s[yg]))          # softmax over its principal nodes
-                f += self.C * (logsumexp(s) - logsumexp(s[yg]))
-                grad += self.C * (p @ Xg - q @ Xg[yg])
+                f += self.C * w * (logsumexp(s) - logsumexp(s[yg]))
+                grad += self.C * w * (p @ Xg - q @ Xg[yg])
             return f, grad
 
         res = minimize(objective, np.zeros(X.shape[1]), jac=True, method="L-BFGS-B")
@@ -91,11 +105,12 @@ def training_rows(df):
     return df[keep]
 
 
-def fit(df, cols, C, model):
+def fit(df, cols, C, model, story_weight=None):
+    """`story_weight`: optional {story_id: weight} for the conditional logit (exploratory E5)."""
     tr = training_rows(df)
     X, y = tr[cols].to_numpy(), tr.is_culprit.to_numpy()
     if model == "clogit":
-        return ConditionalLogit(C).fit(X, y, tr.story_id.to_numpy())
+        return ConditionalLogit(C).fit(X, y, tr.story_id.to_numpy(), story_weight)
     if model == "logreg":
         return LogisticRegression(C=C, class_weight="balanced", max_iter=5000).fit(X, y)
     raise ValueError(model)
@@ -160,18 +175,34 @@ def random_baseline_rows(df):
 # ---------------------------------------------------------------------------
 # Leave-one-story-out cross-validation
 
+def add_similarity(train, test, vectors):
+    """Feature S for one fold: prototype from `train`'s training rows only, then s_sim for every row of
+    train and test, z-scored within (condition, story) like the other features. The index of both
+    frames gives the row numbers into `vectors` (src.similarity.character_vectors)."""
+    q = fit_prototype(vectors, training_rows(train))
+    train = within_story_z(train.assign(**{SIM_COL: similarity(vectors, train.index, q)}), [SIM_COL])
+    test = within_story_z(test.assign(**{SIM_COL: similarity(vectors, test.index, q)}), [SIM_COL])
+    return train, test
+
+
 def cross_validate(train_feats, test_feats, C=config.C_FIXED, models=config.MODELS, combos=COMBOS,
-                   baselines=True):
+                   baselines=True, vectors=None):
     """LOSO: for every story, fit on the other stories' unmasked rows and score all its test conditions.
 
     train_feats: z-scored rows of the unmasked condition; test_feats: z-scored rows of all conditions
     (column `condition`). Returns one row per story x condition x method.
+    vectors: character context vectors aligned with the row index of both frames; required when a
+    combination uses s_sim, which is then fitted inside every fold (add_similarity).
     """
+    if uses_similarity(combos) and vectors is None:
+        raise ValueError("a combination uses s_sim: pass the character context vectors")
     results = []
     tests = dict(tuple(test_feats.groupby("story_id", sort=False)))
     for sid in sorted(train_feats.story_id.unique()):
         train = train_feats[train_feats.story_id != sid]
         test = tests[sid]
+        if uses_similarity(combos):
+            train, test = add_similarity(train, test, vectors)
         for model in models:
             for name, cols in combos.items():
                 m = fit(train, cols, C, model)
@@ -186,11 +217,11 @@ def cross_validate(train_feats, test_feats, C=config.C_FIXED, models=config.MODE
     return pd.DataFrame(results)
 
 
-def c_sensitivity(train_feats):
+def c_sensitivity(train_feats, vectors=None):
     """Full-text LOSO results for every C in the grid (both models, all combinations)."""
     out = []
     for C in config.C_GRID:
-        r = cross_validate(train_feats, train_feats, C=C, baselines=False)
+        r = cross_validate(train_feats, train_feats, C=C, baselines=False, vectors=vectors)
         out.append(r.assign(C=C))
     return pd.concat(out, ignore_index=True)
 

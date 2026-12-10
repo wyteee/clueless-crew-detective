@@ -35,5 +35,21 @@ MASK_SEEDS = list(range(10))     # one deletion draw per seed per story
 # Features
 CRIME_WINDOW = 15                # words on each side of a mention
 
+# Feature set (docs/05_feature_revision.md). "v3": the 10 frozen features and their 7 combinations.
+# "v4": the revised set A (deduplicated visibility, PPMI interaction, crime rate), T (temporal) and
+# S (fold-wise context similarity), with the pre-declared combinations only. Read from the environment
+# so that parallel workers agree: CCD_FEATURE_SET=v4 python -m src.experiments --out v4
+FEATURE_SET = os.environ.get("CCD_FEATURE_SET", "v3")
+PPMI_MIN_COOC = 2                # PPMI is 0 unless two characters share at least this many paragraphs
+CONTEXT_WINDOW = 15              # S: words on each side of a mention that form one mention window
+CONTEXT_MIN_DF = 2               # S: a term must occur in at least this many mention windows
+
 # Evaluation
 N_BOOTSTRAP = 2000
+
+# Exploratory learning curve (docs/06_exploratory.md): training-set sizes below the full 73 stories,
+# one random subset of training stories per seed and size inside every LOSO fold
+LC_SIZES = [10, 20, 40, 60]
+LC_SEEDS = list(range(10))
+# Exploratory E5: story-bootstrap refits for the descriptive author-specific coefficients
+COEF_BOOT = 200

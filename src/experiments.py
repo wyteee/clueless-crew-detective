@@ -25,14 +25,18 @@ from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+import numpy as np
 import pandas as pd
+import scipy.sparse as sp
 from joblib import Parallel, delayed
+from scipy import stats
 
 from src import config
 from src.evaluate import (ALL_COLS, BASELINES, COMBOS, c_sensitivity, cross_validate, fit, paired_diff,
-                          summarise, within_story_z)
-from src.features import eligible_story_ids, get_features, load_story_meta
+                          summarise, uses_similarity, within_story_z)
+from src.features import eligible_story_ids, get_contexts, get_features, load_story_meta
 from src.masking import deletion_mask, full_prefix_mask, hidden_word_share, prefix_mask, story_units
+from src.similarity import character_vectors, fit_text_model
 
 ROOT = Path(__file__).resolve().parents[1]
 MAIN = config.MAIN_MODEL
@@ -48,12 +52,14 @@ def conditions(mask_seeds):
     return out
 
 
-def story_features(sid, conds):
+def story_features(sid, conds, text_model=None):
+    """Feature rows of one story for every condition; with `text_model`, also the character context
+    vectors (one sparse row per feature row, same order) for the fold-wise similarity feature S."""
     units = story_units(sid)
     reveal = load_story_meta(sid)["reveal_para_idx"]
     pre = full_prefix_mask(units, reveal)
     pre_words = int(units.n_words[pre].sum())
-    rows, audit, info = [], [], []
+    rows, audit, info, vectors = [], [], [], []
     for name, cinfo in conds:
         if cinfo["exp"] == "full":
             mask = None
@@ -66,6 +72,8 @@ def story_features(sid, conds):
             assert units.para_idx[mask].max() < reveal, (sid, name)
         f = get_features(sid, mask).assign(condition=name)
         rows.append(f)
+        if text_model is not None:
+            vectors.append(character_vectors(get_contexts(sid, mask), text_model))
         if cinfo["exp"] != "delete":
             vis = pre if mask is None else (mask & pre)
             cul = f[f.is_culprit == 1]
@@ -77,15 +85,55 @@ def story_features(sid, conds):
                          "principal_mentions": int(cul.n_mentions.sum()),
                          "principal_visible": bool((cul.n_mentions > 0).any()),
                          "roster_size": len(f), "roster_visible": int((f.n_mentions > 0).sum())})
-    return pd.concat(rows), audit, info
+    return pd.concat(rows), audit, info, (sp.vstack(vectors, format="csr") if vectors else None)
 
 
-def build_features(story_ids, conds):
-    res = Parallel(n_jobs=-1)(delayed(story_features)(sid, conds) for sid in story_ids)
+def build_features(story_ids, conds, text_model=None):
+    """z-scored and raw feature rows (index 0..n-1), mask audit, prefix information and, with
+    `text_model`, the character context vectors whose row i belongs to feature row i."""
+    res = Parallel(n_jobs=-1)(delayed(story_features)(sid, conds, text_model) for sid in story_ids)
     feats = pd.concat([r[0] for r in res], ignore_index=True)
     audit = pd.DataFrame([a for r in res for a in r[1]])
     info = pd.DataFrame([a for r in res for a in r[2]])
-    return within_story_z(feats), feats, audit, info
+    vectors = sp.vstack([r[3] for r in res], format="csr") if text_model is not None else None
+    if vectors is not None:
+        assert vectors.shape[0] == len(feats)
+    return within_story_z(feats), feats, audit, info, vectors
+
+
+def context_text_model(story_ids):
+    """S vocabulary and IDF from the full pre-reveal mention windows of the evaluated stories (no labels)."""
+    return fit_text_model([w for sid in story_ids for ws in get_contexts(sid) for w in ws])
+
+
+# v4 pre-declared comparisons (docs/05_feature_revision.md §4): main model, full pre-reveal text
+FEATURE_COMPARISONS = [("F1", "A", "V+I+C"), ("F2", "A+T", "A"), ("F3", "A+S", "A")]
+
+
+def feature_comparisons(full, comparisons=FEATURE_COMPARISONS):
+    """Pre-declared comparisons (default F1-F3), paired by story: bootstrap CI (paired_diff), Wilcoxon signed-rank (Pratt) on RR with
+    Holm adjustment over the family, exact McNemar on Top-1, and the minimal detectable RR difference
+    (alpha 0.05 two-sided, power 0.8)."""
+    rows = []
+    m = full[full.model == MAIN]
+    for cid, a, b in comparisons:
+        ra, rb = m[m.method == a].set_index("story_id"), m[m.method == b].set_index("story_id")
+        d = (ra.rr - rb.rr.reindex(ra.index)).dropna()
+        p_w = stats.wilcoxon(d, zero_method="pratt").pvalue if (d != 0).any() else 1.0
+        only_a = int(((ra.top1 == 1) & (rb.top1.reindex(ra.index) == 0)).sum())
+        only_b = int(((ra.top1 == 0) & (rb.top1.reindex(ra.index) == 1)).sum())
+        p_mc = stats.binomtest(only_a, only_a + only_b).pvalue if only_a + only_b else 1.0
+        rows.append({"id": cid, "a": a, "b": b, **paired_diff(ra.reset_index(), rb.reset_index(), "rr"),
+                     "wilcoxon_p": p_w, "top1_a_only": only_a, "top1_b_only": only_b, "mcnemar_p": p_mc,
+                     "mde_rr": 2.80 * d.std(ddof=1) / np.sqrt(len(d))})
+    out = pd.DataFrame(rows)
+    # Holm over the family, on the Wilcoxon p-values
+    order = out.wilcoxon_p.sort_values().index
+    adj, running = {}, 0.0
+    for k, i in enumerate(order):
+        running = max(running, min(1.0, (len(out) - k) * out.wilcoxon_p[i]))
+        adj[i] = running
+    return out.assign(wilcoxon_p_holm=pd.Series(adj))
 
 
 def main_and_baselines(df):
@@ -136,11 +184,12 @@ def main(out="v3", quick=False):
     info = pd.DataFrame([{"condition": n, **i} for n, i in conds])
     sids = eligible_story_ids()
 
-    z, raw, audit, pinfo = build_features(sids, conds)
+    text_model = context_text_model(sids) if uses_similarity(COMBOS) else None
+    z, raw, audit, pinfo, vectors = build_features(sids, conds, text_model)
     audit.to_csv(res_dir / "mask_audit.csv", index=False)
     pinfo.to_csv(res_dir / "prefix_information.csv", index=False)
     train = z[z.condition == "full"]
-    results = cross_validate(train, z).merge(info, on="condition")
+    results = cross_validate(train, z, vectors=vectors).merge(info, on="condition")
     results.to_csv(res_dir / "story_results.csv", index=False)
 
     # Exp 0: full pre-reveal text, both models
@@ -155,7 +204,10 @@ def main(out="v3", quick=False):
         for metric in ("rr", "top1"):
             mc.append({"method": m, "metric": metric, "a": "clogit", "b": "logreg", **paired_diff(a, b, metric)})
     pd.DataFrame(mc).to_csv(res_dir / "exp0_model_comparison.csv", index=False)
-    summarise(c_sensitivity(train), ["C", "model", "method"]).to_csv(res_dir / "c_sensitivity.csv", index=False)
+    if config.FEATURE_SET == "v4":
+        feature_comparisons(full).to_csv(res_dir / "feature_comparisons.csv", index=False)
+    summarise(c_sensitivity(train, vectors), ["C", "model", "method"]).to_csv(res_dir / "c_sensitivity.csv",
+                                                                           index=False)
 
     # Exp 1: prefixes, with the full pre-reveal text as the right-hand reference
     e1 = summarise(results[results.exp.isin(["prefix", "full"])], ["model", "method", "share"])
@@ -170,7 +222,8 @@ def main(out="v3", quick=False):
     zero = pd.concat([base.assign(pattern=p, rate=0.0) for p in config.DELETE_PATTERNS])
     e2 = summarise(pd.concat([zero[per_story.columns], per_story]), ["model", "method", "pattern", "rate"])
     e2.to_csv(res_dir / "exp2_deletion.csv", index=False)
-    plot_exp2(main_and_baselines(e2), fig_dir)
+    plot_exp2(main_and_baselines(e2), fig_dir,
+              ("V+I+C", "V", "mention_freq") if config.FEATURE_SET == "v3" else ("V+I+C", "A", "mention_freq"))
 
     paired = []
     ps = main_and_baselines(per_story)
@@ -205,7 +258,8 @@ def main(out="v3", quick=False):
     pd.DataFrame(coefs).to_csv(res_dir / "coefficients.csv", index=False)
 
     cols = ["model", "method", "top1", "mrr", "mrr_lo", "mrr_hi", "coverage", "mrr_given_visible"]
-    print(f"alias mode: {config.ALIAS_MODE}, C = {config.C_FIXED}, LOSO over {len(sids)} stories")
+    print(f"alias mode: {config.ALIAS_MODE}, feature set: {config.FEATURE_SET}, C = {config.C_FIXED}, "
+          f"LOSO over {len(sids)} stories")
     print(exp0[cols].round(3).to_string(index=False))
     print(f"\nwrote {res_dir.relative_to(ROOT)}/ and {fig_dir.relative_to(ROOT)}/")
 

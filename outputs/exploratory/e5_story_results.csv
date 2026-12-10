@@ -1,0 +1,371 @@
+story_id,method,top1,rr,failure_type,culprit_visible,n_candidates,model,author,book
+C01,V+I+C,0.0,0.2,ranking_error,True,7,clogit,Agatha Christie,Poirot Investigates
+C01,G1,0.0,0.2,ranking_error,True,7,clogit,Agatha Christie,Poirot Investigates
+C01,G2,0.0,0.3333333333333333,ranking_error,True,7,clogit,Agatha Christie,Poirot Investigates
+C01,G3,0.0,0.25,ranking_error,True,7,clogit,Agatha Christie,Poirot Investigates
+C01,V+I+C author-only,0.0,0.2,ranking_error,True,7,clogit,Agatha Christie,Poirot Investigates
+C02,V+I+C,1.0,1.0,hit,True,6,clogit,Agatha Christie,Poirot Investigates
+C02,G1,1.0,1.0,hit,True,6,clogit,Agatha Christie,Poirot Investigates
+C02,G2,1.0,1.0,hit,True,6,clogit,Agatha Christie,Poirot Investigates
+C02,G3,1.0,1.0,hit,True,6,clogit,Agatha Christie,Poirot Investigates
+C02,V+I+C author-only,1.0,1.0,hit,True,6,clogit,Agatha Christie,Poirot Investigates
+C03,V+I+C,1.0,1.0,hit,True,7,clogit,Agatha Christie,Poirot Investigates
+C03,G1,1.0,1.0,hit,True,7,clogit,Agatha Christie,Poirot Investigates
+C03,G2,0.0,0.5,ranking_error,True,7,clogit,Agatha Christie,Poirot Investigates
+C03,G3,1.0,1.0,hit,True,7,clogit,Agatha Christie,Poirot Investigates
+C03,V+I+C author-only,0.0,0.5,ranking_error,True,7,clogit,Agatha Christie,Poirot Investigates
+C04,V+I+C,0.0,0.25,ranking_error,True,7,clogit,Agatha Christie,Poirot Investigates
+C04,G1,0.0,0.25,ranking_error,True,7,clogit,Agatha Christie,Poirot Investigates
+C04,G2,0.0,0.25,ranking_error,True,7,clogit,Agatha Christie,Poirot Investigates
+C04,G3,1.0,1.0,hit,True,7,clogit,Agatha Christie,Poirot Investigates
+C04,V+I+C author-only,0.0,0.25,ranking_error,True,7,clogit,Agatha Christie,Poirot Investigates
+C05,V+I+C,0.0,0.5,ranking_error,True,8,clogit,Agatha Christie,Poirot Investigates
+C05,G1,0.0,0.5,ranking_error,True,8,clogit,Agatha Christie,Poirot Investigates
+C05,G2,0.0,0.3333333333333333,ranking_error,True,8,clogit,Agatha Christie,Poirot Investigates
+C05,G3,1.0,1.0,hit,True,8,clogit,Agatha Christie,Poirot Investigates
+C05,V+I+C author-only,0.0,0.5,ranking_error,True,8,clogit,Agatha Christie,Poirot Investigates
+C06,V+I+C,0.0,0.3333333333333333,ranking_error,True,12,clogit,Agatha Christie,Poirot Investigates
+C06,G1,0.0,0.3333333333333333,ranking_error,True,12,clogit,Agatha Christie,Poirot Investigates
+C06,G2,0.0,0.3333333333333333,ranking_error,True,12,clogit,Agatha Christie,Poirot Investigates
+C06,G3,0.0,0.1111111111111111,ranking_error,True,12,clogit,Agatha Christie,Poirot Investigates
+C06,V+I+C author-only,0.0,0.3333333333333333,ranking_error,True,12,clogit,Agatha Christie,Poirot Investigates
+C08,V+I+C,0.0,0.25,ranking_error,True,9,clogit,Agatha Christie,Poirot Investigates
+C08,G1,0.0,0.25,ranking_error,True,9,clogit,Agatha Christie,Poirot Investigates
+C08,G2,0.0,0.3333333333333333,ranking_error,True,9,clogit,Agatha Christie,Poirot Investigates
+C08,G3,1.0,1.0,hit,True,9,clogit,Agatha Christie,Poirot Investigates
+C08,V+I+C author-only,0.0,0.3333333333333333,ranking_error,True,9,clogit,Agatha Christie,Poirot Investigates
+C09,V+I+C,0.0,0.5,ranking_error,True,8,clogit,Agatha Christie,Poirot Investigates
+C09,G1,0.0,0.5,ranking_error,True,8,clogit,Agatha Christie,Poirot Investigates
+C09,G2,0.0,0.5,ranking_error,True,8,clogit,Agatha Christie,Poirot Investigates
+C09,G3,1.0,1.0,hit,True,8,clogit,Agatha Christie,Poirot Investigates
+C09,V+I+C author-only,0.0,0.5,ranking_error,True,8,clogit,Agatha Christie,Poirot Investigates
+C10,V+I+C,0.0,0.5,ranking_error,True,8,clogit,Agatha Christie,Poirot Investigates
+C10,G1,1.0,1.0,hit,True,8,clogit,Agatha Christie,Poirot Investigates
+C10,G2,0.0,0.3333333333333333,ranking_error,True,8,clogit,Agatha Christie,Poirot Investigates
+C10,G3,0.0,0.5,ranking_error,True,8,clogit,Agatha Christie,Poirot Investigates
+C10,V+I+C author-only,0.0,0.3333333333333333,ranking_error,True,8,clogit,Agatha Christie,Poirot Investigates
+C12,V+I+C,0.0,0.1111111111111111,ranking_error,True,17,clogit,Agatha Christie,The Mysterious Affair at Styles
+C12,G1,0.0,0.09090909090909091,ranking_error,True,17,clogit,Agatha Christie,The Mysterious Affair at Styles
+C12,G2,0.0,0.2,ranking_error,True,17,clogit,Agatha Christie,The Mysterious Affair at Styles
+C12,G3,0.0,0.3333333333333333,ranking_error,True,17,clogit,Agatha Christie,The Mysterious Affair at Styles
+C12,V+I+C author-only,0.0,0.25,ranking_error,True,17,clogit,Agatha Christie,The Mysterious Affair at Styles
+C13,V+I+C,0.0,0.2,ranking_error,True,11,clogit,Agatha Christie,The Plymouth Express Affair
+C13,G1,0.0,0.2,ranking_error,True,11,clogit,Agatha Christie,The Plymouth Express Affair
+C13,G2,0.0,0.16666666666666666,ranking_error,True,11,clogit,Agatha Christie,The Plymouth Express Affair
+C13,G3,0.0,0.5,ranking_error,True,11,clogit,Agatha Christie,The Plymouth Express Affair
+C13,V+I+C author-only,0.0,0.16666666666666666,ranking_error,True,11,clogit,Agatha Christie,The Plymouth Express Affair
+C14,V+I+C,0.0,0.3333333333333333,ranking_error,True,21,clogit,Agatha Christie,The Murder on the Links
+C14,G1,1.0,1.0,hit,True,21,clogit,Agatha Christie,The Murder on the Links
+C14,G2,0.0,0.14285714285714285,ranking_error,True,21,clogit,Agatha Christie,The Murder on the Links
+C14,G3,0.0,0.05555555555555555,ranking_error,True,21,clogit,Agatha Christie,The Murder on the Links
+C14,V+I+C author-only,0.0,0.14285714285714285,ranking_error,True,21,clogit,Agatha Christie,The Murder on the Links
+C15,V+I+C,0.0,0.1,ranking_error,True,25,clogit,Agatha Christie,The Murder of Roger Ackroyd
+C15,G1,0.0,0.1,ranking_error,True,25,clogit,Agatha Christie,The Murder of Roger Ackroyd
+C15,G2,0.0,0.14285714285714285,ranking_error,True,25,clogit,Agatha Christie,The Murder of Roger Ackroyd
+C15,G3,0.0,0.05263157894736842,ranking_error,True,25,clogit,Agatha Christie,The Murder of Roger Ackroyd
+C15,V+I+C author-only,0.0,0.125,ranking_error,True,25,clogit,Agatha Christie,The Murder of Roger Ackroyd
+C17,V+I+C,0.0,0.3333333333333333,ranking_error,True,22,clogit,Agatha Christie,The Mystery of the Blue Train
+C17,G1,0.0,0.2,ranking_error,True,22,clogit,Agatha Christie,The Mystery of the Blue Train
+C17,G2,0.0,0.5,ranking_error,True,22,clogit,Agatha Christie,The Mystery of the Blue Train
+C17,G3,0.0,0.14285714285714285,ranking_error,True,22,clogit,Agatha Christie,The Mystery of the Blue Train
+C17,V+I+C author-only,0.0,0.5,ranking_error,True,22,clogit,Agatha Christie,The Mystery of the Blue Train
+C18,V+I+C,0.0,0.2,ranking_error,True,24,clogit,Agatha Christie,The Murder at the Vicarage
+C18,G1,0.0,0.14285714285714285,ranking_error,True,24,clogit,Agatha Christie,The Murder at the Vicarage
+C18,G2,1.0,1.0,hit,True,24,clogit,Agatha Christie,The Murder at the Vicarage
+C18,G3,0.0,0.3333333333333333,ranking_error,True,24,clogit,Agatha Christie,The Murder at the Vicarage
+C18,V+I+C author-only,1.0,1.0,hit,True,24,clogit,Agatha Christie,The Murder at the Vicarage
+C19,V+I+C,0.0,0.05,ranking_error,True,24,clogit,Agatha Christie,The Seven Dials Mystery
+C19,G1,0.0,0.05,ranking_error,True,24,clogit,Agatha Christie,The Seven Dials Mystery
+C19,G2,0.0,0.08333333333333333,ranking_error,True,24,clogit,Agatha Christie,The Seven Dials Mystery
+C19,G3,0.0,0.07692307692307693,ranking_error,True,24,clogit,Agatha Christie,The Seven Dials Mystery
+C19,V+I+C author-only,0.0,0.09090909090909091,ranking_error,True,24,clogit,Agatha Christie,The Seven Dials Mystery
+C20,V+I+C,0.0,0.5,ranking_error,True,16,clogit,Agatha Christie,The Secret Adversary
+C20,G1,0.0,0.5,ranking_error,True,16,clogit,Agatha Christie,The Secret Adversary
+C20,G2,0.0,0.5,ranking_error,True,16,clogit,Agatha Christie,The Secret Adversary
+C20,G3,0.0,0.5,ranking_error,True,16,clogit,Agatha Christie,The Secret Adversary
+C20,V+I+C author-only,1.0,1.0,hit,True,16,clogit,Agatha Christie,The Secret Adversary
+C21,V+I+C,0.0,0.125,ranking_error,True,14,clogit,Agatha Christie,The Man in the Brown Suit
+C21,G1,0.0,0.1,ranking_error,True,14,clogit,Agatha Christie,The Man in the Brown Suit
+C21,G2,0.0,0.2,ranking_error,True,14,clogit,Agatha Christie,The Man in the Brown Suit
+C21,G3,0.0,0.2,ranking_error,True,14,clogit,Agatha Christie,The Man in the Brown Suit
+C21,V+I+C author-only,0.0,0.16666666666666666,ranking_error,True,14,clogit,Agatha Christie,The Man in the Brown Suit
+C22,V+I+C,0.0,0.05555555555555555,ranking_error,True,28,clogit,Agatha Christie,The Secret of Chimneys
+C22,G1,0.0,0.0625,ranking_error,True,28,clogit,Agatha Christie,The Secret of Chimneys
+C22,G2,0.0,0.05,ranking_error,True,28,clogit,Agatha Christie,The Secret of Chimneys
+C22,G3,0.0,0.07692307692307693,ranking_error,True,28,clogit,Agatha Christie,The Secret of Chimneys
+C22,V+I+C author-only,0.0,0.05,ranking_error,True,28,clogit,Agatha Christie,The Secret of Chimneys
+H01,V+I+C,0.0,0.25,ranking_error,True,7,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H01,G1,0.0,0.3333333333333333,ranking_error,True,7,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H01,G2,0.0,0.3333333333333333,ranking_error,True,7,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H01,G3,0.0,0.25,ranking_error,True,7,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H01,V+I+C author-only,0.0,0.2,ranking_error,True,7,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H02,V+I+C,0.0,0.25,ranking_error,True,6,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H02,G1,0.0,0.25,ranking_error,True,6,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H02,G2,0.0,0.2,ranking_error,True,6,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H02,G3,0.0,0.3333333333333333,ranking_error,True,6,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H02,V+I+C author-only,0.0,0.2,ranking_error,True,6,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H03,V+I+C,0.0,0.5,ranking_error,True,6,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H03,G1,0.0,0.5,ranking_error,True,6,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H03,G2,0.0,0.5,ranking_error,True,6,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H03,G3,1.0,1.0,hit,True,6,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H03,V+I+C author-only,0.0,0.5,ranking_error,True,6,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H04,V+I+C,0.0,0.14285714285714285,ranking_error,True,7,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H04,G1,0.0,0.2,ranking_error,True,7,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H04,G2,0.0,0.14285714285714285,ranking_error,True,7,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H04,G3,0.0,0.16666666666666666,ranking_error,True,7,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H04,V+I+C author-only,0.0,0.14285714285714285,ranking_error,True,7,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H05,V+I+C,0.0,0.2,ranking_error,True,8,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H05,G1,0.0,0.2,ranking_error,True,8,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H05,G2,0.0,0.14285714285714285,ranking_error,True,8,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H05,G3,0.0,0.14285714285714285,ranking_error,True,8,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H05,V+I+C author-only,0.0,0.125,ranking_error,True,8,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H06,V+I+C,0.0,0.14285714285714285,ranking_error,True,7,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H06,G1,0.0,0.14285714285714285,ranking_error,True,7,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H06,G2,0.0,0.14285714285714285,ranking_error,True,7,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H06,G3,0.0,0.14285714285714285,ranking_error,True,7,clogit,G. K. Chesterton,The Man Who Knew Too Much
+H06,V+I+C author-only,0.0,0.14285714285714285,ranking_error,True,7,clogit,G. K. Chesterton,The Man Who Knew Too Much
+M01,V+I+C,1.0,1.0,hit,True,9,clogit,Arthur Conan Doyle,The Adventures of Sherlock Holmes
+M01,G1,1.0,1.0,hit,True,9,clogit,Arthur Conan Doyle,The Adventures of Sherlock Holmes
+M01,G2,0.0,0.5,ranking_error,True,9,clogit,Arthur Conan Doyle,The Adventures of Sherlock Holmes
+M01,G3,0.0,0.2,ranking_error,True,9,clogit,Arthur Conan Doyle,The Adventures of Sherlock Holmes
+M01,V+I+C author-only,0.0,0.5,ranking_error,True,9,clogit,Arthur Conan Doyle,The Adventures of Sherlock Holmes
+M02,V+I+C,0.0,0.3333333333333333,ranking_error,True,10,clogit,Arthur Conan Doyle,The Memoirs of Sherlock Holmes
+M02,G1,0.0,0.3333333333333333,ranking_error,True,10,clogit,Arthur Conan Doyle,The Memoirs of Sherlock Holmes
+M02,G2,0.0,0.3333333333333333,ranking_error,True,10,clogit,Arthur Conan Doyle,The Memoirs of Sherlock Holmes
+M02,G3,0.0,0.3333333333333333,ranking_error,True,10,clogit,Arthur Conan Doyle,The Memoirs of Sherlock Holmes
+M02,V+I+C author-only,0.0,0.25,ranking_error,True,10,clogit,Arthur Conan Doyle,The Memoirs of Sherlock Holmes
+M05,V+I+C,0.0,0.5,ranking_error,True,7,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M05,G1,1.0,1.0,hit,True,7,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M05,G2,1.0,1.0,hit,True,7,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M05,G3,1.0,1.0,hit,True,7,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M05,V+I+C author-only,1.0,1.0,hit,True,7,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M07,V+I+C,0.0,0.2,ranking_error,True,8,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M07,G1,0.0,0.25,ranking_error,True,8,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M07,G2,0.0,0.25,ranking_error,True,8,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M07,G3,0.0,0.14285714285714285,ranking_error,True,8,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M07,V+I+C author-only,0.0,0.3333333333333333,ranking_error,True,8,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M11,V+I+C,0.0,0.25,ranking_error,True,5,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+M11,G1,0.0,0.25,ranking_error,True,5,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+M11,G2,0.0,0.5,ranking_error,True,5,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+M11,G3,1.0,1.0,hit,True,5,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+M11,V+I+C author-only,0.0,0.5,ranking_error,True,5,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+M16,V+I+C,0.0,0.1,ranking_error,True,10,clogit,G. K. Chesterton,The Innocence of Father Brown
+M16,G1,0.0,0.1,ranking_error,True,10,clogit,G. K. Chesterton,The Innocence of Father Brown
+M16,G2,0.0,0.1,ranking_error,True,10,clogit,G. K. Chesterton,The Innocence of Father Brown
+M16,G3,0.0,0.125,ranking_error,True,10,clogit,G. K. Chesterton,The Innocence of Father Brown
+M16,V+I+C author-only,0.0,0.1,ranking_error,True,10,clogit,G. K. Chesterton,The Innocence of Father Brown
+M17,V+I+C,0.0,0.3333333333333333,ranking_error,True,6,clogit,G. K. Chesterton,The Innocence of Father Brown
+M17,G1,0.0,0.3333333333333333,ranking_error,True,6,clogit,G. K. Chesterton,The Innocence of Father Brown
+M17,G2,0.0,0.3333333333333333,ranking_error,True,6,clogit,G. K. Chesterton,The Innocence of Father Brown
+M17,G3,0.0,0.5,ranking_error,True,6,clogit,G. K. Chesterton,The Innocence of Father Brown
+M17,V+I+C author-only,0.0,0.5,ranking_error,True,6,clogit,G. K. Chesterton,The Innocence of Father Brown
+M18,V+I+C,0.0,0.2,ranking_error,True,6,clogit,G. K. Chesterton,The Innocence of Father Brown
+M18,G1,0.0,0.2,ranking_error,True,6,clogit,G. K. Chesterton,The Innocence of Father Brown
+M18,G2,0.0,0.16666666666666666,ranking_error,True,6,clogit,G. K. Chesterton,The Innocence of Father Brown
+M18,G3,0.0,0.25,ranking_error,True,6,clogit,G. K. Chesterton,The Innocence of Father Brown
+M18,V+I+C author-only,0.0,0.16666666666666666,ranking_error,True,6,clogit,G. K. Chesterton,The Innocence of Father Brown
+M20,V+I+C,0.0,0.25,ranking_error,True,8,clogit,Arthur Conan Doyle,The Adventures of Sherlock Holmes
+M20,G1,0.0,0.25,ranking_error,True,8,clogit,Arthur Conan Doyle,The Adventures of Sherlock Holmes
+M20,G2,0.0,0.3333333333333333,ranking_error,True,8,clogit,Arthur Conan Doyle,The Adventures of Sherlock Holmes
+M20,G3,0.0,0.2,ranking_error,True,8,clogit,Arthur Conan Doyle,The Adventures of Sherlock Holmes
+M20,V+I+C author-only,0.0,0.3333333333333333,ranking_error,True,8,clogit,Arthur Conan Doyle,The Adventures of Sherlock Holmes
+M23,V+I+C,1.0,1.0,hit,True,7,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M23,G1,1.0,1.0,hit,True,7,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M23,G2,1.0,1.0,hit,True,7,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M23,G3,0.0,0.2,ranking_error,True,7,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M23,V+I+C author-only,1.0,1.0,hit,True,7,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M26,V+I+C,0.0,0.2,ranking_error,True,9,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M26,G1,0.0,0.2,ranking_error,True,9,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M26,G2,0.0,0.16666666666666666,ranking_error,True,9,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M26,G3,0.0,0.2,ranking_error,True,9,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M26,V+I+C author-only,0.0,0.2,ranking_error,True,9,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M28,V+I+C,1.0,1.0,hit,True,8,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M28,G1,1.0,1.0,hit,True,8,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M28,G2,1.0,1.0,hit,True,8,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M28,G3,0.0,0.125,ranking_error,True,8,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+M28,V+I+C author-only,1.0,1.0,hit,True,8,clogit,Arthur Conan Doyle,The Return of Sherlock Holmes
+Q01,V+I+C,0.0,0.5,ranking_error,True,11,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q01,G1,0.0,0.5,ranking_error,True,11,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q01,G2,1.0,1.0,hit,True,11,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q01,G3,0.0,0.5,ranking_error,True,11,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q01,V+I+C author-only,1.0,1.0,hit,True,11,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q02,V+I+C,0.0,0.3333333333333333,ranking_error,True,12,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q02,G1,0.0,0.3333333333333333,ranking_error,True,12,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q02,G2,1.0,1.0,hit,True,12,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q02,G3,0.0,0.16666666666666666,ranking_error,True,12,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q02,V+I+C author-only,1.0,1.0,hit,True,12,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q03,V+I+C,0.0,0.5,ranking_error,True,9,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q03,G1,0.0,0.5,ranking_error,True,9,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q03,G2,0.0,0.5,ranking_error,True,9,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q03,G3,0.0,0.5,ranking_error,True,9,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q03,V+I+C author-only,0.0,0.5,ranking_error,True,9,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q04,V+I+C,0.0,0.3333333333333333,ranking_error,True,9,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q04,G1,0.0,0.3333333333333333,ranking_error,True,9,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q04,G2,0.0,0.5,ranking_error,True,9,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q04,G3,0.0,0.3333333333333333,ranking_error,True,9,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q04,V+I+C author-only,1.0,1.0,hit,True,9,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q07,V+I+C,0.0,0.2,ranking_error,True,10,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q07,G1,0.0,0.2,ranking_error,True,10,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q07,G2,0.0,0.25,ranking_error,True,10,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q07,G3,1.0,1.0,hit,True,10,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q07,V+I+C author-only,0.0,0.25,ranking_error,True,10,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q08,V+I+C,0.0,0.3333333333333333,ranking_error,True,7,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q08,G1,0.0,0.3333333333333333,ranking_error,True,7,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q08,G2,0.0,0.3333333333333333,ranking_error,True,7,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q08,G3,0.0,0.25,ranking_error,True,7,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q08,V+I+C author-only,0.0,0.3333333333333333,ranking_error,True,7,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q09,V+I+C,0.0,0.125,ranking_error,True,9,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q09,G1,0.0,0.14285714285714285,ranking_error,True,9,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q09,G2,0.0,0.1111111111111111,ranking_error,True,9,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q09,G3,0.0,0.25,ranking_error,True,9,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q09,V+I+C author-only,0.0,0.1111111111111111,ranking_error,True,9,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q10,V+I+C,0.0,0.16666666666666666,ranking_error,True,10,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q10,G1,0.0,0.2,ranking_error,True,10,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q10,G2,0.0,0.2,ranking_error,True,10,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q10,G3,1.0,1.0,hit,True,10,clogit,Agatha Christie,The Mysterious Mr. Quin
+Q10,V+I+C author-only,0.0,0.16666666666666666,ranking_error,True,10,clogit,Agatha Christie,The Mysterious Mr. Quin
+R02,V+I+C,0.0,0.5,ranking_error,True,6,clogit,G. K. Chesterton,The Innocence of Father Brown
+R02,G1,0.0,0.5,ranking_error,True,6,clogit,G. K. Chesterton,The Innocence of Father Brown
+R02,G2,0.0,0.5,ranking_error,True,6,clogit,G. K. Chesterton,The Innocence of Father Brown
+R02,G3,0.0,0.16666666666666666,ranking_error,True,6,clogit,G. K. Chesterton,The Innocence of Father Brown
+R02,V+I+C author-only,0.0,0.5,ranking_error,True,6,clogit,G. K. Chesterton,The Innocence of Father Brown
+R07,V+I+C,0.0,0.5,ranking_error,True,6,clogit,Arthur Conan Doyle,The Adventures of Sherlock Holmes
+R07,G1,0.0,0.5,ranking_error,True,6,clogit,Arthur Conan Doyle,The Adventures of Sherlock Holmes
+R07,G2,0.0,0.3333333333333333,ranking_error,True,6,clogit,Arthur Conan Doyle,The Adventures of Sherlock Holmes
+R07,G3,1.0,1.0,hit,True,6,clogit,Arthur Conan Doyle,The Adventures of Sherlock Holmes
+R07,V+I+C author-only,0.0,0.25,ranking_error,True,6,clogit,Arthur Conan Doyle,The Adventures of Sherlock Holmes
+R12,V+I+C,1.0,1.0,hit,True,6,clogit,Arthur Conan Doyle,The Memoirs of Sherlock Holmes
+R12,G1,1.0,1.0,hit,True,6,clogit,Arthur Conan Doyle,The Memoirs of Sherlock Holmes
+R12,G2,1.0,1.0,hit,True,6,clogit,Arthur Conan Doyle,The Memoirs of Sherlock Holmes
+R12,G3,1.0,1.0,hit,True,6,clogit,Arthur Conan Doyle,The Memoirs of Sherlock Holmes
+R12,V+I+C author-only,1.0,1.0,hit,True,6,clogit,Arthur Conan Doyle,The Memoirs of Sherlock Holmes
+R21,V+I+C,0.0,0.2,ranking_error,True,10,clogit,Arthur Conan Doyle,His Last Bow
+R21,G1,0.0,0.2,ranking_error,True,10,clogit,Arthur Conan Doyle,His Last Bow
+R21,G2,0.0,0.3333333333333333,ranking_error,True,10,clogit,Arthur Conan Doyle,His Last Bow
+R21,G3,0.0,0.16666666666666666,ranking_error,True,10,clogit,Arthur Conan Doyle,His Last Bow
+R21,V+I+C author-only,0.0,0.3333333333333333,ranking_error,True,10,clogit,Arthur Conan Doyle,His Last Bow
+R23,V+I+C,0.0,0.5,ranking_error,True,8,clogit,Arthur Conan Doyle,His Last Bow
+R23,G1,1.0,1.0,hit,True,8,clogit,Arthur Conan Doyle,His Last Bow
+R23,G2,1.0,1.0,hit,True,8,clogit,Arthur Conan Doyle,His Last Bow
+R23,G3,1.0,1.0,hit,True,8,clogit,Arthur Conan Doyle,His Last Bow
+R23,V+I+C author-only,0.0,0.5,ranking_error,True,8,clogit,Arthur Conan Doyle,His Last Bow
+R28,V+I+C,0.0,0.3333333333333333,ranking_error,True,6,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+R28,G1,0.0,0.3333333333333333,ranking_error,True,6,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+R28,G2,0.0,0.25,ranking_error,True,6,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+R28,G3,0.0,0.16666666666666666,ranking_error,True,6,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+R28,V+I+C author-only,0.0,0.25,ranking_error,True,6,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+R29,V+I+C,0.0,0.2,ranking_error,True,8,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+R29,G1,0.0,0.2,ranking_error,True,8,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+R29,G2,0.0,0.3333333333333333,ranking_error,True,8,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+R29,G3,1.0,1.0,hit,True,8,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+R29,V+I+C author-only,0.0,0.3333333333333333,ranking_error,True,8,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+R33,V+I+C,0.0,0.14285714285714285,ranking_error,True,9,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+R33,G1,0.0,0.14285714285714285,ranking_error,True,9,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+R33,G2,0.0,0.125,ranking_error,True,9,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+R33,G3,0.0,0.16666666666666666,ranking_error,True,9,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+R33,V+I+C author-only,0.0,0.125,ranking_error,True,9,clogit,Arthur Conan Doyle,The Case-Book of Sherlock Holmes
+S01,V+I+C,0.0,0.5,ranking_error,True,9,clogit,G. K. Chesterton,The Secret of Father Brown
+S01,G1,0.0,0.5,ranking_error,True,9,clogit,G. K. Chesterton,The Secret of Father Brown
+S01,G2,0.0,0.25,ranking_error,True,9,clogit,G. K. Chesterton,The Secret of Father Brown
+S01,G3,0.0,0.2,ranking_error,True,9,clogit,G. K. Chesterton,The Secret of Father Brown
+S01,V+I+C author-only,0.0,0.25,ranking_error,True,9,clogit,G. K. Chesterton,The Secret of Father Brown
+S02,V+I+C,0.0,0.25,ranking_error,True,9,clogit,G. K. Chesterton,The Secret of Father Brown
+S02,G1,0.0,0.2,ranking_error,True,9,clogit,G. K. Chesterton,The Secret of Father Brown
+S02,G2,0.0,0.2,ranking_error,True,9,clogit,G. K. Chesterton,The Secret of Father Brown
+S02,G3,0.0,0.25,ranking_error,True,9,clogit,G. K. Chesterton,The Secret of Father Brown
+S02,V+I+C author-only,0.0,0.3333333333333333,ranking_error,True,9,clogit,G. K. Chesterton,The Secret of Father Brown
+S03,V+I+C,0.0,0.5,ranking_error,True,9,clogit,G. K. Chesterton,The Secret of Father Brown
+S03,G1,0.0,0.3333333333333333,ranking_error,True,9,clogit,G. K. Chesterton,The Secret of Father Brown
+S03,G2,0.0,0.5,ranking_error,True,9,clogit,G. K. Chesterton,The Secret of Father Brown
+S03,G3,0.0,0.3333333333333333,ranking_error,True,9,clogit,G. K. Chesterton,The Secret of Father Brown
+S03,V+I+C author-only,0.0,0.5,ranking_error,True,9,clogit,G. K. Chesterton,The Secret of Father Brown
+S04,V+I+C,0.0,0.3333333333333333,ranking_error,True,10,clogit,G. K. Chesterton,The Secret of Father Brown
+S04,G1,0.0,0.3333333333333333,ranking_error,True,10,clogit,G. K. Chesterton,The Secret of Father Brown
+S04,G2,0.0,0.2,ranking_error,True,10,clogit,G. K. Chesterton,The Secret of Father Brown
+S04,G3,0.0,0.3333333333333333,ranking_error,True,10,clogit,G. K. Chesterton,The Secret of Father Brown
+S04,V+I+C author-only,0.0,0.2,ranking_error,True,10,clogit,G. K. Chesterton,The Secret of Father Brown
+S06,V+I+C,1.0,1.0,hit,True,6,clogit,G. K. Chesterton,The Secret of Father Brown
+S06,G1,0.0,0.5,ranking_error,True,6,clogit,G. K. Chesterton,The Secret of Father Brown
+S06,G2,1.0,1.0,hit,True,6,clogit,G. K. Chesterton,The Secret of Father Brown
+S06,G3,0.0,0.16666666666666666,ranking_error,True,6,clogit,G. K. Chesterton,The Secret of Father Brown
+S06,V+I+C author-only,1.0,1.0,hit,True,6,clogit,G. K. Chesterton,The Secret of Father Brown
+S07,V+I+C,1.0,1.0,hit,True,6,clogit,G. K. Chesterton,The Secret of Father Brown
+S07,G1,1.0,1.0,hit,True,6,clogit,G. K. Chesterton,The Secret of Father Brown
+S07,G2,1.0,1.0,hit,True,6,clogit,G. K. Chesterton,The Secret of Father Brown
+S07,G3,0.0,0.5,ranking_error,True,6,clogit,G. K. Chesterton,The Secret of Father Brown
+S07,V+I+C author-only,1.0,1.0,hit,True,6,clogit,G. K. Chesterton,The Secret of Father Brown
+S08,V+I+C,1.0,1.0,hit,True,9,clogit,G. K. Chesterton,The Secret of Father Brown
+S08,G1,1.0,1.0,hit,True,9,clogit,G. K. Chesterton,The Secret of Father Brown
+S08,G2,1.0,1.0,hit,True,9,clogit,G. K. Chesterton,The Secret of Father Brown
+S08,G3,0.0,0.3333333333333333,ranking_error,True,9,clogit,G. K. Chesterton,The Secret of Father Brown
+S08,V+I+C author-only,1.0,1.0,hit,True,9,clogit,G. K. Chesterton,The Secret of Father Brown
+T02,V+I+C,0.0,0.5,ranking_error,True,12,clogit,Agatha Christie,Partners in Crime
+T02,G1,0.0,0.5,ranking_error,True,12,clogit,Agatha Christie,Partners in Crime
+T02,G2,0.0,0.25,ranking_error,True,12,clogit,Agatha Christie,Partners in Crime
+T02,G3,0.0,0.1,ranking_error,True,12,clogit,Agatha Christie,Partners in Crime
+T02,V+I+C author-only,0.0,0.25,ranking_error,True,12,clogit,Agatha Christie,Partners in Crime
+T04,V+I+C,1.0,1.0,hit,True,6,clogit,Agatha Christie,Partners in Crime
+T04,G1,1.0,1.0,hit,True,6,clogit,Agatha Christie,Partners in Crime
+T04,G2,0.0,0.5,ranking_error,True,6,clogit,Agatha Christie,Partners in Crime
+T04,G3,0.0,0.3333333333333333,ranking_error,True,6,clogit,Agatha Christie,Partners in Crime
+T04,V+I+C author-only,0.0,0.5,ranking_error,True,6,clogit,Agatha Christie,Partners in Crime
+T09,V+I+C,1.0,1.0,hit,True,9,clogit,Agatha Christie,Partners in Crime
+T09,G1,1.0,1.0,hit,True,9,clogit,Agatha Christie,Partners in Crime
+T09,G2,1.0,1.0,hit,True,9,clogit,Agatha Christie,Partners in Crime
+T09,G3,0.0,0.5,ranking_error,True,9,clogit,Agatha Christie,Partners in Crime
+T09,V+I+C author-only,0.0,0.5,ranking_error,True,9,clogit,Agatha Christie,Partners in Crime
+T10,V+I+C,0.0,0.3333333333333333,ranking_error,True,9,clogit,Agatha Christie,Partners in Crime
+T10,G1,0.0,0.2,ranking_error,True,9,clogit,Agatha Christie,Partners in Crime
+T10,G2,0.0,0.25,ranking_error,True,9,clogit,Agatha Christie,Partners in Crime
+T10,G3,1.0,1.0,hit,True,9,clogit,Agatha Christie,Partners in Crime
+T10,V+I+C author-only,0.0,0.3333333333333333,ranking_error,True,9,clogit,Agatha Christie,Partners in Crime
+T11,V+I+C,1.0,1.0,hit,True,11,clogit,Agatha Christie,Partners in Crime
+T11,G1,1.0,1.0,hit,True,11,clogit,Agatha Christie,Partners in Crime
+T11,G2,1.0,1.0,hit,True,11,clogit,Agatha Christie,Partners in Crime
+T11,G3,0.0,0.5,ranking_error,True,11,clogit,Agatha Christie,Partners in Crime
+T11,V+I+C author-only,1.0,1.0,hit,True,11,clogit,Agatha Christie,Partners in Crime
+T15,V+I+C,1.0,1.0,hit,True,8,clogit,Agatha Christie,Partners in Crime
+T15,G1,1.0,1.0,hit,True,8,clogit,Agatha Christie,Partners in Crime
+T15,G2,1.0,1.0,hit,True,8,clogit,Agatha Christie,Partners in Crime
+T15,G3,1.0,1.0,hit,True,8,clogit,Agatha Christie,Partners in Crime
+T15,V+I+C author-only,1.0,1.0,hit,True,8,clogit,Agatha Christie,Partners in Crime
+W02,V+I+C,0.0,0.5,ranking_error,True,6,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W02,G1,0.0,0.5,ranking_error,True,6,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W02,G2,0.0,0.3333333333333333,ranking_error,True,6,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W02,G3,0.0,0.16666666666666666,ranking_error,True,6,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W02,V+I+C author-only,0.0,0.5,ranking_error,True,6,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W03,V+I+C,0.0,0.5,ranking_error,True,8,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W03,G1,0.0,0.3333333333333333,ranking_error,True,8,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W03,G2,0.0,0.3333333333333333,ranking_error,True,8,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W03,G3,0.0,0.5,ranking_error,True,8,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W03,V+I+C author-only,0.0,0.5,ranking_error,True,8,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W04,V+I+C,0.0,0.25,ranking_error,True,6,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W04,G1,0.0,0.25,ranking_error,True,6,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W04,G2,0.0,0.16666666666666666,ranking_error,True,6,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W04,G3,0.0,0.3333333333333333,ranking_error,True,6,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W04,V+I+C author-only,0.0,0.2,ranking_error,True,6,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W06,V+I+C,0.0,0.3333333333333333,ranking_error,True,6,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W06,G1,0.0,0.25,ranking_error,True,6,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W06,G2,0.0,0.5,ranking_error,True,6,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W06,G3,0.0,0.25,ranking_error,True,6,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W06,V+I+C author-only,0.0,0.3333333333333333,ranking_error,True,6,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W08,V+I+C,0.0,0.5,ranking_error,True,5,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W08,G1,0.0,0.5,ranking_error,True,5,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W08,G2,0.0,0.5,ranking_error,True,5,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W08,G3,0.0,0.2,ranking_error,True,5,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W08,V+I+C author-only,0.0,0.5,ranking_error,True,5,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W09,V+I+C,1.0,1.0,hit,True,5,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W09,G1,1.0,1.0,hit,True,5,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W09,G2,0.0,0.3333333333333333,ranking_error,True,5,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W09,G3,0.0,0.25,ranking_error,True,5,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W09,V+I+C author-only,0.0,0.3333333333333333,ranking_error,True,5,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W10,V+I+C,0.0,0.2,ranking_error,True,5,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W10,G1,0.0,0.2,ranking_error,True,5,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W10,G2,0.0,0.2,ranking_error,True,5,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W10,G3,0.0,0.2,ranking_error,True,5,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W10,V+I+C author-only,0.0,0.2,ranking_error,True,5,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W12,V+I+C,0.0,0.25,ranking_error,True,6,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W12,G1,0.0,0.3333333333333333,ranking_error,True,6,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W12,G2,0.0,0.25,ranking_error,True,6,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W12,G3,0.0,0.16666666666666666,ranking_error,True,6,clogit,G. K. Chesterton,The Wisdom of Father Brown
+W12,V+I+C author-only,0.0,0.25,ranking_error,True,6,clogit,G. K. Chesterton,The Wisdom of Father Brown
